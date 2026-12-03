@@ -44,6 +44,9 @@
         }
       ]
     },
+    "alejandro-ale-puy": {
+      "name": "Alejandro \"Ale\" Puy"
+    },
     "terry-whitehat": {
       "links": [
         {
@@ -62,6 +65,9 @@
           "detail": "Terry Whitehat — Candidate for San Juan County Commission - District 2"
         }
       ]
+    },
+    "abbigayle-abbi-hunt": {
+      "name": "Abbigayle (Abbi) Hunt"
     }
   },
   "filings": {
@@ -165,6 +171,13 @@
     },
     "1995-william-swank-salt-lake-north-salt-lake-city-council-4-year-term-nonpartisan": {
       "county": "Davis"
+    },
+    "2026-david-chappell-state-house-district-62-utah-democratic-party": {
+      "filingDate": "2026-01-02",
+      "county": "Utah",
+      "city": "Provo",
+      "placeId": "utah/provo",
+      "lastUpdated": "2026-11-12"
     }
   },
   "places": {
