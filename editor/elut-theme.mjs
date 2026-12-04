@@ -6,7 +6,9 @@ export async function elutThemeCss() {
   const tokens = source.match(/@theme static\s*\{([\s\S]*?)\n\}/)?.[1];
   if (!tokens?.includes('--color-blue:') || !tokens.includes('--font-sans:')) throw new Error('ELUT design tokens not found');
   const fonts = source.match(/@font-face\{[^}]+\}/g)?.filter(rule => !rule.includes('Material Symbols')) ?? [];
-  return `${fonts.join('\n')}\n:root {${tokens}
+  const popovers = source.match(/^\.evidence-popover[^\n]+/gm)?.join('\n');
+  if (!popovers) throw new Error('Shared evidence popover styles not found');
+  return `${popovers}\n${fonts.join('\n')}\n:root {${tokens}
     --decap-text:var(--color-muted);--decap-textLead:var(--color-text);
     --decap-background:var(--color-page);--decap-foreground:var(--color-paper);
     --decap-active:var(--color-blue);--decap-activeBackground:var(--color-blue-tint);

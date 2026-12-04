@@ -1,0 +1,272 @@
+{
+  "reviewedOn": "2026-12-04",
+  "scope": "Bounded follow-up of unresolved named municipal rosters and outcomes; prior official evidence reused first.",
+  "requests": [
+    {
+      "cache": ".firecrawl/docket-2026-12-04/alton.json",
+      "sha256": "0eb74a2b524c6c7433436e565c83fb768a9c69afcef346112d046c6a7a7675ef",
+      "requestId": "01a242ce-cac8-74ee-8139-b1c039ec814e",
+      "creditsUsed": 4,
+      "retrievedOn": "2026-12-04",
+      "outcome": "retrieved",
+      "sources": [
+        "https://kane.utah.gov/311/Elections",
+        "https://ballotpedia.org/Alton,_Utah",
+        "https://www.facebook.com/nationalfederationoftheblindofutah/posts/exciting-times-here-in-the-utah-affiliate-our-utah-valley-chapter-recently-elect/1240779398252544/"
+      ],
+      "nextReviewOn": "2027-01-04"
+    },
+    {
+      "cache": ".firecrawl/docket-2026-12-04/daniel.json",
+      "sha256": "d51904b918b9bb457b91bf0797b5b0ac29e328e3f0543a26352cada94e3074e1",
+      "requestId": "01a242ce-6e9f-739d-be51-e05eaead836a",
+      "creditsUsed": 5,
+      "retrievedOn": "2026-12-04",
+      "outcome": "retrieved",
+      "sources": [
+        "https://danielutah.gov/cancellation-of-november-4-2025-election/",
+        "https://danielutah.gov/elections/",
+        "https://danielutah.gov/category/elections/page/6/"
+      ],
+      "nextReviewOn": "2027-01-04"
+    },
+    {
+      "cache": ".firecrawl/docket-2026-12-04/emery-canvass.json",
+      "sha256": "5d42595fc23fa9cee79bd31d5121d835a2a2be54fb8d325c403a5ea1b932544c",
+      "requestId": null,
+      "creditsUsed": null,
+      "retrievedOn": "2026-12-04",
+      "outcome": "retrieved",
+      "sources": [
+        "https://vote.utah.gov/wp-content/uploads/2025/11/G25_Canvass_Emery.pdf"
+      ],
+      "nextReviewOn": "2027-01-04"
+    },
+    {
+      "cache": ".firecrawl/docket-2026-12-04/emery-rosters.json",
+      "sha256": "598d5ccd9bc8e9d856776ea3cbbee6dd96bdb4c41a476ebe0303b139944ec59a",
+      "requestId": "01a242d0-3234-7319-8bd8-ed4a364d9b1b",
+      "creditsUsed": 5,
+      "retrievedOn": "2026-12-04",
+      "outcome": "retrieved",
+      "sources": [
+        "https://www.utah.gov/pmn/files/1317569.pdf",
+        "https://www.utah.gov/pmn/sitemap/notice/1001543.html",
+        "https://www.utah.gov/pmn/sitemap/notice/1001537.html"
+      ],
+      "nextReviewOn": "2027-01-04"
+    },
+    {
+      "cache": ".firecrawl/docket-2026-12-04/emery.json",
+      "sha256": "49ac2b3f5737b8e3ec511f858d617e3f4001630aa6b7c33464bb8befcc243c47",
+      "requestId": "01a242ce-88ab-75e9-a42e-f1f3b6993611",
+      "creditsUsed": 4,
+      "retrievedOn": "2026-12-04",
+      "outcome": "retrieved",
+      "sources": [
+        "https://www.castlecountryradio.com/2025/06/02/2025-municipal-elections-candidate-filing-period-open-from-june-2-to-june-6/",
+        "https://emery.utah.gov/wp-content/uploads/2025/02/2020-Primary-Results.pdf"
+      ],
+      "nextReviewOn": "2027-01-04"
+    },
+    {
+      "cache": ".firecrawl/docket-2026-12-04/garfield-canvass.json",
+      "sha256": "73ef0eea95249c1b974344ff2f32231c610609e390c4804cf4aef4256a038d34",
+      "requestId": null,
+      "creditsUsed": null,
+      "retrievedOn": "2026-12-04",
+      "outcome": "retrieved",
+      "sources": [
+        "https://vote.utah.gov/wp-content/uploads/2025/11/G25_Canvass_Garfield.pdf"
+      ],
+      "nextReviewOn": "2027-01-04"
+    },
+    {
+      "cache": ".firecrawl/docket-2026-12-04/harmony-directory.json",
+      "sha256": "8fd0ded5b48ecad03ac8c1ba1603263088ed73196d84c213632ddb3c0c8e1810",
+      "requestId": "01a242d0-10e4-766a-8946-aec325a51ed4",
+      "creditsUsed": 5,
+      "retrievedOn": "2026-12-04",
+      "outcome": "retrieved",
+      "sources": [
+        "https://www.washco.utah.gov/category/elections/",
+        "https://www.washco.utah.gov/2025/11/04/election-results-november-2025/",
+        "https://www.washco.utah.gov/2025/08/12/election-results-august-2025/"
+      ],
+      "nextReviewOn": "2027-01-04"
+    },
+    {
+      "cache": ".firecrawl/docket-2026-12-04/hatch.json",
+      "sha256": "a93096099a0b0246b6545cbd1428fc846020326dd44c0fc549f169c7077dfac1",
+      "requestId": "01a242ce-a257-735e-814d-6b16ffe55e14",
+      "creditsUsed": 5,
+      "retrievedOn": "2026-12-04",
+      "outcome": "retrieved",
+      "sources": [
+        "https://www.clinton.utah.gov/2514/Election-Information",
+        "https://electionresults.utah.gov/results/public/davis-county-ut/elections/general11042025",
+        "https://hatchutah.gov/"
+      ],
+      "nextReviewOn": "2027-01-04"
+    },
+    {
+      "cache": ".firecrawl/docket-2026-12-04/lynndyl.json",
+      "sha256": "e8d988affb620ad240f1d6c1a96d2587c110c6016bdc25834bc31b756cb6306c",
+      "requestId": "01a242ce-c3f5-7319-8c2e-11bbcc71c930",
+      "creditsUsed": 5,
+      "retrievedOn": "2026-12-04",
+      "outcome": "retrieved",
+      "sources": [
+        "https://www.electionsutah.org/places/millard/lynndyl/",
+        "https://millardcounty.gov/wp-content/uploads/2025/04/2025-Lynndyl-Town-Election-Notice.pdf",
+        "https://lynndyl.utah.gov/2023-lynndyl-town-municipal-election-notice/"
+      ],
+      "nextReviewOn": "2027-01-04"
+    },
+    {
+      "cache": ".firecrawl/docket-2026-12-04/millard-canvass.json",
+      "sha256": "0fbc07961edf34588121c91c3ddcf426c3a9cf831acae54b6fa57843135fad5b",
+      "requestId": null,
+      "creditsUsed": null,
+      "retrievedOn": "2026-12-04",
+      "outcome": "retrieved",
+      "sources": [
+        "https://vote.utah.gov/wp-content/uploads/2025/11/G25_Canvass_Millard.pdf"
+      ],
+      "nextReviewOn": "2027-01-04"
+    },
+    {
+      "cache": ".firecrawl/docket-2026-12-04/myton-general.json",
+      "sha256": "c3ed84f9215611b268079f153d35b0cf0d7e967fd4ddd2568b31df1fe37a9adf",
+      "requestId": "01a242d0-21d4-7308-80ea-77067dadb641",
+      "creditsUsed": 5,
+      "retrievedOn": "2026-12-04",
+      "outcome": "retrieved",
+      "sources": [
+        "https://vote.utah.gov/county-canvass-certifications-and-results-2025-municipal-primary-election/",
+        "https://vote.utah.gov/county-canvass-certifications-and-results-2025-municipal-general-election/",
+        "https://electionresults.utah.gov/results/public/Utah/primary08122025"
+      ],
+      "nextReviewOn": "2027-01-04"
+    },
+    {
+      "cache": ".firecrawl/docket-2026-12-04/myton.json",
+      "sha256": "af99d50710786b78cc379f67d278eb73264b6897a12589c755139b71a33202b6",
+      "requestId": "01a242ce-da79-773f-932f-d33bcb3df98d",
+      "creditsUsed": 0,
+      "retrievedOn": "2026-12-04",
+      "outcome": "no_relevant_result",
+      "sources": [],
+      "nextReviewOn": "2027-01-04"
+    },
+    {
+      "cache": ".firecrawl/docket-2026-12-04/new-harmony.json",
+      "sha256": "4d8df662ba2d9ddf3f6a22acacc4503b6bd434f261713d403fe6409655a2f3fb",
+      "requestId": "01a242ce-6e9e-74b2-9f82-9add32594822",
+      "creditsUsed": 5,
+      "retrievedOn": "2026-12-04",
+      "outcome": "retrieved",
+      "sources": [
+        "https://www.ntxe-news.com/artman/publish/article_146866.shtml",
+        "https://www.washco.utah.gov/category/elections/",
+        "https://www.cityofhurricane.com/DocumentCenter/View/2384"
+      ],
+      "nextReviewOn": "2027-01-04"
+    },
+    {
+      "cache": ".firecrawl/docket-2026-12-04/wayne-directory.json",
+      "sha256": "dd5bb469d1a968995b58b2e42f6fefafe09a530be4fe22805a7fa3ea01db4b57",
+      "requestId": "01a242d0-10f5-7153-9c0b-14822365fc40",
+      "creditsUsed": 32,
+      "retrievedOn": "2026-12-04",
+      "outcome": "retrieved",
+      "sources": [
+        "https://waynecountyutah.gov/uploads/2025-lyman-delaration-of-candidacy-burke-torgerson.pdf",
+        "https://waynecountyutah.gov/uploads/noreen-johnson.pdf",
+        "https://waynecountyutah.gov/uploads/robert-g-gilner.pdf"
+      ],
+      "nextReviewOn": "2027-01-04"
+    },
+    {
+      "cache": ".firecrawl/docket-2026-12-04/wayne.json",
+      "sha256": "2cd1890dc23d3c6940ed362d1db16b4298c2cdaff668de36c58ed593c7e67e73",
+      "requestId": "01a242ce-b80d-710c-b890-807223272e56",
+      "creditsUsed": 5,
+      "retrievedOn": "2026-12-04",
+      "outcome": "retrieved",
+      "sources": [
+        "https://electionresults.utah.gov/results/public/wayne-county-ut/elections/primary06252024/ballot-items/62df4902-84f5-465b-bba8-25f858067339",
+        "https://app.enhancedvoting.com/results/public/wayne-county-ut/elections/primary06252024/ballot-items/fcd6c3bf-44d4-43f9-84e9-322a0b48e3a3",
+        "https://electionresults.utah.gov/results/public/wayne-county-ut/elections/primary06252024/ballot-items/10e06f66-886c-46cc-9b0f-d0af17e4f8b3"
+      ],
+      "nextReviewOn": "2027-01-04"
+    }
+  ],
+  "verified": [
+    {
+      "placeId": "wasatch/daniel",
+      "claims": "Four named unopposed election outcomes and Jon Blotter withdrawal.",
+      "source": "https://danielutah.gov/cancellation-of-november-4-2025-election/",
+      "applicationAudit": "municipal-status-application-2026-12-04.json"
+    }
+  ],
+  "unresolved": [
+    {
+      "placeId": "washington/new-harmony",
+      "disposition": "unresolved",
+      "reason": "County election publications omit the cancelled town; no named roster recovered."
+    },
+    {
+      "placeId": "emery/clawson",
+      "disposition": "unresolved",
+      "reason": "Cancellation minutes still do not name candidates; retrieved county canvass does not supply the roster."
+    },
+    {
+      "placeId": "emery/elmo",
+      "disposition": "unresolved",
+      "reason": "No named declaration or cancellation certification recovered from the reviewed sources."
+    },
+    {
+      "placeId": "garfield/hatch",
+      "disposition": "unresolved",
+      "reason": "Town cancellation notice and county canvass still do not supply names."
+    },
+    {
+      "placeId": "kane/alton",
+      "disposition": "unresolved",
+      "reason": "County election page and earlier county results do not provide a named 2025 Alton roster."
+    },
+    {
+      "placeId": "millard/lynndyl",
+      "disposition": "unresolved",
+      "reason": "Filing instructions and the county canvass do not name the cancelled-election candidates."
+    },
+    {
+      "placeId": "duchesne/myton",
+      "disposition": "unresolved",
+      "reason": "State directory confirms individual city canvass materials are needed; no general outcome document recovered."
+    },
+    {
+      "placeId": "wayne/loa",
+      "disposition": "unresolved",
+      "reason": "County declaration directory supplies filings; no named outcome certification recovered."
+    },
+    {
+      "placeId": "wayne/lyman",
+      "disposition": "unresolved",
+      "reason": "County declaration directory supplies filings; no complete roster or named outcomes recovered."
+    },
+    {
+      "placeId": "wayne/torrey",
+      "disposition": "unresolved",
+      "reason": "County declaration directory supplies filings; no named outcome certification recovered."
+    }
+  ],
+  "caveat": "Absence from a county canvass or search results does not establish cancellation, no candidacy, or an individual outcome. First 12 PDF pages were requested for each county canvass; no completeness claim is made.",
+  "providerCosts": {
+    "reportedSearchCredits": 80,
+    "pdfPageCapPerRequest": 12,
+    "pdfRequests": 3,
+    "modelTokenCosts": "not included"
+  }
+}

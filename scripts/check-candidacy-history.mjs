@@ -8,7 +8,11 @@ try {
   const { timelineDate } = await server.ssrLoadModule('/src/lib/timeline-date.ts');
   const { tidySnapshot } = await server.ssrLoadModule('/src/lib/result-names.ts');
   const { resultForFiling } = await server.ssrLoadModule('/src/lib/filing-results.ts');
+  const keyAudit = JSON.parse(await readFile('reports/historical-record-key-preservation-2026-12-04.json', 'utf8'));
+  const allKeys = new Set([...peopleById.values()].flatMap(person => person.filings.map(row => row.recordId)));
+  for (const row of keyAudit.preservedSupplementalKeys) assert(allKeys.has(row.oldEstablishedKey), `Preserved Editor key: ${row.oldEstablishedKey}`);
   const person = peopleById.get('abrian-b-velarde');
+  for (const [year,id] of [[2010,'2010-primary-becky-edwards-state-house-district-20-utah-republican-party--'],[2008,'2008-primary-becky-edwards-state-house-district-20-utah-republican-party--']]) assert(peopleById.get('becky-edwards').filings.some(row=>row.year===year&&row.electionType==='primary'&&row.recordId===id),'Existing supplemental Editor keys survive roster backfill');
   const charlene = candidacyHistory(peopleById.get('charlene-a-vandyke').filings);
   assert.equal(charlene.length, 1, 'Wayne primary and general belong to one candidacy');
   assert.deepEqual(charlene[0].records.map(row => row.electionType), ['primary', 'general']);

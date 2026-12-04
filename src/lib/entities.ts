@@ -420,7 +420,7 @@ export const importedFilings: Filing[] = [
     const personId = slug(row.name);
     return {
       // Preserve established editorial keys; distinguish newly reviewed older primaries.
-      recordId: supplementalSet.has(row)
+      recordId: 'recordId' in row && typeof row.recordId === 'string' ? row.recordId : supplementalSet.has(row)
         ? `${row.year}-${row.electionType}-${row.id}-${slug(officeName)}-${partyIdForName(party.name)}-${slug(row.county)}-${slug(row.city)}`
         : (row.year < 1994 && row.source.startsWith('https://vote.utah.gov/wp-content/uploads/'))
         ? `${row.year}-${row.electionType}-${row.id}-${slug(officeName)}-${partyIdForName(party.name)}`

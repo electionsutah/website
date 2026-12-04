@@ -7,6 +7,7 @@ PDFs require Poppler's pdftotext. Unreviewed sources are inventoried, never impo
 import argparse
 from collections import Counter
 import importlib.util
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -58,6 +59,9 @@ for year, file, date in [(2000,'2000PresPri.pdf','2000-03-10'),(2008,'2008WSPpri
 for year in range(1994, 2007, 2):
     SOURCES[f'{year}-general'] = STATE+f'{year}Gen.pdf'
     DATES[f'{year}-general'] = {1994:'1994-11-08',1996:'1996-11-05',1998:'1998-11-03',2000:'2000-11-07',2002:'2002-11-05',2004:'2004-11-02',2006:'2006-11-07'}[year]
+
+SOURCES['1999-incorporation-primary'] = COUNTY+'1999--08-03-holladay-cottonwood-primary-election.pdf'
+DATES['1999-incorporation-primary'] = '1999-08-03'
 
 PARTIES = {'R':'Republican', 'D':'Democratic', 'C':'Constitution', 'L':'Libertarian',
            'G':'Green', 'GP':'Green', 'U':'Unaffiliated', 'J':'Justice', 'PC':'Personal Choice',
@@ -229,7 +233,8 @@ def reviewed_records():
         key, page, office, party, names = line.split('|')
         assert key in SOURCES, key
         for name in names.split(';'):
-            item = base.record(key, name, office, party)
+            city = next((city for city in base.CITIES if office.startswith(city+' ')), '')
+            item = base.record(key, name, office, party, city=city)
             item['electionType'] = 'primary' if key.endswith('primary') else 'general'
             item['source'] += '#page='+page
             if office.startswith('U.S.'): item['section'] = 'Federal Offices'
@@ -237,6 +242,24 @@ def reviewed_records():
                 item['section'] = 'State Judicial'
                 item['sourceStatus'] = 'Judicial Retention Candidate'
             output.setdefault(key, []).append(item)
+    return output
+
+
+def merge_rosters(existing, additions):
+    """Append newly reviewed candidacies without rewriting prior source records.
+
+    Older imports deliberately retain multiple stage/source records. Running the
+    legacy candidacy deduplicator over them loses evidence outside this import.
+    Existing values (including contacts, votes, and editorial name corrections)
+    take precedence; changes to an existing candidacy require separate review.
+    """
+    identity = lambda row: (row['year'], row['id'], row['office'], row['party'], row.get('source'), row.get('electionType'))
+    known = {identity(row) for row in existing}
+    output = list(existing)
+    for row in additions:
+        if identity(row) not in known:
+            output.append(row)
+            known.add(identity(row))
     return output
 
 
@@ -261,11 +284,18 @@ def main():
         else: rows=municipal_records(key,subprocess.check_output(['pdftotext','-layout',str(path),'-'],text=True))
         counts[key]=len(rows); additions.extend(rows)
         print(key,len(rows))
+    source_records = merge_rosters([], additions)
     additions=deduplicate(additions)
     archive=ROOT/'src/data/historical-candidates.json'
     imported_years={r['year'] for r in additions}
     existing=json.loads(archive.read_text())
-    archive.write_text(json.dumps(deduplicate([r for r in existing if r['year'] not in imported_years]+additions),ensure_ascii=False,indent=2)+'\n')
+    merged = merge_rosters(existing, source_records)
+    # Existing editorial keys remain unchanged. New source appearances need a
+    # stable key distinct from the legacy year/person/office/party identifier.
+    for row in merged[len(existing):]:
+        digest = hashlib.sha256(json.dumps([row['year'], row['id'], row['office'], row['party'], row['source'], row['electionType']], ensure_ascii=False).encode()).hexdigest()[:16]
+        row['recordId'] = f"{row['year']}-{row['id']}-source-{digest}"
+    archive.write_text(json.dumps(merged,ensure_ascii=False,indent=2)+'\n')
     newspaper = json.loads((ROOT/'src/data/newspaper-candidates.json').read_text())
     inventory=[]
     for year in range(2012,1993,-1):
@@ -278,10 +308,10 @@ def main():
         if year==1995:
             sources = [{'key':'1995-existing-newspaper', 'url':next(r['source'] for r in newspaper if r['year']==1995)}]
         inventory.append({'year':year, 'existingNewspaperRecords':newspaper_count,'records':sum(r['year']==year for r in additions),
-                          'remainingWork': {1996:['Judicial-retention page 17 remains for review.'],1998:['One obscured Third Juvenile Court name on page 11 remains unresolved.'],1999:['Salt Lake City general district 6 has conflicting headings; omitted.','August Holladay incorporation primary remains for review.'],2000:['General legislative, school-board and judicial rosters remain for review.'],2002:['General legislative, school-board and judicial rosters remain for review.'],2004:['General legislative, school-board and judicial rosters remain for review.'],2006:['General single-county House pages 8–18 remain for review.','Published PDF repeats Senate tables on pages 19–20 where multi-county House coverage is expected; county sources are needed.']}.get(year, []),
-                          'status':('partial' if year in {1996,1998,2000,2002,2004,2006,1999} else 'imported') if year in imported_years else 'existing_unofficial' if newspaper_count else 'pending',
+                          'remainingWork': {1996:['Page 17: remaining cropped judicial court headings require corroboration; five clearly labeled Fifth/Seventh/Eighth District candidates reviewed.'],1998:['One obscured Third Juvenile Court name on page 11 remains unresolved.'],1999:['Salt Lake City general district 6 has conflicting headings; omitted.','August Holladay incorporation primary reviewed and imported; no district 3 contest appears in the source.'],2000:[],2002:['Published pages 10–11 and 14 contain turnout columns without candidate headers; county evidence is needed to establish any omitted contests.'],2004:['Robert K. Hilder on page 26 lacks a court heading over his column; office assignment remains withheld pending corroboration.'],2006:['Published PDF repeats Senate tables on pages 19–20 where multi-county House coverage is expected; county sources are needed.']}.get(year, []),
+                          'status':('partial' if year in {1996,1998,2002,2004,2006,1999} else 'imported') if year in imported_years else 'existing_unofficial' if newspaper_count else 'pending',
                           'coverage':'Existing statewide unofficial newspaper returns' if year==1995 else 'Selected official state canvass ballot roster' if year%2==0 else 'Salt Lake County municipal ballot roster',
-                          'limitations': ('Existing newspaper records are preserved in their separate dataset; no new 1995 records are added by this importer. ' if year==1995 else '') + ('General-election import covers selected reviewed PDF pages; additional pages remain for review. ' if year in {1996,1998,2000,2002,2004,2006} else '') + ('Older canvasses vary in legislative coverage; additional county sources are needed for full statewide coverage. ' if year in {1994,1996,1998,2000,2002,2004,2006} else '') + ('1999 general Salt Lake City District 6 withheld because section and subheading conflict; Holladay incorporation primary remains pending. ' if year==1999 else '') +
+                          'limitations': ('Existing newspaper records are preserved in their separate dataset; no new 1995 records are added by this importer. ' if year==1995 else '') + ('General-election import covers selected reviewed PDF pages; additional pages remain for review. ' if year in {1996,1998,2002,2004,2006} else '') + ('Older canvasses vary in legislative coverage; additional county sources are needed for full statewide coverage. ' if year in {1994,1996,1998,2000,2002,2004,2006} else '') + ('1999 general Salt Lake City District 6 withheld because section and subheading conflict; Holladay incorporation primary has been reviewed. ' if year==1999 else '') +
                           ('Justice-court sheet excluded; surname-only tickets retained as published. ' if year in {2008,2010} else '') +
                           'Ballot rosters are not complete filing lists; no outcomes inferred. Unpublished or ambiguous party labels are left blank.',
                           'sources':sources, 'sourceIndex': 'https://www.saltlakecounty.gov/clerk/elections/election-results/' if year%2 else 'https://vote.utah.gov/historical-election-results/'})

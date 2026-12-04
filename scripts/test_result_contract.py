@@ -13,6 +13,32 @@ class ResultContractTests(unittest.TestCase):
     def contest(self):
         return dict(id='race',name='Test race',source='https://example.org/canvass',total=9,options=[dict(id='a',name='Ann',votes=9),dict(id='b',name='Ben',votes=0)],counties=[])
 
+    def test_reviewed_document_columns_cross_pages_without_losing_writeins(self):
+        races=imports.reviewed_document_sources()
+        self.assertEqual(len(races),354)
+        self.assertEqual(sum(len(c['options']) for c in races),774)
+        lookup={(c['year'],c['name']):c for c in races}
+        district2=lookup[2004,'State House District 2']
+        self.assertEqual([(o['name'],o['votes']) for o in district2['options']], [('Tom Edwards',1543),('Ben C. Ferry',10546)])
+        district8=lookup[2004,'State House District 8']
+        self.assertEqual(district8['sourcePages'],[13,14])
+        self.assertEqual({o['name'] for o in district8['options']},{'Rik W. McDonald','Joseph G. (Joe) Murray'})
+        writein=next(o for o in lookup[2004,'State House District 22']['options'] if o['name']=='Marilee Roose')
+        self.assertEqual(writein['votes'],4)
+        zero=next(o for o in lookup[2002,'State House District 43']['options'] if o['name']=='Tom King')
+        self.assertEqual(zero['votes'],0)
+        self.assertTrue(all(o['winner'] is None for c in races for o in c['options']))
+        self.assertTrue(all(c['reviewedSelection'] for c in races))
+
+    def test_reviewed_source_percentage_errors_remain_visible(self):
+        races=imports.reviewed_document_sources()
+        flagged={(c['year'],c['name']) for c in races if c.get('sourcePercentDiscrepancies')}
+        self.assertEqual(flagged,{(2002,'State School Board District 2'),(2004,'State House District 43')})
+        school=next(c for c in races if (c['year'],c['name'])==(2002,'State School Board District 2'))
+        self.assertEqual(school['total'],22803)
+        self.assertEqual(school['options'][0]['sourcePercent'],'65.98%')
+        self.assertEqual(school['totalBasis'],'sum of published candidate totals')
+
     def test_missing_is_not_zero(self):
         race=self.contest()
         self.assertTrue(validate_contest(race)['votesPublished'])

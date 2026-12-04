@@ -1,211 +1,475 @@
 {
-  "generatedOn": "2026-11-07",
+  "generatedOn": "2026-12-04",
   "scope": "Municipal candidate coverage, plus the researched New Harmony fire district records",
   "siteUrl": "https://www.electionsutah.org",
   "siteEntities": [
     {
-      "name": "Beaver County",
-      "url": "https://www.electionsutah.org/places/beaver/"
+      "name": "Alpine",
+      "url": "https://www.electionsutah.org/places/utah/alpine/"
     },
     {
-      "name": "Box Elder County",
-      "url": "https://www.electionsutah.org/places/box-elder/"
+      "name": "Alta",
+      "url": "https://www.electionsutah.org/places/salt-lake/alta/"
     },
     {
-      "name": "Cache County",
-      "url": "https://www.electionsutah.org/places/cache/"
+      "name": "Altamont",
+      "url": "https://www.electionsutah.org/places/duchesne/altamont/"
     },
     {
-      "name": "Carbon County",
-      "url": "https://www.electionsutah.org/places/carbon/"
-    },
-    {
-      "name": "Daggett County",
-      "url": "https://www.electionsutah.org/places/daggett/"
-    },
-    {
-      "name": "Davis County",
-      "url": "https://www.electionsutah.org/places/davis/"
-    },
-    {
-      "name": "Duchesne County",
-      "url": "https://www.electionsutah.org/places/duchesne/"
-    },
-    {
-      "name": "Emery County",
-      "url": "https://www.electionsutah.org/places/emery/"
-    },
-    {
-      "name": "Garfield County",
-      "url": "https://www.electionsutah.org/places/garfield/"
-    },
-    {
-      "name": "Grand County",
-      "url": "https://www.electionsutah.org/places/grand/"
-    },
-    {
-      "name": "Iron County",
-      "url": "https://www.electionsutah.org/places/iron/"
-    },
-    {
-      "name": "Juab County",
-      "url": "https://www.electionsutah.org/places/juab/"
-    },
-    {
-      "name": "Kane County",
-      "url": "https://www.electionsutah.org/places/kane/"
-    },
-    {
-      "name": "Millard County",
-      "url": "https://www.electionsutah.org/places/millard/"
-    },
-    {
-      "name": "Morgan County",
-      "url": "https://www.electionsutah.org/places/morgan/"
-    },
-    {
-      "name": "Piute County",
-      "url": "https://www.electionsutah.org/places/piute/"
-    },
-    {
-      "name": "Rich County",
-      "url": "https://www.electionsutah.org/places/rich/"
-    },
-    {
-      "name": "Salt Lake County",
-      "url": "https://www.electionsutah.org/places/salt-lake/"
-    },
-    {
-      "name": "San Juan County",
-      "url": "https://www.electionsutah.org/places/san-juan/"
-    },
-    {
-      "name": "Sanpete County",
-      "url": "https://www.electionsutah.org/places/sanpete/"
-    },
-    {
-      "name": "Sevier County",
-      "url": "https://www.electionsutah.org/places/sevier/"
-    },
-    {
-      "name": "Summit County",
-      "url": "https://www.electionsutah.org/places/summit/"
-    },
-    {
-      "name": "Tooele County",
-      "url": "https://www.electionsutah.org/places/tooele/"
-    },
-    {
-      "name": "Uintah County",
-      "url": "https://www.electionsutah.org/places/uintah/"
-    },
-    {
-      "name": "Utah County",
-      "url": "https://www.electionsutah.org/places/utah/"
-    },
-    {
-      "name": "Wasatch County",
-      "url": "https://www.electionsutah.org/places/wasatch/"
-    },
-    {
-      "name": "Washington County",
-      "url": "https://www.electionsutah.org/places/washington/"
-    },
-    {
-      "name": "Wayne County",
-      "url": "https://www.electionsutah.org/places/wayne/"
-    },
-    {
-      "name": "Weber County",
-      "url": "https://www.electionsutah.org/places/weber/"
-    },
-    {
-      "name": "Beaver",
-      "url": "https://www.electionsutah.org/places/beaver/beaver/"
-    },
-    {
-      "name": "Milford",
-      "url": "https://www.electionsutah.org/places/beaver/milford/"
-    },
-    {
-      "name": "Minersville",
-      "url": "https://www.electionsutah.org/places/beaver/minersville/"
-    },
-    {
-      "name": "Bear River City",
-      "url": "https://www.electionsutah.org/places/box-elder/bear-river-city/"
-    },
-    {
-      "name": "Brigham City",
-      "url": "https://www.electionsutah.org/places/box-elder/brigham-city/"
-    },
-    {
-      "name": "Corinne",
-      "url": "https://www.electionsutah.org/places/box-elder/corinne/"
-    },
-    {
-      "name": "Deweyville",
-      "url": "https://www.electionsutah.org/places/box-elder/deweyville/"
-    },
-    {
-      "name": "Elwood",
-      "url": "https://www.electionsutah.org/places/box-elder/elwood/"
-    },
-    {
-      "name": "Fielding",
-      "url": "https://www.electionsutah.org/places/box-elder/fielding/"
-    },
-    {
-      "name": "Garland",
-      "url": "https://www.electionsutah.org/places/box-elder/garland/"
-    },
-    {
-      "name": "Honeyville",
-      "url": "https://www.electionsutah.org/places/box-elder/honeyville/"
-    },
-    {
-      "name": "Howell",
-      "url": "https://www.electionsutah.org/places/box-elder/howell/"
-    },
-    {
-      "name": "Mantua",
-      "url": "https://www.electionsutah.org/places/box-elder/mantua/"
-    },
-    {
-      "name": "Perry",
-      "url": "https://www.electionsutah.org/places/box-elder/perry/"
-    },
-    {
-      "name": "Plymouth",
-      "url": "https://www.electionsutah.org/places/box-elder/plymouth/"
-    },
-    {
-      "name": "Portage",
-      "url": "https://www.electionsutah.org/places/box-elder/portage/"
-    },
-    {
-      "name": "Snowville",
-      "url": "https://www.electionsutah.org/places/box-elder/snowville/"
-    },
-    {
-      "name": "Tremonton",
-      "url": "https://www.electionsutah.org/places/box-elder/tremonton/"
-    },
-    {
-      "name": "Willard",
-      "url": "https://www.electionsutah.org/places/box-elder/willard/"
+      "name": "Alton",
+      "url": "https://www.electionsutah.org/places/kane/alton/"
     },
     {
       "name": "Amalga",
       "url": "https://www.electionsutah.org/places/cache/amalga/"
     },
     {
+      "name": "American Fork",
+      "url": "https://www.electionsutah.org/places/utah/american-fork/"
+    },
+    {
+      "name": "Annabella",
+      "url": "https://www.electionsutah.org/places/sevier/annabella/"
+    },
+    {
+      "name": "Antimony",
+      "url": "https://www.electionsutah.org/places/garfield/antimony/"
+    },
+    {
+      "name": "Apple Valley",
+      "url": "https://www.electionsutah.org/places/washington/apple-valley/"
+    },
+    {
+      "name": "Aurora",
+      "url": "https://www.electionsutah.org/places/sevier/aurora/"
+    },
+    {
+      "name": "Ballard",
+      "url": "https://www.electionsutah.org/places/uintah/ballard/"
+    },
+    {
+      "name": "Bear River City",
+      "url": "https://www.electionsutah.org/places/box-elder/bear-river-city/"
+    },
+    {
+      "name": "Beaver",
+      "url": "https://www.electionsutah.org/places/beaver/beaver/"
+    },
+    {
+      "name": "Beaver County",
+      "url": "https://www.electionsutah.org/places/beaver/"
+    },
+    {
+      "name": "Bicknell",
+      "url": "https://www.electionsutah.org/places/wayne/bicknell/"
+    },
+    {
+      "name": "Big Water",
+      "url": "https://www.electionsutah.org/places/kane/big-water/"
+    },
+    {
+      "name": "Blanding",
+      "url": "https://www.electionsutah.org/places/san-juan/blanding/"
+    },
+    {
+      "name": "Bluff",
+      "url": "https://www.electionsutah.org/places/san-juan/bluff/"
+    },
+    {
+      "name": "Bluffdale",
+      "url": "https://www.electionsutah.org/places/salt-lake/bluffdale/"
+    },
+    {
+      "name": "Boulder",
+      "url": "https://www.electionsutah.org/places/garfield/boulder/"
+    },
+    {
+      "name": "Bountiful",
+      "url": "https://www.electionsutah.org/places/davis/bountiful/"
+    },
+    {
+      "name": "Box Elder County",
+      "url": "https://www.electionsutah.org/places/box-elder/"
+    },
+    {
+      "name": "Brian Head",
+      "url": "https://www.electionsutah.org/places/iron/brian-head/"
+    },
+    {
+      "name": "Brigham City",
+      "url": "https://www.electionsutah.org/places/box-elder/brigham-city/"
+    },
+    {
+      "name": "Brighton",
+      "url": "https://www.electionsutah.org/places/salt-lake/brighton/"
+    },
+    {
+      "name": "Bryce Canyon City",
+      "url": "https://www.electionsutah.org/places/garfield/bryce-canyon-city/"
+    },
+    {
+      "name": "Cache County",
+      "url": "https://www.electionsutah.org/places/cache/"
+    },
+    {
+      "name": "Cannonville",
+      "url": "https://www.electionsutah.org/places/garfield/cannonville/"
+    },
+    {
+      "name": "Carbon County",
+      "url": "https://www.electionsutah.org/places/carbon/"
+    },
+    {
+      "name": "Castle Dale",
+      "url": "https://www.electionsutah.org/places/emery/castle-dale/"
+    },
+    {
+      "name": "Castle Valley",
+      "url": "https://www.electionsutah.org/places/grand/castle-valley/"
+    },
+    {
+      "name": "Cedar City",
+      "url": "https://www.electionsutah.org/places/iron/cedar-city/"
+    },
+    {
+      "name": "Cedar Fort",
+      "url": "https://www.electionsutah.org/places/utah/cedar-fort/"
+    },
+    {
+      "name": "Cedar Hills",
+      "url": "https://www.electionsutah.org/places/utah/cedar-hills/"
+    },
+    {
+      "name": "Centerfield",
+      "url": "https://www.electionsutah.org/places/sanpete/centerfield/"
+    },
+    {
+      "name": "Centerville",
+      "url": "https://www.electionsutah.org/places/davis/centerville/"
+    },
+    {
+      "name": "Central Valley",
+      "url": "https://www.electionsutah.org/places/sevier/central-valley/"
+    },
+    {
+      "name": "Charleston",
+      "url": "https://www.electionsutah.org/places/wasatch/charleston/"
+    },
+    {
+      "name": "Circleville",
+      "url": "https://www.electionsutah.org/places/piute/circleville/"
+    },
+    {
       "name": "Clarkston",
       "url": "https://www.electionsutah.org/places/cache/clarkston/"
     },
     {
+      "name": "Clawson",
+      "url": "https://www.electionsutah.org/places/emery/clawson/"
+    },
+    {
+      "name": "Clearfield",
+      "url": "https://www.electionsutah.org/places/davis/clearfield/"
+    },
+    {
+      "name": "Cleveland",
+      "url": "https://www.electionsutah.org/places/emery/cleveland/"
+    },
+    {
+      "name": "Clinton",
+      "url": "https://www.electionsutah.org/places/davis/clinton/"
+    },
+    {
+      "name": "Coalville",
+      "url": "https://www.electionsutah.org/places/summit/coalville/"
+    },
+    {
+      "name": "Copperton",
+      "url": "https://www.electionsutah.org/places/salt-lake/copperton/"
+    },
+    {
+      "name": "Corinne",
+      "url": "https://www.electionsutah.org/places/box-elder/corinne/"
+    },
+    {
       "name": "Cornish",
       "url": "https://www.electionsutah.org/places/cache/cornish/"
+    },
+    {
+      "name": "Cottonwood Heights",
+      "url": "https://www.electionsutah.org/places/salt-lake/cottonwood-heights/"
+    },
+    {
+      "name": "Daggett County",
+      "url": "https://www.electionsutah.org/places/daggett/"
+    },
+    {
+      "name": "Daniel",
+      "url": "https://www.electionsutah.org/places/wasatch/daniel/"
+    },
+    {
+      "name": "Davis County",
+      "url": "https://www.electionsutah.org/places/davis/"
+    },
+    {
+      "name": "Delta",
+      "url": "https://www.electionsutah.org/places/millard/delta/"
+    },
+    {
+      "name": "Deweyville",
+      "url": "https://www.electionsutah.org/places/box-elder/deweyville/"
+    },
+    {
+      "name": "Draper",
+      "url": "https://www.electionsutah.org/places/salt-lake/draper/"
+    },
+    {
+      "name": "Duchesne",
+      "url": "https://www.electionsutah.org/places/duchesne/duchesne/"
+    },
+    {
+      "name": "Duchesne County",
+      "url": "https://www.electionsutah.org/places/duchesne/"
+    },
+    {
+      "name": "Dutch John",
+      "url": "https://www.electionsutah.org/places/daggett/dutch-john/"
+    },
+    {
+      "name": "Eagle Mountain",
+      "url": "https://www.electionsutah.org/places/utah/eagle-mountain/"
+    },
+    {
+      "name": "East Carbon",
+      "url": "https://www.electionsutah.org/places/carbon/east-carbon/"
+    },
+    {
+      "name": "Eden",
+      "url": "https://www.electionsutah.org/places/weber/eden/"
+    },
+    {
+      "name": "Elk Ridge",
+      "url": "https://www.electionsutah.org/places/utah/elk-ridge/"
+    },
+    {
+      "name": "Elmo",
+      "url": "https://www.electionsutah.org/places/emery/elmo/"
+    },
+    {
+      "name": "Elsinore",
+      "url": "https://www.electionsutah.org/places/sevier/elsinore/"
+    },
+    {
+      "name": "Elwood",
+      "url": "https://www.electionsutah.org/places/box-elder/elwood/"
+    },
+    {
+      "name": "Emery",
+      "url": "https://www.electionsutah.org/places/emery/emery/"
+    },
+    {
+      "name": "Emery County",
+      "url": "https://www.electionsutah.org/places/emery/"
+    },
+    {
+      "name": "Emigration Canyon",
+      "url": "https://www.electionsutah.org/places/salt-lake/emigration-canyon/"
+    },
+    {
+      "name": "Enoch",
+      "url": "https://www.electionsutah.org/places/iron/enoch/"
+    },
+    {
+      "name": "Enterprise",
+      "url": "https://www.electionsutah.org/places/washington/enterprise/"
+    },
+    {
+      "name": "Ephraim",
+      "url": "https://www.electionsutah.org/places/sanpete/ephraim/"
+    },
+    {
+      "name": "Erda",
+      "url": "https://www.electionsutah.org/places/tooele/erda/"
+    },
+    {
+      "name": "Escalante",
+      "url": "https://www.electionsutah.org/places/garfield/escalante/"
+    },
+    {
+      "name": "Eureka",
+      "url": "https://www.electionsutah.org/places/juab/eureka/"
+    },
+    {
+      "name": "Fairfield",
+      "url": "https://www.electionsutah.org/places/utah/fairfield/"
+    },
+    {
+      "name": "Fairview",
+      "url": "https://www.electionsutah.org/places/sanpete/fairview/"
+    },
+    {
+      "name": "Farmington",
+      "url": "https://www.electionsutah.org/places/davis/farmington/"
+    },
+    {
+      "name": "Farr West",
+      "url": "https://www.electionsutah.org/places/weber/farr-west/"
+    },
+    {
+      "name": "Fayette",
+      "url": "https://www.electionsutah.org/places/sanpete/fayette/"
+    },
+    {
+      "name": "Ferron",
+      "url": "https://www.electionsutah.org/places/emery/ferron/"
+    },
+    {
+      "name": "Fielding",
+      "url": "https://www.electionsutah.org/places/box-elder/fielding/"
+    },
+    {
+      "name": "Fillmore",
+      "url": "https://www.electionsutah.org/places/millard/fillmore/"
+    },
+    {
+      "name": "Fountain Green",
+      "url": "https://www.electionsutah.org/places/sanpete/fountain-green/"
+    },
+    {
+      "name": "Francis",
+      "url": "https://www.electionsutah.org/places/summit/francis/"
+    },
+    {
+      "name": "Fruit Heights",
+      "url": "https://www.electionsutah.org/places/davis/fruit-heights/"
+    },
+    {
+      "name": "Garden City",
+      "url": "https://www.electionsutah.org/places/rich/garden-city/"
+    },
+    {
+      "name": "Garfield County",
+      "url": "https://www.electionsutah.org/places/garfield/"
+    },
+    {
+      "name": "Garland",
+      "url": "https://www.electionsutah.org/places/box-elder/garland/"
+    },
+    {
+      "name": "Genola",
+      "url": "https://www.electionsutah.org/places/utah/genola/"
+    },
+    {
+      "name": "Glendale",
+      "url": "https://www.electionsutah.org/places/kane/glendale/"
+    },
+    {
+      "name": "Glenwood",
+      "url": "https://www.electionsutah.org/places/sevier/glenwood/"
+    },
+    {
+      "name": "Goshen",
+      "url": "https://www.electionsutah.org/places/utah/goshen/"
+    },
+    {
+      "name": "Grand County",
+      "url": "https://www.electionsutah.org/places/grand/"
+    },
+    {
+      "name": "Grantsville",
+      "url": "https://www.electionsutah.org/places/tooele/grantsville/"
+    },
+    {
+      "name": "Green River",
+      "url": "https://www.electionsutah.org/places/emery/green-river/"
+    },
+    {
+      "name": "Gunnison",
+      "url": "https://www.electionsutah.org/places/sanpete/gunnison/"
+    },
+    {
+      "name": "Hanksville",
+      "url": "https://www.electionsutah.org/places/wayne/hanksville/"
+    },
+    {
+      "name": "Harrisville",
+      "url": "https://www.electionsutah.org/places/weber/harrisville/"
+    },
+    {
+      "name": "Hatch",
+      "url": "https://www.electionsutah.org/places/garfield/hatch/"
+    },
+    {
+      "name": "Heber City",
+      "url": "https://www.electionsutah.org/places/wasatch/heber-city/"
+    },
+    {
+      "name": "Helper",
+      "url": "https://www.electionsutah.org/places/carbon/helper/"
+    },
+    {
+      "name": "Henefer",
+      "url": "https://www.electionsutah.org/places/summit/henefer/"
+    },
+    {
+      "name": "Henrieville",
+      "url": "https://www.electionsutah.org/places/garfield/henrieville/"
+    },
+    {
+      "name": "Herriman",
+      "url": "https://www.electionsutah.org/places/salt-lake/herriman/"
+    },
+    {
+      "name": "Hiawatha",
+      "url": "https://www.electionsutah.org/places/carbon/hiawatha/"
+    },
+    {
+      "name": "Hideout",
+      "url": "https://www.electionsutah.org/places/wasatch/hideout/"
+    },
+    {
+      "name": "Highland",
+      "url": "https://www.electionsutah.org/places/utah/highland/"
+    },
+    {
+      "name": "Hildale",
+      "url": "https://www.electionsutah.org/places/washington/hildale/"
+    },
+    {
+      "name": "Hinckley",
+      "url": "https://www.electionsutah.org/places/millard/hinckley/"
+    },
+    {
+      "name": "Holden",
+      "url": "https://www.electionsutah.org/places/millard/holden/"
+    },
+    {
+      "name": "Holladay",
+      "url": "https://www.electionsutah.org/places/salt-lake/holladay/"
+    },
+    {
+      "name": "Honeyville",
+      "url": "https://www.electionsutah.org/places/box-elder/honeyville/"
+    },
+    {
+      "name": "Hooper",
+      "url": "https://www.electionsutah.org/places/weber/hooper/"
+    },
+    {
+      "name": "Howell",
+      "url": "https://www.electionsutah.org/places/box-elder/howell/"
+    },
+    {
+      "name": "Huntington",
+      "url": "https://www.electionsutah.org/places/emery/huntington/"
+    },
+    {
+      "name": "Huntsville",
+      "url": "https://www.electionsutah.org/places/weber/huntsville/"
+    },
+    {
+      "name": "Hurricane",
+      "url": "https://www.electionsutah.org/places/washington/hurricane/"
     },
     {
       "name": "Hyde Park",
@@ -216,20 +480,252 @@
       "url": "https://www.electionsutah.org/places/cache/hyrum/"
     },
     {
+      "name": "Independence",
+      "url": "https://www.electionsutah.org/places/wasatch/independence/"
+    },
+    {
+      "name": "Interlaken",
+      "url": "https://www.electionsutah.org/places/wasatch/interlaken/"
+    },
+    {
+      "name": "Iron County",
+      "url": "https://www.electionsutah.org/places/iron/"
+    },
+    {
+      "name": "Ivins",
+      "url": "https://www.electionsutah.org/places/washington/ivins/"
+    },
+    {
+      "name": "Jensen",
+      "url": "https://www.electionsutah.org/places/uintah/jensen/"
+    },
+    {
+      "name": "Joseph",
+      "url": "https://www.electionsutah.org/places/sevier/joseph/"
+    },
+    {
+      "name": "Juab County",
+      "url": "https://www.electionsutah.org/places/juab/"
+    },
+    {
+      "name": "Junction",
+      "url": "https://www.electionsutah.org/places/piute/junction/"
+    },
+    {
+      "name": "Kamas",
+      "url": "https://www.electionsutah.org/places/summit/kamas/"
+    },
+    {
+      "name": "Kanab",
+      "url": "https://www.electionsutah.org/places/kane/kanab/"
+    },
+    {
+      "name": "Kanarraville",
+      "url": "https://www.electionsutah.org/places/iron/kanarraville/"
+    },
+    {
+      "name": "Kane County",
+      "url": "https://www.electionsutah.org/places/kane/"
+    },
+    {
+      "name": "Kanosh",
+      "url": "https://www.electionsutah.org/places/millard/kanosh/"
+    },
+    {
+      "name": "Kaysville",
+      "url": "https://www.electionsutah.org/places/davis/kaysville/"
+    },
+    {
+      "name": "Kearns",
+      "url": "https://www.electionsutah.org/places/salt-lake/kearns/"
+    },
+    {
+      "name": "Kingston",
+      "url": "https://www.electionsutah.org/places/piute/kingston/"
+    },
+    {
+      "name": "Koosharem",
+      "url": "https://www.electionsutah.org/places/sevier/koosharem/"
+    },
+    {
+      "name": "La Verkin",
+      "url": "https://www.electionsutah.org/places/washington/la-verkin/"
+    },
+    {
+      "name": "Lake Point",
+      "url": "https://www.electionsutah.org/places/tooele/lake-point/"
+    },
+    {
+      "name": "Laketown",
+      "url": "https://www.electionsutah.org/places/rich/laketown/"
+    },
+    {
+      "name": "Layton",
+      "url": "https://www.electionsutah.org/places/davis/layton/"
+    },
+    {
+      "name": "Leamington",
+      "url": "https://www.electionsutah.org/places/millard/leamington/"
+    },
+    {
+      "name": "Leeds",
+      "url": "https://www.electionsutah.org/places/washington/leeds/"
+    },
+    {
+      "name": "Lehi",
+      "url": "https://www.electionsutah.org/places/utah/lehi/"
+    },
+    {
+      "name": "Levan",
+      "url": "https://www.electionsutah.org/places/juab/levan/"
+    },
+    {
       "name": "Lewiston",
       "url": "https://www.electionsutah.org/places/cache/lewiston/"
+    },
+    {
+      "name": "Liberty",
+      "url": "https://www.electionsutah.org/places/weber/liberty/"
+    },
+    {
+      "name": "Lindon",
+      "url": "https://www.electionsutah.org/places/utah/lindon/"
+    },
+    {
+      "name": "Loa",
+      "url": "https://www.electionsutah.org/places/wayne/loa/"
     },
     {
       "name": "Logan",
       "url": "https://www.electionsutah.org/places/cache/logan/"
     },
     {
+      "name": "Lyman",
+      "url": "https://www.electionsutah.org/places/wayne/lyman/"
+    },
+    {
+      "name": "Lynndyl",
+      "url": "https://www.electionsutah.org/places/millard/lynndyl/"
+    },
+    {
+      "name": "Magna",
+      "url": "https://www.electionsutah.org/places/salt-lake/magna/"
+    },
+    {
+      "name": "Manila",
+      "url": "https://www.electionsutah.org/places/daggett/manila/"
+    },
+    {
+      "name": "Manti",
+      "url": "https://www.electionsutah.org/places/sanpete/manti/"
+    },
+    {
+      "name": "Mantua",
+      "url": "https://www.electionsutah.org/places/box-elder/mantua/"
+    },
+    {
+      "name": "Mapleton",
+      "url": "https://www.electionsutah.org/places/utah/mapleton/"
+    },
+    {
+      "name": "Marriott-Slaterville",
+      "url": "https://www.electionsutah.org/places/weber/marriott-slaterville/"
+    },
+    {
+      "name": "Marysvale",
+      "url": "https://www.electionsutah.org/places/piute/marysvale/"
+    },
+    {
+      "name": "Mayfield",
+      "url": "https://www.electionsutah.org/places/sanpete/mayfield/"
+    },
+    {
+      "name": "Meadow",
+      "url": "https://www.electionsutah.org/places/millard/meadow/"
+    },
+    {
       "name": "Mendon",
       "url": "https://www.electionsutah.org/places/cache/mendon/"
     },
     {
+      "name": "Midvale",
+      "url": "https://www.electionsutah.org/places/salt-lake/midvale/"
+    },
+    {
+      "name": "Midway",
+      "url": "https://www.electionsutah.org/places/wasatch/midway/"
+    },
+    {
+      "name": "Milford",
+      "url": "https://www.electionsutah.org/places/beaver/milford/"
+    },
+    {
+      "name": "Millard County",
+      "url": "https://www.electionsutah.org/places/millard/"
+    },
+    {
+      "name": "Millcreek",
+      "url": "https://www.electionsutah.org/places/salt-lake/millcreek/"
+    },
+    {
       "name": "Millville",
       "url": "https://www.electionsutah.org/places/cache/millville/"
+    },
+    {
+      "name": "Minersville",
+      "url": "https://www.electionsutah.org/places/beaver/minersville/"
+    },
+    {
+      "name": "Moab",
+      "url": "https://www.electionsutah.org/places/grand/moab/"
+    },
+    {
+      "name": "Mona",
+      "url": "https://www.electionsutah.org/places/juab/mona/"
+    },
+    {
+      "name": "Monroe",
+      "url": "https://www.electionsutah.org/places/sevier/monroe/"
+    },
+    {
+      "name": "Monticello",
+      "url": "https://www.electionsutah.org/places/san-juan/monticello/"
+    },
+    {
+      "name": "Morgan",
+      "url": "https://www.electionsutah.org/places/morgan/morgan/"
+    },
+    {
+      "name": "Morgan County",
+      "url": "https://www.electionsutah.org/places/morgan/"
+    },
+    {
+      "name": "Moroni",
+      "url": "https://www.electionsutah.org/places/sanpete/moroni/"
+    },
+    {
+      "name": "Mount Pleasant",
+      "url": "https://www.electionsutah.org/places/sanpete/mount-pleasant/"
+    },
+    {
+      "name": "Murray",
+      "url": "https://www.electionsutah.org/places/salt-lake/murray/"
+    },
+    {
+      "name": "Myton",
+      "url": "https://www.electionsutah.org/places/duchesne/myton/"
+    },
+    {
+      "name": "Naples",
+      "url": "https://www.electionsutah.org/places/uintah/naples/"
+    },
+    {
+      "name": "Nephi",
+      "url": "https://www.electionsutah.org/places/juab/nephi/"
+    },
+    {
+      "name": "New Harmony",
+      "url": "https://www.electionsutah.org/places/washington/new-harmony/"
     },
     {
       "name": "Newton",
@@ -244,896 +740,20 @@
       "url": "https://www.electionsutah.org/places/cache/north-logan/"
     },
     {
-      "name": "Paradise",
-      "url": "https://www.electionsutah.org/places/cache/paradise/"
-    },
-    {
-      "name": "Providence",
-      "url": "https://www.electionsutah.org/places/cache/providence/"
-    },
-    {
-      "name": "Richmond",
-      "url": "https://www.electionsutah.org/places/cache/richmond/"
-    },
-    {
-      "name": "River Heights",
-      "url": "https://www.electionsutah.org/places/cache/river-heights/"
-    },
-    {
-      "name": "Smithfield",
-      "url": "https://www.electionsutah.org/places/cache/smithfield/"
-    },
-    {
-      "name": "Trenton",
-      "url": "https://www.electionsutah.org/places/cache/trenton/"
-    },
-    {
-      "name": "Wellsville",
-      "url": "https://www.electionsutah.org/places/cache/wellsville/"
-    },
-    {
-      "name": "East Carbon",
-      "url": "https://www.electionsutah.org/places/carbon/east-carbon/"
-    },
-    {
-      "name": "Helper",
-      "url": "https://www.electionsutah.org/places/carbon/helper/"
-    },
-    {
-      "name": "Hiawatha",
-      "url": "https://www.electionsutah.org/places/carbon/hiawatha/"
-    },
-    {
-      "name": "Price",
-      "url": "https://www.electionsutah.org/places/carbon/price/"
-    },
-    {
-      "name": "Scofield",
-      "url": "https://www.electionsutah.org/places/carbon/scofield/"
-    },
-    {
-      "name": "Sunnyside",
-      "url": "https://www.electionsutah.org/places/carbon/sunnyside/"
-    },
-    {
-      "name": "Wellington",
-      "url": "https://www.electionsutah.org/places/carbon/wellington/"
-    },
-    {
-      "name": "Dutch John",
-      "url": "https://www.electionsutah.org/places/daggett/dutch-john/"
-    },
-    {
-      "name": "Manila",
-      "url": "https://www.electionsutah.org/places/daggett/manila/"
-    },
-    {
-      "name": "Bountiful",
-      "url": "https://www.electionsutah.org/places/davis/bountiful/"
-    },
-    {
-      "name": "Centerville",
-      "url": "https://www.electionsutah.org/places/davis/centerville/"
-    },
-    {
-      "name": "Clearfield",
-      "url": "https://www.electionsutah.org/places/davis/clearfield/"
-    },
-    {
-      "name": "Clinton",
-      "url": "https://www.electionsutah.org/places/davis/clinton/"
-    },
-    {
-      "name": "Farmington",
-      "url": "https://www.electionsutah.org/places/davis/farmington/"
-    },
-    {
-      "name": "Fruit Heights",
-      "url": "https://www.electionsutah.org/places/davis/fruit-heights/"
-    },
-    {
-      "name": "Kaysville",
-      "url": "https://www.electionsutah.org/places/davis/kaysville/"
-    },
-    {
-      "name": "Layton",
-      "url": "https://www.electionsutah.org/places/davis/layton/"
+      "name": "North Ogden",
+      "url": "https://www.electionsutah.org/places/weber/north-ogden/"
     },
     {
       "name": "North Salt Lake",
-      "url": "https://www.electionsutah.org/places/salt-lake/north-salt-lake/"
-    },
-    {
-      "name": "South Weber",
-      "url": "https://www.electionsutah.org/places/davis/south-weber/"
-    },
-    {
-      "name": "Sunset",
-      "url": "https://www.electionsutah.org/places/davis/sunset/"
-    },
-    {
-      "name": "Syracuse",
-      "url": "https://www.electionsutah.org/places/davis/syracuse/"
-    },
-    {
-      "name": "West Bountiful",
-      "url": "https://www.electionsutah.org/places/davis/west-bountiful/"
-    },
-    {
-      "name": "West Point",
-      "url": "https://www.electionsutah.org/places/davis/west-point/"
-    },
-    {
-      "name": "Woods Cross",
-      "url": "https://www.electionsutah.org/places/davis/woods-cross/"
-    },
-    {
-      "name": "Altamont",
-      "url": "https://www.electionsutah.org/places/duchesne/altamont/"
-    },
-    {
-      "name": "Duchesne",
-      "url": "https://www.electionsutah.org/places/duchesne/duchesne/"
-    },
-    {
-      "name": "Myton",
-      "url": "https://www.electionsutah.org/places/duchesne/myton/"
-    },
-    {
-      "name": "Roosevelt",
-      "url": "https://www.electionsutah.org/places/duchesne/roosevelt/"
-    },
-    {
-      "name": "Tabiona",
-      "url": "https://www.electionsutah.org/places/duchesne/tabiona/"
-    },
-    {
-      "name": "Castle Dale",
-      "url": "https://www.electionsutah.org/places/emery/castle-dale/"
-    },
-    {
-      "name": "Clawson",
-      "url": "https://www.electionsutah.org/places/emery/clawson/"
-    },
-    {
-      "name": "Cleveland",
-      "url": "https://www.electionsutah.org/places/emery/cleveland/"
-    },
-    {
-      "name": "Elmo",
-      "url": "https://www.electionsutah.org/places/emery/elmo/"
-    },
-    {
-      "name": "Emery",
-      "url": "https://www.electionsutah.org/places/emery/emery/"
-    },
-    {
-      "name": "Ferron",
-      "url": "https://www.electionsutah.org/places/emery/ferron/"
-    },
-    {
-      "name": "Green River",
-      "url": "https://www.electionsutah.org/places/emery/green-river/"
-    },
-    {
-      "name": "Huntington",
-      "url": "https://www.electionsutah.org/places/emery/huntington/"
-    },
-    {
-      "name": "Orangeville",
-      "url": "https://www.electionsutah.org/places/emery/orangeville/"
-    },
-    {
-      "name": "Antimony",
-      "url": "https://www.electionsutah.org/places/garfield/antimony/"
-    },
-    {
-      "name": "Boulder",
-      "url": "https://www.electionsutah.org/places/garfield/boulder/"
-    },
-    {
-      "name": "Bryce Canyon City",
-      "url": "https://www.electionsutah.org/places/garfield/bryce-canyon-city/"
-    },
-    {
-      "name": "Cannonville",
-      "url": "https://www.electionsutah.org/places/garfield/cannonville/"
-    },
-    {
-      "name": "Escalante",
-      "url": "https://www.electionsutah.org/places/garfield/escalante/"
-    },
-    {
-      "name": "Hatch",
-      "url": "https://www.electionsutah.org/places/garfield/hatch/"
-    },
-    {
-      "name": "Henrieville",
-      "url": "https://www.electionsutah.org/places/garfield/henrieville/"
-    },
-    {
-      "name": "Panguitch",
-      "url": "https://www.electionsutah.org/places/garfield/panguitch/"
-    },
-    {
-      "name": "Tropic",
-      "url": "https://www.electionsutah.org/places/garfield/tropic/"
-    },
-    {
-      "name": "Castle Valley",
-      "url": "https://www.electionsutah.org/places/grand/castle-valley/"
-    },
-    {
-      "name": "Moab",
-      "url": "https://www.electionsutah.org/places/grand/moab/"
-    },
-    {
-      "name": "Brian Head",
-      "url": "https://www.electionsutah.org/places/iron/brian-head/"
-    },
-    {
-      "name": "Cedar City",
-      "url": "https://www.electionsutah.org/places/iron/cedar-city/"
-    },
-    {
-      "name": "Enoch",
-      "url": "https://www.electionsutah.org/places/iron/enoch/"
-    },
-    {
-      "name": "Kanarraville",
-      "url": "https://www.electionsutah.org/places/iron/kanarraville/"
-    },
-    {
-      "name": "Paragonah",
-      "url": "https://www.electionsutah.org/places/iron/paragonah/"
-    },
-    {
-      "name": "Parowan",
-      "url": "https://www.electionsutah.org/places/iron/parowan/"
-    },
-    {
-      "name": "Eureka",
-      "url": "https://www.electionsutah.org/places/juab/eureka/"
-    },
-    {
-      "name": "Levan",
-      "url": "https://www.electionsutah.org/places/juab/levan/"
-    },
-    {
-      "name": "Mona",
-      "url": "https://www.electionsutah.org/places/juab/mona/"
-    },
-    {
-      "name": "Nephi",
-      "url": "https://www.electionsutah.org/places/juab/nephi/"
-    },
-    {
-      "name": "Rocky Ridge",
-      "url": "https://www.electionsutah.org/places/juab/rocky-ridge/"
-    },
-    {
-      "name": "Alton",
-      "url": "https://www.electionsutah.org/places/kane/alton/"
-    },
-    {
-      "name": "Big Water",
-      "url": "https://www.electionsutah.org/places/kane/big-water/"
-    },
-    {
-      "name": "Glendale",
-      "url": "https://www.electionsutah.org/places/kane/glendale/"
-    },
-    {
-      "name": "Kanab",
-      "url": "https://www.electionsutah.org/places/kane/kanab/"
-    },
-    {
-      "name": "Orderville",
-      "url": "https://www.electionsutah.org/places/kane/orderville/"
-    },
-    {
-      "name": "Delta",
-      "url": "https://www.electionsutah.org/places/millard/delta/"
-    },
-    {
-      "name": "Fillmore",
-      "url": "https://www.electionsutah.org/places/millard/fillmore/"
-    },
-    {
-      "name": "Hinckley",
-      "url": "https://www.electionsutah.org/places/millard/hinckley/"
-    },
-    {
-      "name": "Holden",
-      "url": "https://www.electionsutah.org/places/millard/holden/"
-    },
-    {
-      "name": "Kanosh",
-      "url": "https://www.electionsutah.org/places/millard/kanosh/"
-    },
-    {
-      "name": "Leamington",
-      "url": "https://www.electionsutah.org/places/millard/leamington/"
-    },
-    {
-      "name": "Lynndyl",
-      "url": "https://www.electionsutah.org/places/millard/lynndyl/"
-    },
-    {
-      "name": "Meadow",
-      "url": "https://www.electionsutah.org/places/millard/meadow/"
+      "url": "https://www.electionsutah.org/places/davis/north-salt-lake/"
     },
     {
       "name": "Oak City",
       "url": "https://www.electionsutah.org/places/millard/oak-city/"
     },
     {
-      "name": "Scipio",
-      "url": "https://www.electionsutah.org/places/millard/scipio/"
-    },
-    {
-      "name": "Morgan",
-      "url": "https://www.electionsutah.org/places/morgan/morgan/"
-    },
-    {
-      "name": "Circleville",
-      "url": "https://www.electionsutah.org/places/piute/circleville/"
-    },
-    {
-      "name": "Junction",
-      "url": "https://www.electionsutah.org/places/piute/junction/"
-    },
-    {
-      "name": "Kingston",
-      "url": "https://www.electionsutah.org/places/piute/kingston/"
-    },
-    {
-      "name": "Marysvale",
-      "url": "https://www.electionsutah.org/places/piute/marysvale/"
-    },
-    {
-      "name": "Garden City",
-      "url": "https://www.electionsutah.org/places/rich/garden-city/"
-    },
-    {
-      "name": "Laketown",
-      "url": "https://www.electionsutah.org/places/rich/laketown/"
-    },
-    {
-      "name": "Randolph",
-      "url": "https://www.electionsutah.org/places/rich/randolph/"
-    },
-    {
-      "name": "Woodruff",
-      "url": "https://www.electionsutah.org/places/rich/woodruff/"
-    },
-    {
-      "name": "Alta",
-      "url": "https://www.electionsutah.org/places/salt-lake/alta/"
-    },
-    {
-      "name": "Bluffdale",
-      "url": "https://www.electionsutah.org/places/salt-lake/bluffdale/"
-    },
-    {
-      "name": "Brighton",
-      "url": "https://www.electionsutah.org/places/salt-lake/brighton/"
-    },
-    {
-      "name": "Copperton",
-      "url": "https://www.electionsutah.org/places/salt-lake/copperton/"
-    },
-    {
-      "name": "Cottonwood Heights",
-      "url": "https://www.electionsutah.org/places/salt-lake/cottonwood-heights/"
-    },
-    {
-      "name": "Draper",
-      "url": "https://www.electionsutah.org/places/salt-lake/draper/"
-    },
-    {
-      "name": "Emigration Canyon",
-      "url": "https://www.electionsutah.org/places/salt-lake/emigration-canyon/"
-    },
-    {
-      "name": "Herriman",
-      "url": "https://www.electionsutah.org/places/salt-lake/herriman/"
-    },
-    {
-      "name": "Holladay",
-      "url": "https://www.electionsutah.org/places/salt-lake/holladay/"
-    },
-    {
-      "name": "Kearns",
-      "url": "https://www.electionsutah.org/places/salt-lake/kearns/"
-    },
-    {
-      "name": "Magna",
-      "url": "https://www.electionsutah.org/places/salt-lake/magna/"
-    },
-    {
-      "name": "Midvale",
-      "url": "https://www.electionsutah.org/places/salt-lake/midvale/"
-    },
-    {
-      "name": "Millcreek",
-      "url": "https://www.electionsutah.org/places/salt-lake/millcreek/"
-    },
-    {
-      "name": "Murray",
-      "url": "https://www.electionsutah.org/places/salt-lake/murray/"
-    },
-    {
-      "name": "Riverton",
-      "url": "https://www.electionsutah.org/places/salt-lake/riverton/"
-    },
-    {
-      "name": "Salt Lake City",
-      "url": "https://www.electionsutah.org/places/salt-lake/salt-lake-city/"
-    },
-    {
-      "name": "Sandy",
-      "url": "https://www.electionsutah.org/places/salt-lake/sandy/"
-    },
-    {
-      "name": "South Jordan",
-      "url": "https://www.electionsutah.org/places/salt-lake/south-jordan/"
-    },
-    {
-      "name": "South Salt Lake",
-      "url": "https://www.electionsutah.org/places/salt-lake/south-salt-lake/"
-    },
-    {
-      "name": "Taylorsville",
-      "url": "https://www.electionsutah.org/places/salt-lake/taylorsville/"
-    },
-    {
-      "name": "West Jordan",
-      "url": "https://www.electionsutah.org/places/salt-lake/west-jordan/"
-    },
-    {
-      "name": "West Valley City",
-      "url": "https://www.electionsutah.org/places/salt-lake/west-valley-city/"
-    },
-    {
-      "name": "White City",
-      "url": "https://www.electionsutah.org/places/salt-lake/white-city/"
-    },
-    {
-      "name": "Blanding",
-      "url": "https://www.electionsutah.org/places/san-juan/blanding/"
-    },
-    {
-      "name": "Bluff",
-      "url": "https://www.electionsutah.org/places/san-juan/bluff/"
-    },
-    {
-      "name": "Monticello",
-      "url": "https://www.electionsutah.org/places/san-juan/monticello/"
-    },
-    {
-      "name": "Centerfield",
-      "url": "https://www.electionsutah.org/places/sanpete/centerfield/"
-    },
-    {
-      "name": "Ephraim",
-      "url": "https://www.electionsutah.org/places/sanpete/ephraim/"
-    },
-    {
-      "name": "Fairview",
-      "url": "https://www.electionsutah.org/places/sanpete/fairview/"
-    },
-    {
-      "name": "Fayette",
-      "url": "https://www.electionsutah.org/places/sanpete/fayette/"
-    },
-    {
-      "name": "Fountain Green",
-      "url": "https://www.electionsutah.org/places/sanpete/fountain-green/"
-    },
-    {
-      "name": "Gunnison",
-      "url": "https://www.electionsutah.org/places/sanpete/gunnison/"
-    },
-    {
-      "name": "Manti",
-      "url": "https://www.electionsutah.org/places/sanpete/manti/"
-    },
-    {
-      "name": "Mayfield",
-      "url": "https://www.electionsutah.org/places/sanpete/mayfield/"
-    },
-    {
-      "name": "Moroni",
-      "url": "https://www.electionsutah.org/places/sanpete/moroni/"
-    },
-    {
-      "name": "Mount Pleasant",
-      "url": "https://www.electionsutah.org/places/sanpete/mount-pleasant/"
-    },
-    {
-      "name": "Spring City",
-      "url": "https://www.electionsutah.org/places/sanpete/spring-city/"
-    },
-    {
-      "name": "Sterling",
-      "url": "https://www.electionsutah.org/places/sanpete/sterling/"
-    },
-    {
-      "name": "Wales",
-      "url": "https://www.electionsutah.org/places/sanpete/wales/"
-    },
-    {
-      "name": "Annabella",
-      "url": "https://www.electionsutah.org/places/sevier/annabella/"
-    },
-    {
-      "name": "Aurora",
-      "url": "https://www.electionsutah.org/places/sevier/aurora/"
-    },
-    {
-      "name": "Central Valley",
-      "url": "https://www.electionsutah.org/places/sevier/central-valley/"
-    },
-    {
-      "name": "Elsinore",
-      "url": "https://www.electionsutah.org/places/sevier/elsinore/"
-    },
-    {
-      "name": "Glenwood",
-      "url": "https://www.electionsutah.org/places/sevier/glenwood/"
-    },
-    {
-      "name": "Joseph",
-      "url": "https://www.electionsutah.org/places/sevier/joseph/"
-    },
-    {
-      "name": "Koosharem",
-      "url": "https://www.electionsutah.org/places/sevier/koosharem/"
-    },
-    {
-      "name": "Monroe",
-      "url": "https://www.electionsutah.org/places/sevier/monroe/"
-    },
-    {
-      "name": "Redmond",
-      "url": "https://www.electionsutah.org/places/sevier/redmond/"
-    },
-    {
-      "name": "Richfield",
-      "url": "https://www.electionsutah.org/places/sevier/richfield/"
-    },
-    {
-      "name": "Salina",
-      "url": "https://www.electionsutah.org/places/sevier/salina/"
-    },
-    {
-      "name": "Sigurd",
-      "url": "https://www.electionsutah.org/places/sevier/sigurd/"
-    },
-    {
-      "name": "Coalville",
-      "url": "https://www.electionsutah.org/places/summit/coalville/"
-    },
-    {
-      "name": "Francis",
-      "url": "https://www.electionsutah.org/places/summit/francis/"
-    },
-    {
-      "name": "Henefer",
-      "url": "https://www.electionsutah.org/places/summit/henefer/"
-    },
-    {
-      "name": "Kamas",
-      "url": "https://www.electionsutah.org/places/summit/kamas/"
-    },
-    {
       "name": "Oakley",
       "url": "https://www.electionsutah.org/places/summit/oakley/"
-    },
-    {
-      "name": "Park City",
-      "url": "https://www.electionsutah.org/places/summit/park-city/"
-    },
-    {
-      "name": "Erda",
-      "url": "https://www.electionsutah.org/places/tooele/erda/"
-    },
-    {
-      "name": "Grantsville",
-      "url": "https://www.electionsutah.org/places/tooele/grantsville/"
-    },
-    {
-      "name": "Lake Point",
-      "url": "https://www.electionsutah.org/places/tooele/lake-point/"
-    },
-    {
-      "name": "Ophir",
-      "url": "https://www.electionsutah.org/places/tooele/ophir/"
-    },
-    {
-      "name": "Rush Valley",
-      "url": "https://www.electionsutah.org/places/tooele/rush-valley/"
-    },
-    {
-      "name": "Stansbury Park",
-      "url": "https://www.electionsutah.org/places/tooele/stansbury-park/"
-    },
-    {
-      "name": "Stockton",
-      "url": "https://www.electionsutah.org/places/tooele/stockton/"
-    },
-    {
-      "name": "Tooele",
-      "url": "https://www.electionsutah.org/places/tooele/tooele/"
-    },
-    {
-      "name": "Vernon",
-      "url": "https://www.electionsutah.org/places/tooele/vernon/"
-    },
-    {
-      "name": "Wendover",
-      "url": "https://www.electionsutah.org/places/tooele/wendover/"
-    },
-    {
-      "name": "Ballard",
-      "url": "https://www.electionsutah.org/places/uintah/ballard/"
-    },
-    {
-      "name": "Jensen",
-      "url": "https://www.electionsutah.org/places/uintah/jensen/"
-    },
-    {
-      "name": "Naples",
-      "url": "https://www.electionsutah.org/places/uintah/naples/"
-    },
-    {
-      "name": "Vernal",
-      "url": "https://www.electionsutah.org/places/uintah/vernal/"
-    },
-    {
-      "name": "Alpine",
-      "url": "https://www.electionsutah.org/places/utah/alpine/"
-    },
-    {
-      "name": "American Fork",
-      "url": "https://www.electionsutah.org/places/utah/american-fork/"
-    },
-    {
-      "name": "Cedar Fort",
-      "url": "https://www.electionsutah.org/places/utah/cedar-fort/"
-    },
-    {
-      "name": "Cedar Hills",
-      "url": "https://www.electionsutah.org/places/utah/cedar-hills/"
-    },
-    {
-      "name": "Eagle Mountain",
-      "url": "https://www.electionsutah.org/places/utah/eagle-mountain/"
-    },
-    {
-      "name": "Elk Ridge",
-      "url": "https://www.electionsutah.org/places/utah/elk-ridge/"
-    },
-    {
-      "name": "Fairfield",
-      "url": "https://www.electionsutah.org/places/utah/fairfield/"
-    },
-    {
-      "name": "Genola",
-      "url": "https://www.electionsutah.org/places/utah/genola/"
-    },
-    {
-      "name": "Goshen",
-      "url": "https://www.electionsutah.org/places/utah/goshen/"
-    },
-    {
-      "name": "Highland",
-      "url": "https://www.electionsutah.org/places/utah/highland/"
-    },
-    {
-      "name": "Lehi",
-      "url": "https://www.electionsutah.org/places/utah/lehi/"
-    },
-    {
-      "name": "Lindon",
-      "url": "https://www.electionsutah.org/places/utah/lindon/"
-    },
-    {
-      "name": "Mapleton",
-      "url": "https://www.electionsutah.org/places/utah/mapleton/"
-    },
-    {
-      "name": "Orem",
-      "url": "https://www.electionsutah.org/places/utah/orem/"
-    },
-    {
-      "name": "Payson",
-      "url": "https://www.electionsutah.org/places/utah/payson/"
-    },
-    {
-      "name": "Pleasant Grove",
-      "url": "https://www.electionsutah.org/places/utah/pleasant-grove/"
-    },
-    {
-      "name": "Provo",
-      "url": "https://www.electionsutah.org/places/utah/provo/"
-    },
-    {
-      "name": "Salem",
-      "url": "https://www.electionsutah.org/places/utah/salem/"
-    },
-    {
-      "name": "Santaquin",
-      "url": "https://www.electionsutah.org/places/utah/santaquin/"
-    },
-    {
-      "name": "Saratoga Springs",
-      "url": "https://www.electionsutah.org/places/utah/saratoga-springs/"
-    },
-    {
-      "name": "Spanish Fork",
-      "url": "https://www.electionsutah.org/places/utah/spanish-fork/"
-    },
-    {
-      "name": "Spring Lake",
-      "url": "https://www.electionsutah.org/places/utah/spring-lake/"
-    },
-    {
-      "name": "Springville",
-      "url": "https://www.electionsutah.org/places/utah/springville/"
-    },
-    {
-      "name": "Vineyard",
-      "url": "https://www.electionsutah.org/places/utah/vineyard/"
-    },
-    {
-      "name": "Woodland Hills",
-      "url": "https://www.electionsutah.org/places/utah/woodland-hills/"
-    },
-    {
-      "name": "Charleston",
-      "url": "https://www.electionsutah.org/places/wasatch/charleston/"
-    },
-    {
-      "name": "Daniel",
-      "url": "https://www.electionsutah.org/places/wasatch/daniel/"
-    },
-    {
-      "name": "Heber City",
-      "url": "https://www.electionsutah.org/places/wasatch/heber-city/"
-    },
-    {
-      "name": "Hideout",
-      "url": "https://www.electionsutah.org/places/wasatch/hideout/"
-    },
-    {
-      "name": "Independence",
-      "url": "https://www.electionsutah.org/places/wasatch/independence/"
-    },
-    {
-      "name": "Interlaken",
-      "url": "https://www.electionsutah.org/places/wasatch/interlaken/"
-    },
-    {
-      "name": "Midway",
-      "url": "https://www.electionsutah.org/places/wasatch/midway/"
-    },
-    {
-      "name": "Wallsburg",
-      "url": "https://www.electionsutah.org/places/wasatch/wallsburg/"
-    },
-    {
-      "name": "Apple Valley",
-      "url": "https://www.electionsutah.org/places/washington/apple-valley/"
-    },
-    {
-      "name": "Enterprise",
-      "url": "https://www.electionsutah.org/places/washington/enterprise/"
-    },
-    {
-      "name": "Hildale",
-      "url": "https://www.electionsutah.org/places/washington/hildale/"
-    },
-    {
-      "name": "Hurricane",
-      "url": "https://www.electionsutah.org/places/washington/hurricane/"
-    },
-    {
-      "name": "Ivins",
-      "url": "https://www.electionsutah.org/places/washington/ivins/"
-    },
-    {
-      "name": "La Verkin",
-      "url": "https://www.electionsutah.org/places/washington/la-verkin/"
-    },
-    {
-      "name": "Leeds",
-      "url": "https://www.electionsutah.org/places/washington/leeds/"
-    },
-    {
-      "name": "New Harmony",
-      "url": "https://www.electionsutah.org/places/washington/new-harmony/"
-    },
-    {
-      "name": "Rockville",
-      "url": "https://www.electionsutah.org/places/washington/rockville/"
-    },
-    {
-      "name": "Santa Clara",
-      "url": "https://www.electionsutah.org/places/washington/santa-clara/"
-    },
-    {
-      "name": "Springdale",
-      "url": "https://www.electionsutah.org/places/washington/springdale/"
-    },
-    {
-      "name": "St. George",
-      "url": "https://www.electionsutah.org/places/washington/st-george/"
-    },
-    {
-      "name": "Toquerville",
-      "url": "https://www.electionsutah.org/places/washington/toquerville/"
-    },
-    {
-      "name": "Virgin",
-      "url": "https://www.electionsutah.org/places/washington/virgin/"
-    },
-    {
-      "name": "Washington",
-      "url": "https://www.electionsutah.org/places/washington/washington/"
-    },
-    {
-      "name": "Bicknell",
-      "url": "https://www.electionsutah.org/places/wayne/bicknell/"
-    },
-    {
-      "name": "Hanksville",
-      "url": "https://www.electionsutah.org/places/wayne/hanksville/"
-    },
-    {
-      "name": "Loa",
-      "url": "https://www.electionsutah.org/places/wayne/loa/"
-    },
-    {
-      "name": "Lyman",
-      "url": "https://www.electionsutah.org/places/wayne/lyman/"
-    },
-    {
-      "name": "Torrey",
-      "url": "https://www.electionsutah.org/places/wayne/torrey/"
-    },
-    {
-      "name": "Eden",
-      "url": "https://www.electionsutah.org/places/weber/eden/"
-    },
-    {
-      "name": "Farr West",
-      "url": "https://www.electionsutah.org/places/weber/farr-west/"
-    },
-    {
-      "name": "Harrisville",
-      "url": "https://www.electionsutah.org/places/weber/harrisville/"
-    },
-    {
-      "name": "Hooper",
-      "url": "https://www.electionsutah.org/places/weber/hooper/"
-    },
-    {
-      "name": "Huntsville",
-      "url": "https://www.electionsutah.org/places/weber/huntsville/"
-    },
-    {
-      "name": "Liberty",
-      "url": "https://www.electionsutah.org/places/weber/liberty/"
-    },
-    {
-      "name": "Marriott-Slaterville",
-      "url": "https://www.electionsutah.org/places/weber/marriott-slaterville/"
-    },
-    {
-      "name": "North Ogden",
-      "url": "https://www.electionsutah.org/places/weber/north-ogden/"
     },
     {
       "name": "Ogden",
@@ -1144,36 +764,416 @@
       "url": "https://www.electionsutah.org/places/weber/ogden-valley-city/"
     },
     {
+      "name": "Ophir",
+      "url": "https://www.electionsutah.org/places/tooele/ophir/"
+    },
+    {
+      "name": "Orangeville",
+      "url": "https://www.electionsutah.org/places/emery/orangeville/"
+    },
+    {
+      "name": "Orderville",
+      "url": "https://www.electionsutah.org/places/kane/orderville/"
+    },
+    {
+      "name": "Orem",
+      "url": "https://www.electionsutah.org/places/utah/orem/"
+    },
+    {
+      "name": "Panguitch",
+      "url": "https://www.electionsutah.org/places/garfield/panguitch/"
+    },
+    {
+      "name": "Paradise",
+      "url": "https://www.electionsutah.org/places/cache/paradise/"
+    },
+    {
+      "name": "Paragonah",
+      "url": "https://www.electionsutah.org/places/iron/paragonah/"
+    },
+    {
+      "name": "Park City",
+      "url": "https://www.electionsutah.org/places/summit/park-city/"
+    },
+    {
+      "name": "Parowan",
+      "url": "https://www.electionsutah.org/places/iron/parowan/"
+    },
+    {
+      "name": "Payson",
+      "url": "https://www.electionsutah.org/places/utah/payson/"
+    },
+    {
+      "name": "Perry",
+      "url": "https://www.electionsutah.org/places/box-elder/perry/"
+    },
+    {
+      "name": "Piute County",
+      "url": "https://www.electionsutah.org/places/piute/"
+    },
+    {
       "name": "Plain City",
       "url": "https://www.electionsutah.org/places/weber/plain-city/"
+    },
+    {
+      "name": "Pleasant Grove",
+      "url": "https://www.electionsutah.org/places/utah/pleasant-grove/"
     },
     {
       "name": "Pleasant View",
       "url": "https://www.electionsutah.org/places/weber/pleasant-view/"
     },
     {
+      "name": "Plymouth",
+      "url": "https://www.electionsutah.org/places/box-elder/plymouth/"
+    },
+    {
+      "name": "Portage",
+      "url": "https://www.electionsutah.org/places/box-elder/portage/"
+    },
+    {
+      "name": "Price",
+      "url": "https://www.electionsutah.org/places/carbon/price/"
+    },
+    {
+      "name": "Providence",
+      "url": "https://www.electionsutah.org/places/cache/providence/"
+    },
+    {
+      "name": "Provo",
+      "url": "https://www.electionsutah.org/places/utah/provo/"
+    },
+    {
+      "name": "Randolph",
+      "url": "https://www.electionsutah.org/places/rich/randolph/"
+    },
+    {
+      "name": "Redmond",
+      "url": "https://www.electionsutah.org/places/sevier/redmond/"
+    },
+    {
+      "name": "Rich County",
+      "url": "https://www.electionsutah.org/places/rich/"
+    },
+    {
+      "name": "Richfield",
+      "url": "https://www.electionsutah.org/places/sevier/richfield/"
+    },
+    {
+      "name": "Richmond",
+      "url": "https://www.electionsutah.org/places/cache/richmond/"
+    },
+    {
+      "name": "River Heights",
+      "url": "https://www.electionsutah.org/places/cache/river-heights/"
+    },
+    {
       "name": "Riverdale",
       "url": "https://www.electionsutah.org/places/weber/riverdale/"
+    },
+    {
+      "name": "Riverton",
+      "url": "https://www.electionsutah.org/places/salt-lake/riverton/"
+    },
+    {
+      "name": "Rockville",
+      "url": "https://www.electionsutah.org/places/washington/rockville/"
+    },
+    {
+      "name": "Rocky Ridge",
+      "url": "https://www.electionsutah.org/places/juab/rocky-ridge/"
+    },
+    {
+      "name": "Roosevelt",
+      "url": "https://www.electionsutah.org/places/duchesne/roosevelt/"
     },
     {
       "name": "Roy",
       "url": "https://www.electionsutah.org/places/weber/roy/"
     },
     {
+      "name": "Rush Valley",
+      "url": "https://www.electionsutah.org/places/tooele/rush-valley/"
+    },
+    {
+      "name": "Salem",
+      "url": "https://www.electionsutah.org/places/utah/salem/"
+    },
+    {
+      "name": "Salina",
+      "url": "https://www.electionsutah.org/places/sevier/salina/"
+    },
+    {
+      "name": "Salt Lake City",
+      "url": "https://www.electionsutah.org/places/salt-lake/salt-lake-city/"
+    },
+    {
+      "name": "Salt Lake County",
+      "url": "https://www.electionsutah.org/places/salt-lake/"
+    },
+    {
+      "name": "San Juan County",
+      "url": "https://www.electionsutah.org/places/san-juan/"
+    },
+    {
+      "name": "Sandy",
+      "url": "https://www.electionsutah.org/places/salt-lake/sandy/"
+    },
+    {
+      "name": "Sanpete County",
+      "url": "https://www.electionsutah.org/places/sanpete/"
+    },
+    {
+      "name": "Santa Clara",
+      "url": "https://www.electionsutah.org/places/washington/santa-clara/"
+    },
+    {
+      "name": "Santaquin",
+      "url": "https://www.electionsutah.org/places/utah/santaquin/"
+    },
+    {
+      "name": "Saratoga Springs",
+      "url": "https://www.electionsutah.org/places/utah/saratoga-springs/"
+    },
+    {
+      "name": "Scipio",
+      "url": "https://www.electionsutah.org/places/millard/scipio/"
+    },
+    {
+      "name": "Scofield",
+      "url": "https://www.electionsutah.org/places/carbon/scofield/"
+    },
+    {
+      "name": "Sevier County",
+      "url": "https://www.electionsutah.org/places/sevier/"
+    },
+    {
+      "name": "Sigurd",
+      "url": "https://www.electionsutah.org/places/sevier/sigurd/"
+    },
+    {
+      "name": "Smithfield",
+      "url": "https://www.electionsutah.org/places/cache/smithfield/"
+    },
+    {
+      "name": "Snowville",
+      "url": "https://www.electionsutah.org/places/box-elder/snowville/"
+    },
+    {
+      "name": "South Jordan",
+      "url": "https://www.electionsutah.org/places/salt-lake/south-jordan/"
+    },
+    {
       "name": "South Ogden",
       "url": "https://www.electionsutah.org/places/weber/south-ogden/"
+    },
+    {
+      "name": "South Salt Lake",
+      "url": "https://www.electionsutah.org/places/salt-lake/south-salt-lake/"
+    },
+    {
+      "name": "South Weber",
+      "url": "https://www.electionsutah.org/places/davis/south-weber/"
+    },
+    {
+      "name": "Spanish Fork",
+      "url": "https://www.electionsutah.org/places/utah/spanish-fork/"
+    },
+    {
+      "name": "Spring City",
+      "url": "https://www.electionsutah.org/places/sanpete/spring-city/"
+    },
+    {
+      "name": "Spring Lake",
+      "url": "https://www.electionsutah.org/places/utah/spring-lake/"
+    },
+    {
+      "name": "Springdale",
+      "url": "https://www.electionsutah.org/places/washington/springdale/"
+    },
+    {
+      "name": "Springville",
+      "url": "https://www.electionsutah.org/places/utah/springville/"
+    },
+    {
+      "name": "St. George",
+      "url": "https://www.electionsutah.org/places/washington/st-george/"
+    },
+    {
+      "name": "Stansbury Park",
+      "url": "https://www.electionsutah.org/places/tooele/stansbury-park/"
+    },
+    {
+      "name": "Sterling",
+      "url": "https://www.electionsutah.org/places/sanpete/sterling/"
+    },
+    {
+      "name": "Stockton",
+      "url": "https://www.electionsutah.org/places/tooele/stockton/"
+    },
+    {
+      "name": "Summit County",
+      "url": "https://www.electionsutah.org/places/summit/"
+    },
+    {
+      "name": "Sunnyside",
+      "url": "https://www.electionsutah.org/places/carbon/sunnyside/"
+    },
+    {
+      "name": "Sunset",
+      "url": "https://www.electionsutah.org/places/davis/sunset/"
+    },
+    {
+      "name": "Syracuse",
+      "url": "https://www.electionsutah.org/places/davis/syracuse/"
+    },
+    {
+      "name": "Tabiona",
+      "url": "https://www.electionsutah.org/places/duchesne/tabiona/"
+    },
+    {
+      "name": "Taylorsville",
+      "url": "https://www.electionsutah.org/places/salt-lake/taylorsville/"
+    },
+    {
+      "name": "Tooele",
+      "url": "https://www.electionsutah.org/places/tooele/tooele/"
+    },
+    {
+      "name": "Tooele County",
+      "url": "https://www.electionsutah.org/places/tooele/"
+    },
+    {
+      "name": "Toquerville",
+      "url": "https://www.electionsutah.org/places/washington/toquerville/"
+    },
+    {
+      "name": "Torrey",
+      "url": "https://www.electionsutah.org/places/wayne/torrey/"
+    },
+    {
+      "name": "Tremonton",
+      "url": "https://www.electionsutah.org/places/box-elder/tremonton/"
+    },
+    {
+      "name": "Trenton",
+      "url": "https://www.electionsutah.org/places/cache/trenton/"
+    },
+    {
+      "name": "Tropic",
+      "url": "https://www.electionsutah.org/places/garfield/tropic/"
     },
     {
       "name": "Uintah",
       "url": "https://www.electionsutah.org/places/weber/uintah/"
     },
     {
+      "name": "Uintah County",
+      "url": "https://www.electionsutah.org/places/uintah/"
+    },
+    {
+      "name": "Utah County",
+      "url": "https://www.electionsutah.org/places/utah/"
+    },
+    {
+      "name": "Vernal",
+      "url": "https://www.electionsutah.org/places/uintah/vernal/"
+    },
+    {
+      "name": "Vernon",
+      "url": "https://www.electionsutah.org/places/tooele/vernon/"
+    },
+    {
+      "name": "Vineyard",
+      "url": "https://www.electionsutah.org/places/utah/vineyard/"
+    },
+    {
+      "name": "Virgin",
+      "url": "https://www.electionsutah.org/places/washington/virgin/"
+    },
+    {
+      "name": "Wales",
+      "url": "https://www.electionsutah.org/places/sanpete/wales/"
+    },
+    {
+      "name": "Wallsburg",
+      "url": "https://www.electionsutah.org/places/wasatch/wallsburg/"
+    },
+    {
+      "name": "Wasatch County",
+      "url": "https://www.electionsutah.org/places/wasatch/"
+    },
+    {
+      "name": "Washington",
+      "url": "https://www.electionsutah.org/places/washington/washington/"
+    },
+    {
+      "name": "Washington County",
+      "url": "https://www.electionsutah.org/places/washington/"
+    },
+    {
       "name": "Washington Terrace",
       "url": "https://www.electionsutah.org/places/weber/washington-terrace/"
     },
     {
+      "name": "Wayne County",
+      "url": "https://www.electionsutah.org/places/wayne/"
+    },
+    {
+      "name": "Weber County",
+      "url": "https://www.electionsutah.org/places/weber/"
+    },
+    {
+      "name": "Wellington",
+      "url": "https://www.electionsutah.org/places/carbon/wellington/"
+    },
+    {
+      "name": "Wellsville",
+      "url": "https://www.electionsutah.org/places/cache/wellsville/"
+    },
+    {
+      "name": "Wendover",
+      "url": "https://www.electionsutah.org/places/tooele/wendover/"
+    },
+    {
+      "name": "West Bountiful",
+      "url": "https://www.electionsutah.org/places/davis/west-bountiful/"
+    },
+    {
       "name": "West Haven",
       "url": "https://www.electionsutah.org/places/weber/west-haven/"
+    },
+    {
+      "name": "West Jordan",
+      "url": "https://www.electionsutah.org/places/salt-lake/west-jordan/"
+    },
+    {
+      "name": "West Point",
+      "url": "https://www.electionsutah.org/places/davis/west-point/"
+    },
+    {
+      "name": "West Valley City",
+      "url": "https://www.electionsutah.org/places/salt-lake/west-valley-city/"
+    },
+    {
+      "name": "White City",
+      "url": "https://www.electionsutah.org/places/salt-lake/white-city/"
+    },
+    {
+      "name": "Willard",
+      "url": "https://www.electionsutah.org/places/box-elder/willard/"
+    },
+    {
+      "name": "Woodland Hills",
+      "url": "https://www.electionsutah.org/places/utah/woodland-hills/"
+    },
+    {
+      "name": "Woodruff",
+      "url": "https://www.electionsutah.org/places/rich/woodruff/"
+    },
+    {
+      "name": "Woods Cross",
+      "url": "https://www.electionsutah.org/places/davis/woods-cross/"
     },
     {
       "name": "Shane D. Baton",
@@ -1944,20 +1944,20 @@
     "withoutMunicipalFilings": 0,
     "byYear": {
       "1989": {
+        "municipalitiesWithRecords": 213,
+        "municipalitiesWithoutRecords": 44
+      },
+      "1991": {
         "municipalitiesWithRecords": 212,
         "municipalitiesWithoutRecords": 45
       },
-      "1991": {
-        "municipalitiesWithRecords": 211,
-        "municipalitiesWithoutRecords": 46
-      },
       "1993": {
-        "municipalitiesWithRecords": 225,
-        "municipalitiesWithoutRecords": 32
-      },
-      "1995": {
         "municipalitiesWithRecords": 226,
         "municipalitiesWithoutRecords": 31
+      },
+      "1995": {
+        "municipalitiesWithRecords": 227,
+        "municipalitiesWithoutRecords": 30
       },
       "2013": {
         "municipalitiesWithRecords": 16,
@@ -1980,12 +1980,12 @@
         "municipalitiesWithoutRecords": 255
       },
       "2023": {
-        "municipalitiesWithRecords": 175,
-        "municipalitiesWithoutRecords": 82
+        "municipalitiesWithRecords": 177,
+        "municipalitiesWithoutRecords": 80
       },
       "2025": {
-        "municipalitiesWithRecords": 219,
-        "municipalitiesWithoutRecords": 38
+        "municipalitiesWithRecords": 221,
+        "municipalitiesWithoutRecords": 36
       }
     }
   },
@@ -2026,9 +2026,179 @@
     "cohort": 33,
     "withImportedRecords": 33,
     "importedRecords": 138,
-    "unresolved": 0
+    "withoutAnyImportedRecords": 0,
+    "without2025CandidateRecords": 7,
+    "without2025NamedOutcomeEvidence": 17,
+    "caveat": "Any historical import does not resolve a missing 2025 roster. Named outcomes for some candidates do not establish a complete roster or every outcome."
   },
   "recordInventory": [
+    {
+      "year": 1960,
+      "filings": 40,
+      "sections": {
+        "Federal Offices": 7,
+        "State Judicial": 4,
+        "State Offices": 21,
+        "State Senate": 8
+      }
+    },
+    {
+      "year": 1962,
+      "filings": 30,
+      "sections": {
+        "Federal Offices": 16,
+        "State Judicial": 4,
+        "State Offices": 4,
+        "State Senate": 6
+      }
+    },
+    {
+      "year": 1964,
+      "filings": 60,
+      "sections": {
+        "Federal Offices": 6,
+        "State Judicial": 6,
+        "State Offices": 38,
+        "State Senate": 10
+      }
+    },
+    {
+      "year": 1966,
+      "filings": 48,
+      "sections": {
+        "Federal Offices": 4,
+        "State House": 14,
+        "State Judicial": 10,
+        "State School Board": 9,
+        "State Senate": 11
+      }
+    },
+    {
+      "year": 1968,
+      "filings": 57,
+      "sections": {
+        "Federal Offices": 10,
+        "State House": 14,
+        "State Offices": 21,
+        "State School Board": 8,
+        "State Senate": 4
+      }
+    },
+    {
+      "year": 1970,
+      "filings": 86,
+      "sections": {
+        "Federal Offices": 11,
+        "State House": 15,
+        "State Judicial": 17,
+        "State Offices": 2,
+        "State School Board": 32,
+        "State Senate": 9
+      }
+    },
+    {
+      "year": 1972,
+      "filings": 88,
+      "sections": {
+        "Federal Offices": 9,
+        "State House": 16,
+        "State Judicial": 18,
+        "State Offices": 10,
+        "State School Board": 20,
+        "State Senate": 15
+      }
+    },
+    {
+      "year": 1974,
+      "filings": 75,
+      "sections": {
+        "Federal Offices": 13,
+        "State House": 29,
+        "State Judicial": 12,
+        "State School Board": 13,
+        "State Senate": 8
+      }
+    },
+    {
+      "year": 1976,
+      "filings": 75,
+      "sections": {
+        "Federal Offices": 17,
+        "State House": 20,
+        "State Judicial": 5,
+        "State Offices": 12,
+        "State School Board": 12,
+        "State Senate": 9
+      }
+    },
+    {
+      "year": 1978,
+      "filings": 65,
+      "sections": {
+        "Federal Offices": 9,
+        "State House": 19,
+        "State Judicial": 20,
+        "State School Board": 10,
+        "State Senate": 7
+      }
+    },
+    {
+      "year": 1980,
+      "filings": 251,
+      "sections": {
+        "Federal Offices": 24,
+        "State House": 163,
+        "State Judicial": 3,
+        "State Offices": 15,
+        "State School Board": 15,
+        "State Senate": 31
+      }
+    },
+    {
+      "year": 1982,
+      "filings": 369,
+      "sections": {
+        "Federal Offices": 12,
+        "State House": 187,
+        "State Judicial": 53,
+        "State School Board": 69,
+        "State Senate": 48
+      }
+    },
+    {
+      "year": 1984,
+      "filings": 287,
+      "sections": {
+        "Federal Offices": 21,
+        "State House": 179,
+        "State Judicial": 30,
+        "State Offices": 13,
+        "State School Board": 14,
+        "State Senate": 30
+      }
+    },
+    {
+      "year": 1986,
+      "filings": 229,
+      "sections": {
+        "Federal Offices": 17,
+        "State House": 166,
+        "State School Board": 4,
+        "State Senate": 42
+      }
+    },
+    {
+      "year": 1988,
+      "filings": 104,
+      "sections": {
+        "Federal Offices": 15,
+        "State House": 24,
+        "State Judicial": 33,
+        "State Offices": 6,
+        "State School Board": 17,
+        "State Senate": 9
+      }
+    },
     {
       "year": 1989,
       "filings": 1220,
@@ -2037,10 +2207,31 @@
       }
     },
     {
+      "year": 1990,
+      "filings": 101,
+      "sections": {
+        "Federal Offices": 15,
+        "State House": 55,
+        "State School Board": 15,
+        "State Senate": 16
+      }
+    },
+    {
       "year": 1991,
       "filings": 1068,
       "sections": {
         "Municipal Offices": 1068
+      }
+    },
+    {
+      "year": 1992,
+      "filings": 103,
+      "sections": {
+        "Federal Offices": 24,
+        "State House": 38,
+        "State Judicial": 15,
+        "State Offices": 12,
+        "State Senate": 14
       }
     },
     {
@@ -2052,6 +2243,17 @@
       }
     },
     {
+      "year": 1994,
+      "filings": 126,
+      "sections": {
+        "Federal Offices": 20,
+        "State House": 52,
+        "State Judicial": 19,
+        "State School Board": 13,
+        "State Senate": 22
+      }
+    },
+    {
       "year": 1995,
       "filings": 1229,
       "sections": {
@@ -2059,57 +2261,220 @@
       }
     },
     {
-      "year": 2013,
-      "filings": 160,
+      "year": 1996,
+      "filings": 158,
       "sections": {
-        "Municipal Offices": 160
-      }
-    },
-    {
-      "year": 2014,
-      "filings": 269,
-      "sections": {
-        "State House": 158,
-        "State Judicial": 40,
-        "State Offices": 26,
+        "Federal Offices": 43,
+        "State House": 37,
+        "State Judicial": 31,
+        "State Offices": 14,
         "State School Board": 16,
-        "State Senate": 29
+        "State Senate": 17
       }
     },
     {
-      "year": 2015,
+      "year": 1997,
+      "filings": 65,
+      "sections": {
+        "Municipal Offices": 65
+      }
+    },
+    {
+      "year": 1998,
+      "filings": 123,
+      "sections": {
+        "Federal Offices": 19,
+        "State House": 52,
+        "State Judicial": 36,
+        "State Senate": 16
+      }
+    },
+    {
+      "year": 1999,
+      "filings": 165,
+      "sections": {
+        "Municipal Offices": 165
+      }
+    },
+    {
+      "year": 2000,
+      "filings": 336,
+      "sections": {
+        "Federal Offices": 45,
+        "State House": 203,
+        "State Judicial": 18,
+        "State Offices": 17,
+        "State School Board": 15,
+        "State Senate": 38
+      }
+    },
+    {
+      "year": 2001,
+      "filings": 131,
+      "sections": {
+        "Municipal Offices": 131
+      }
+    },
+    {
+      "year": 2002,
+      "filings": 279,
+      "sections": {
+        "Federal Offices": 21,
+        "State House": 169,
+        "State Judicial": 42,
+        "State School Board": 14,
+        "State Senate": 33
+      }
+    },
+    {
+      "year": 2003,
       "filings": 106,
       "sections": {
         "Municipal Offices": 106
       }
     },
     {
-      "year": 2016,
-      "filings": 291,
+      "year": 2004,
+      "filings": 338,
       "sections": {
-        "State House": 139,
-        "State Judicial": 28,
-        "State Offices": 59,
-        "State School Board": 31,
+        "Federal Offices": 44,
+        "State House": 184,
+        "State Judicial": 36,
+        "State Offices": 13,
+        "State School Board": 11,
+        "State Senate": 50
+      }
+    },
+    {
+      "year": 2005,
+      "filings": 142,
+      "sections": {
+        "Municipal Offices": 142
+      }
+    },
+    {
+      "year": 2006,
+      "filings": 269,
+      "sections": {
+        "Federal Offices": 22,
+        "State House": 158,
+        "State Judicial": 26,
+        "State School Board": 13,
+        "State Senate": 50
+      }
+    },
+    {
+      "year": 2007,
+      "filings": 179,
+      "sections": {
+        "Municipal Offices": 179
+      }
+    },
+    {
+      "year": 2008,
+      "filings": 346,
+      "sections": {
+        "Federal Offices": 52,
+        "State House": 192,
+        "State Judicial": 36,
+        "State Offices": 15,
+        "State School Board": 14,
+        "State Senate": 37
+      }
+    },
+    {
+      "year": 2009,
+      "filings": 184,
+      "sections": {
+        "Municipal Offices": 184
+      }
+    },
+    {
+      "year": 2010,
+      "filings": 287,
+      "sections": {
+        "Federal Offices": 24,
+        "State House": 176,
+        "State Judicial": 34,
+        "State Offices": 5,
+        "State School Board": 15,
+        "State Senate": 33
+      }
+    },
+    {
+      "year": 2011,
+      "filings": 189,
+      "sections": {
+        "Municipal Offices": 189
+      }
+    },
+    {
+      "year": 2012,
+      "filings": 327,
+      "sections": {
+        "Federal Offices": 46,
+        "State House": 184,
+        "State Judicial": 23,
+        "State Offices": 22,
+        "State School Board": 18,
         "State Senate": 34
       }
     },
     {
-      "year": 2017,
-      "filings": 214,
+      "year": 2013,
+      "filings": 209,
       "sections": {
-        "Federal Offices": 1,
+        "Municipal Offices": 209
+      }
+    },
+    {
+      "year": 2014,
+      "filings": 277,
+      "sections": {
+        "Federal Offices": 3,
+        "State House": 161,
+        "State Judicial": 40,
+        "State Offices": 26,
+        "State School Board": 16,
+        "State Senate": 31
+      }
+    },
+    {
+      "year": 2015,
+      "filings": 124,
+      "sections": {
+        "Municipal Offices": 124
+      }
+    },
+    {
+      "year": 2016,
+      "filings": 317,
+      "sections": {
+        "Federal Offices": 2,
+        "State House": 145,
+        "State Judicial": 28,
+        "State Offices": 60,
+        "State School Board": 45,
+        "State Senate": 37
+      }
+    },
+    {
+      "year": 2017,
+      "filings": 221,
+      "sections": {
+        "Federal Offices": 8,
         "Municipal Offices": 213
       }
     },
     {
       "year": 2018,
-      "filings": 372,
+      "filings": 657,
       "sections": {
-        "Federal Offices": 48,
-        "State House": 243,
-        "State School Board": 19,
-        "State Senate": 62
+        "Federal Offices": 80,
+        "State House": 434,
+        "State Offices": 3,
+        "State School Board": 32,
+        "State Senate": 108
       }
     },
     {
@@ -2121,14 +2486,14 @@
     },
     {
       "year": 2020,
-      "filings": 313,
+      "filings": 360,
       "sections": {
-        "Federal Offices": 40,
-        "State House": 172,
+        "Federal Offices": 64,
+        "State House": 184,
         "State Judicial": 34,
-        "State Offices": 21,
-        "State School Board": 16,
-        "State Senate": 30
+        "State Offices": 23,
+        "State School Board": 20,
+        "State Senate": 35
       }
     },
     {
@@ -2141,60 +2506,64 @@
     },
     {
       "year": 2022,
-      "filings": 208,
+      "filings": 239,
       "sections": {
-        "Federal Offices": 19,
-        "State House": 141,
+        "Federal Offices": 31,
+        "State House": 151,
         "State Offices": 4,
-        "State School Board": 14,
-        "State Senate": 30
+        "State School Board": 18,
+        "State Senate": 35
       }
     },
     {
       "year": 2023,
-      "filings": 1151,
+      "filings": 1497,
       "sections": {
-        "Federal Offices": 23,
-        "Municipal Offices": 1060,
-        "Special District Offices": 68
+        "Federal Offices": 34,
+        "Municipal Offices": 1359,
+        "Special District Offices": 70,
+        "State Offices": 25,
+        "Unmatched": 9
       }
     },
     {
       "year": 2024,
-      "filings": 827,
+      "filings": 937,
       "sections": {
-        "County Offices": 220,
-        "Federal Offices": 68,
-        "School Board Offices": 203,
+        "County Offices": 249,
+        "Federal Offices": 81,
+        "School Board Offices": 227,
         "Special District Offices": 8,
-        "State House": 194,
+        "State House": 211,
         "State Judicial": 35,
-        "State Offices": 28,
-        "State School Board": 24,
-        "State Senate": 47
+        "State Offices": 43,
+        "State School Board": 29,
+        "State Senate": 54
       }
     },
     {
       "year": 2025,
-      "filings": 1581,
+      "filings": 2047,
       "sections": {
-        "Municipal Offices": 1433,
-        "School Board Offices": 70,
-        "Special District Offices": 78
+        "Municipal Offices": 1851,
+        "School Board Offices": 102,
+        "Special District Offices": 92,
+        "State Offices": 2
       }
     },
     {
       "year": 2026,
-      "filings": 866,
+      "filings": 1006,
       "sections": {
-        "County Offices": 287,
-        "Federal Offices": 48,
-        "School Board Offices": 163,
+        "County Offices": 342,
+        "Federal Offices": 49,
+        "School Board Offices": 181,
         "Special District Offices": 20,
-        "State House": 235,
+        "State House": 241,
         "State Judicial": 32,
+        "State Offices": 58,
         "State School Board": 26,
-        "State Senate": 55
+        "State Senate": 57
       }
     }
   ],
@@ -2214,7 +2583,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 33,
+      "filings": 37,
       "years": {
         "1989": 5,
         "1991": 5,
@@ -2226,7 +2595,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 5,
-        "2025": 8
+        "2025": 12
       }
     },
     {
@@ -2244,7 +2613,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 36,
+      "filings": 40,
       "years": {
         "1989": 6,
         "1991": 7,
@@ -2256,7 +2625,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 0,
-        "2025": 7
+        "2025": 11
       }
     },
     {
@@ -2334,7 +2703,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 40,
+      "filings": 44,
       "years": {
         "1989": 6,
         "1991": 6,
@@ -2346,7 +2715,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 7,
-        "2025": 8
+        "2025": 12
       }
     },
     {
@@ -2394,7 +2763,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 28,
+      "filings": 30,
       "years": {
         "1989": 6,
         "1991": 3,
@@ -2406,7 +2775,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 4,
-        "2025": 5
+        "2025": 7
       }
     },
     {
@@ -2454,7 +2823,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 28,
+      "filings": 32,
       "years": {
         "1989": 4,
         "1991": 8,
@@ -2465,7 +2834,7 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 0,
+        "2023": 4,
         "2025": 4
       }
     },
@@ -2514,7 +2883,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 47,
+      "filings": 49,
       "years": {
         "1989": 10,
         "1991": 5,
@@ -2525,7 +2894,7 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 11,
+        "2023": 13,
         "2025": 5
       }
     },
@@ -2544,7 +2913,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 29,
+      "filings": 31,
       "years": {
         "1989": 6,
         "1991": 4,
@@ -2556,7 +2925,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 3,
-        "2025": 7
+        "2025": 9
       }
     },
     {
@@ -2574,7 +2943,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 31,
+      "filings": 35,
       "years": {
         "1989": 8,
         "1991": 3,
@@ -2586,7 +2955,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 3,
-        "2025": 7
+        "2025": 11
       }
     },
     {
@@ -2724,7 +3093,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 50,
+      "filings": 66,
       "years": {
         "1989": 6,
         "1991": 6,
@@ -2735,8 +3104,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 8,
-        "2025": 16
+        "2023": 14,
+        "2025": 26
       }
     },
     {
@@ -2754,7 +3123,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 42,
+      "filings": 48,
       "years": {
         "1989": 5,
         "1991": 3,
@@ -2765,7 +3134,7 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 10,
+        "2023": 16,
         "2025": 4
       }
     },
@@ -2904,7 +3273,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 52,
+      "filings": 63,
       "years": {
         "1989": 10,
         "1991": 14,
@@ -2915,8 +3284,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 7,
-        "2025": 9
+        "2023": 13,
+        "2025": 14
       }
     },
     {
@@ -2964,7 +3333,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 48,
+      "filings": 60,
       "years": {
         "1989": 6,
         "1991": 6,
@@ -2975,8 +3344,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 9,
-        "2025": 13
+        "2023": 15,
+        "2025": 19
       }
     },
     {
@@ -3114,7 +3483,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 39,
+      "filings": 49,
       "years": {
         "1989": 8,
         "1991": 7,
@@ -3125,8 +3494,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 8,
-        "2025": 6
+        "2023": 14,
+        "2025": 10
       }
     },
     {
@@ -3204,7 +3573,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 30,
+      "filings": 32,
       "years": {
         "1989": 5,
         "1991": 4,
@@ -3216,7 +3585,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 0,
-        "2025": 9
+        "2025": 11
       }
     },
     {
@@ -3264,7 +3633,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 42,
+      "filings": 52,
       "years": {
         "1989": 6,
         "1991": 7,
@@ -3275,8 +3644,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 12,
-        "2025": 7
+        "2023": 18,
+        "2025": 11
       }
     },
     {
@@ -3324,7 +3693,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 32,
+      "filings": 34,
       "years": {
         "1989": 8,
         "1991": 6,
@@ -3336,7 +3705,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 6,
-        "2025": 4
+        "2025": 6
       }
     },
     {
@@ -3354,7 +3723,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 60,
+      "filings": 66,
       "years": {
         "1989": 9,
         "1991": 12,
@@ -3365,8 +3734,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 10,
-        "2025": 13
+        "2023": 12,
+        "2025": 17
       }
     },
     {
@@ -3384,7 +3753,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 31,
+      "filings": 33,
       "years": {
         "1989": 5,
         "1991": 5,
@@ -3396,7 +3765,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 0,
-        "2025": 9
+        "2025": 11
       }
     },
     {
@@ -3414,7 +3783,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 40,
+      "filings": 43,
       "years": {
         "1989": 8,
         "1991": 6,
@@ -3426,7 +3795,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 4,
-        "2025": 7
+        "2025": 10
       }
     },
     {
@@ -3624,7 +3993,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 37,
+      "filings": 41,
       "years": {
         "1989": 6,
         "1991": 6,
@@ -3636,7 +4005,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 5,
-        "2025": 7
+        "2025": 11
       }
     },
     {
@@ -3654,7 +4023,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 36,
+      "filings": 40,
       "years": {
         "1989": 5,
         "1991": 5,
@@ -3666,7 +4035,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 5,
-        "2025": 10
+        "2025": 14
       }
     },
     {
@@ -3774,7 +4143,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 43,
+      "filings": 55,
       "years": {
         "1989": 6,
         "1991": 6,
@@ -3785,8 +4154,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 8,
-        "2025": 11
+        "2023": 14,
+        "2025": 17
       }
     },
     {
@@ -3804,19 +4173,19 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 18,
+      "filings": 57,
       "years": {
-        "1989": 0,
-        "1991": 0,
-        "1993": 0,
-        "1995": 0,
+        "1989": 5,
+        "1991": 8,
+        "1993": 11,
+        "1995": 5,
         "2013": 0,
         "2015": 0,
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 10,
-        "2025": 8
+        "2023": 16,
+        "2025": 12
       }
     },
     {
@@ -3864,7 +4233,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 31,
+      "filings": 35,
       "years": {
         "1989": 6,
         "1991": 6,
@@ -3876,7 +4245,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 0,
-        "2025": 8
+        "2025": 12
       }
     },
     {
@@ -3924,7 +4293,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 48,
+      "filings": 52,
       "years": {
         "1989": 7,
         "1991": 10,
@@ -3936,7 +4305,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 5,
-        "2025": 7
+        "2025": 11
       }
     },
     {
@@ -3954,7 +4323,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 48,
+      "filings": 55,
       "years": {
         "1989": 7,
         "1991": 7,
@@ -3965,8 +4334,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 8,
-        "2025": 7
+        "2023": 13,
+        "2025": 9
       }
     },
     {
@@ -3984,7 +4353,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 36,
+      "filings": 42,
       "years": {
         "1989": 7,
         "1991": 4,
@@ -3995,7 +4364,7 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 7,
+        "2023": 13,
         "2025": 6
       }
     },
@@ -4344,7 +4713,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 35,
+      "filings": 41,
       "years": {
         "1989": 7,
         "1991": 6,
@@ -4356,7 +4725,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 0,
-        "2025": 12
+        "2025": 18
       }
     },
     {
@@ -4464,7 +4833,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 37,
+      "filings": 47,
       "years": {
         "1989": 5,
         "1991": 4,
@@ -4475,8 +4844,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 7,
-        "2025": 9
+        "2023": 11,
+        "2025": 15
       }
     },
     {
@@ -4524,7 +4893,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 29,
+      "filings": 33,
       "years": {
         "1989": 4,
         "1991": 3,
@@ -4536,7 +4905,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 5,
-        "2025": 8
+        "2025": 12
       }
     },
     {
@@ -4614,7 +4983,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 26,
+      "filings": 30,
       "years": {
         "1989": 4,
         "1991": 2,
@@ -4626,7 +4995,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 0,
-        "2025": 7
+        "2025": 11
       }
     },
     {
@@ -4644,7 +5013,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 41,
+      "filings": 47,
       "years": {
         "1989": 6,
         "1991": 7,
@@ -4656,7 +5025,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 5,
-        "2025": 9
+        "2025": 15
       }
     },
     {
@@ -4794,7 +5163,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 39,
+      "filings": 51,
       "years": {
         "1989": 6,
         "1991": 5,
@@ -4805,8 +5174,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 7,
-        "2025": 9
+        "2023": 13,
+        "2025": 15
       }
     },
     {
@@ -4824,7 +5193,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 39,
+      "filings": 41,
       "years": {
         "1989": 7,
         "1991": 6,
@@ -4836,7 +5205,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 5,
-        "2025": 5
+        "2025": 7
       }
     },
     {
@@ -4914,7 +5283,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 38,
+      "filings": 43,
       "years": {
         "1989": 6,
         "1991": 5,
@@ -4925,7 +5294,7 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 10,
+        "2023": 15,
         "2025": 5
       }
     },
@@ -4944,7 +5313,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 32,
+      "filings": 34,
       "years": {
         "1989": 4,
         "1991": 10,
@@ -4956,7 +5325,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 0,
-        "2025": 6
+        "2025": 8
       }
     },
     {
@@ -4974,7 +5343,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 37,
+      "filings": 41,
       "years": {
         "1989": 6,
         "1991": 2,
@@ -4985,7 +5354,7 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 8,
+        "2023": 12,
         "2025": 6
       }
     },
@@ -5004,7 +5373,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 34,
+      "filings": 46,
       "years": {
         "1989": 3,
         "1991": 2,
@@ -5015,8 +5384,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 9,
-        "2025": 10
+        "2023": 15,
+        "2025": 16
       }
     },
     {
@@ -5034,7 +5403,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 35,
+      "filings": 45,
       "years": {
         "1989": 6,
         "1991": 3,
@@ -5045,8 +5414,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 9,
-        "2025": 6
+        "2023": 15,
+        "2025": 10
       }
     },
     {
@@ -5064,7 +5433,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 11,
+      "filings": 15,
       "years": {
         "1989": 0,
         "1991": 0,
@@ -5075,7 +5444,7 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 5,
+        "2023": 9,
         "2025": 6
       }
     },
@@ -5159,7 +5528,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 33,
+      "filings": 37,
       "years": {
         "1989": 7,
         "1991": 4,
@@ -5170,7 +5539,7 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 8,
+        "2023": 12,
         "2025": 6
       }
     },
@@ -5189,7 +5558,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 25,
+      "filings": 29,
       "years": {
         "1989": 3,
         "1991": 6,
@@ -5200,7 +5569,7 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 5,
+        "2023": 9,
         "2025": 6
       }
     },
@@ -5249,7 +5618,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 26,
+      "filings": 32,
       "years": {
         "1989": 3,
         "1991": 2,
@@ -5260,8 +5629,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 5,
-        "2025": 11
+        "2023": 9,
+        "2025": 13
       }
     },
     {
@@ -5339,7 +5708,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 27,
+      "filings": 31,
       "years": {
         "1989": 4,
         "1991": 2,
@@ -5350,8 +5719,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 7,
-        "2025": 5
+        "2023": 9,
+        "2025": 7
       }
     },
     {
@@ -5399,7 +5768,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 27,
+      "filings": 33,
       "years": {
         "1989": 4,
         "1991": 4,
@@ -5410,8 +5779,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 6,
-        "2025": 6
+        "2023": 10,
+        "2025": 8
       }
     },
     {
@@ -5849,7 +6218,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 24,
+      "filings": 41,
       "years": {
         "1989": 0,
         "1991": 0,
@@ -5884,7 +6253,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 49,
+      "filings": 134,
       "years": {
         "1989": 0,
         "1991": 0,
@@ -5895,8 +6264,8 @@
         "2017": 10,
         "2019": 0,
         "2021": 0,
-        "2023": 12,
-        "2025": 7
+        "2023": 18,
+        "2025": 11
       }
     },
     {
@@ -5914,7 +6283,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 11,
+      "filings": 15,
       "years": {
         "1989": 0,
         "1991": 0,
@@ -5925,7 +6294,7 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 5,
+        "2023": 9,
         "2025": 6
       }
     },
@@ -5974,18 +6343,18 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 31,
+      "filings": 54,
       "years": {
         "1989": 0,
         "1991": 0,
         "1993": 0,
         "1995": 0,
-        "2013": 6,
+        "2013": 8,
         "2015": 4,
         "2017": 10,
         "2019": 0,
         "2021": 0,
-        "2023": 5,
+        "2023": 7,
         "2025": 6
       }
     },
@@ -6009,19 +6378,19 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 50,
+      "filings": 126,
       "years": {
         "1989": 0,
         "1991": 0,
         "1993": 6,
         "1995": 6,
-        "2013": 10,
+        "2013": 16,
         "2015": 6,
         "2017": 9,
         "2019": 0,
         "2021": 0,
-        "2023": 7,
-        "2025": 6
+        "2023": 13,
+        "2025": 8
       }
     },
     {
@@ -6032,126 +6401,6 @@
         "Salt Lake"
       ],
       "siteUrl": "https://www.electionsutah.org/places/salt-lake/emigration-canyon/",
-      "countyLinks": [
-        {
-          "name": "Salt Lake",
-          "url": "https://www.electionsutah.org/places/salt-lake/"
-        }
-      ],
-      "hasPlacePage": true,
-      "filings": 8,
-      "years": {
-        "1989": 0,
-        "1991": 0,
-        "1993": 0,
-        "1995": 0,
-        "2013": 0,
-        "2015": 0,
-        "2017": 0,
-        "2019": 0,
-        "2021": 0,
-        "2023": 4,
-        "2025": 4
-      }
-    },
-    {
-      "id": "salt-lake/herriman",
-      "name": "Herriman",
-      "county": "Salt Lake",
-      "counties": [
-        "Salt Lake"
-      ],
-      "siteUrl": "https://www.electionsutah.org/places/salt-lake/herriman/",
-      "countyLinks": [
-        {
-          "name": "Salt Lake",
-          "url": "https://www.electionsutah.org/places/salt-lake/"
-        }
-      ],
-      "hasPlacePage": true,
-      "filings": 36,
-      "years": {
-        "1989": 0,
-        "1991": 0,
-        "1993": 0,
-        "1995": 0,
-        "2013": 8,
-        "2015": 6,
-        "2017": 11,
-        "2019": 0,
-        "2021": 0,
-        "2023": 4,
-        "2025": 7
-      }
-    },
-    {
-      "id": "salt-lake/holladay",
-      "name": "Holladay",
-      "county": "Salt Lake",
-      "counties": [
-        "Salt Lake"
-      ],
-      "siteUrl": "https://www.electionsutah.org/places/salt-lake/holladay/",
-      "countyLinks": [
-        {
-          "name": "Salt Lake",
-          "url": "https://www.electionsutah.org/places/salt-lake/"
-        }
-      ],
-      "hasPlacePage": true,
-      "filings": 25,
-      "years": {
-        "1989": 0,
-        "1991": 0,
-        "1993": 0,
-        "1995": 0,
-        "2013": 6,
-        "2015": 6,
-        "2017": 4,
-        "2019": 0,
-        "2021": 0,
-        "2023": 2,
-        "2025": 7
-      }
-    },
-    {
-      "id": "salt-lake/kearns",
-      "name": "Kearns",
-      "county": "Salt Lake",
-      "counties": [
-        "Salt Lake"
-      ],
-      "siteUrl": "https://www.electionsutah.org/places/salt-lake/kearns/",
-      "countyLinks": [
-        {
-          "name": "Salt Lake",
-          "url": "https://www.electionsutah.org/places/salt-lake/"
-        }
-      ],
-      "hasPlacePage": true,
-      "filings": 14,
-      "years": {
-        "1989": 0,
-        "1991": 0,
-        "1993": 0,
-        "1995": 0,
-        "2013": 0,
-        "2015": 0,
-        "2017": 0,
-        "2019": 0,
-        "2021": 0,
-        "2023": 5,
-        "2025": 9
-      }
-    },
-    {
-      "id": "salt-lake/magna",
-      "name": "Magna",
-      "county": "Salt Lake",
-      "counties": [
-        "Salt Lake"
-      ],
-      "siteUrl": "https://www.electionsutah.org/places/salt-lake/magna/",
       "countyLinks": [
         {
           "name": "Salt Lake",
@@ -6170,8 +6419,128 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
+        "2023": 4,
+        "2025": 6
+      }
+    },
+    {
+      "id": "salt-lake/herriman",
+      "name": "Herriman",
+      "county": "Salt Lake",
+      "counties": [
+        "Salt Lake"
+      ],
+      "siteUrl": "https://www.electionsutah.org/places/salt-lake/herriman/",
+      "countyLinks": [
+        {
+          "name": "Salt Lake",
+          "url": "https://www.electionsutah.org/places/salt-lake/"
+        }
+      ],
+      "hasPlacePage": true,
+      "filings": 107,
+      "years": {
+        "1989": 0,
+        "1991": 0,
+        "1993": 0,
+        "1995": 0,
+        "2013": 10,
+        "2015": 9,
+        "2017": 11,
+        "2019": 0,
+        "2021": 0,
+        "2023": 4,
+        "2025": 9
+      }
+    },
+    {
+      "id": "salt-lake/holladay",
+      "name": "Holladay",
+      "county": "Salt Lake",
+      "counties": [
+        "Salt Lake"
+      ],
+      "siteUrl": "https://www.electionsutah.org/places/salt-lake/holladay/",
+      "countyLinks": [
+        {
+          "name": "Salt Lake",
+          "url": "https://www.electionsutah.org/places/salt-lake/"
+        }
+      ],
+      "hasPlacePage": true,
+      "filings": 90,
+      "years": {
+        "1989": 0,
+        "1991": 0,
+        "1993": 0,
+        "1995": 0,
+        "2013": 8,
+        "2015": 7,
+        "2017": 4,
+        "2019": 0,
+        "2021": 0,
+        "2023": 2,
+        "2025": 9
+      }
+    },
+    {
+      "id": "salt-lake/kearns",
+      "name": "Kearns",
+      "county": "Salt Lake",
+      "counties": [
+        "Salt Lake"
+      ],
+      "siteUrl": "https://www.electionsutah.org/places/salt-lake/kearns/",
+      "countyLinks": [
+        {
+          "name": "Salt Lake",
+          "url": "https://www.electionsutah.org/places/salt-lake/"
+        }
+      ],
+      "hasPlacePage": true,
+      "filings": 18,
+      "years": {
+        "1989": 0,
+        "1991": 0,
+        "1993": 0,
+        "1995": 0,
+        "2013": 0,
+        "2015": 0,
+        "2017": 0,
+        "2019": 0,
+        "2021": 0,
+        "2023": 5,
+        "2025": 13
+      }
+    },
+    {
+      "id": "salt-lake/magna",
+      "name": "Magna",
+      "county": "Salt Lake",
+      "counties": [
+        "Salt Lake"
+      ],
+      "siteUrl": "https://www.electionsutah.org/places/salt-lake/magna/",
+      "countyLinks": [
+        {
+          "name": "Salt Lake",
+          "url": "https://www.electionsutah.org/places/salt-lake/"
+        }
+      ],
+      "hasPlacePage": true,
+      "filings": 16,
+      "years": {
+        "1989": 0,
+        "1991": 0,
+        "1993": 0,
+        "1995": 0,
+        "2013": 0,
+        "2015": 0,
+        "2017": 0,
+        "2019": 0,
+        "2021": 0,
         "2023": 0,
-        "2025": 10
+        "2025": 16
       }
     },
     {
@@ -6189,14 +6558,14 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 48,
+      "filings": 78,
       "years": {
         "1989": 0,
         "1991": 0,
         "1993": 5,
         "1995": 6,
-        "2013": 10,
-        "2015": 4,
+        "2013": 16,
+        "2015": 5,
         "2017": 12,
         "2019": 0,
         "2021": 0,
@@ -6249,19 +6618,19 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 56,
+      "filings": 161,
       "years": {
         "1989": 0,
         "1991": 0,
         "1993": 5,
         "1995": 6,
-        "2013": 10,
+        "2013": 11,
         "2015": 5,
         "2017": 7,
         "2019": 0,
         "2021": 0,
-        "2023": 11,
-        "2025": 12
+        "2023": 15,
+        "2025": 18
       }
     },
     {
@@ -6279,7 +6648,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 41,
+      "filings": 91,
       "years": {
         "1989": 0,
         "1991": 0,
@@ -6291,7 +6660,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 5,
-        "2025": 7
+        "2025": 9
       }
     },
     {
@@ -6309,14 +6678,14 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 86,
+      "filings": 264,
       "years": {
         "1989": 0,
         "1991": 0,
         "1993": 8,
         "1995": 8,
-        "2013": 17,
-        "2015": 13,
+        "2013": 25,
+        "2015": 16,
         "2017": 20,
         "2019": 0,
         "2021": 0,
@@ -6339,19 +6708,19 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 74,
+      "filings": 170,
       "years": {
         "1989": 0,
         "1991": 0,
         "1993": 8,
         "1995": 8,
-        "2013": 8,
+        "2013": 10,
         "2015": 8,
         "2017": 19,
         "2019": 0,
         "2021": 0,
-        "2023": 10,
-        "2025": 13
+        "2023": 16,
+        "2025": 17
       }
     },
     {
@@ -6369,14 +6738,14 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 56,
+      "filings": 159,
       "years": {
         "1989": 0,
         "1991": 0,
         "1993": 6,
         "1995": 6,
-        "2013": 14,
-        "2015": 10,
+        "2013": 18,
+        "2015": 13,
         "2017": 10,
         "2019": 0,
         "2021": 0,
@@ -6399,14 +6768,14 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 61,
+      "filings": 99,
       "years": {
         "1989": 0,
         "1991": 0,
         "1993": 8,
         "1995": 8,
-        "2013": 12,
-        "2015": 10,
+        "2013": 14,
+        "2015": 15,
         "2017": 10,
         "2019": 0,
         "2021": 0,
@@ -6429,13 +6798,13 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 109,
+      "filings": 223,
       "years": {
         "1989": 0,
         "1991": 0,
         "1993": 0,
         "1995": 77,
-        "2013": 10,
+        "2013": 14,
         "2015": 6,
         "2017": 7,
         "2019": 0,
@@ -6459,19 +6828,19 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 84,
+      "filings": 228,
       "years": {
         "1989": 0,
         "1991": 0,
         "1993": 6,
         "1995": 9,
-        "2013": 20,
-        "2015": 10,
+        "2013": 26,
+        "2015": 11,
         "2017": 12,
         "2019": 0,
         "2021": 0,
-        "2023": 15,
-        "2025": 12
+        "2023": 19,
+        "2025": 18
       }
     },
     {
@@ -6489,19 +6858,19 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 73,
+      "filings": 174,
       "years": {
         "1989": 0,
         "1991": 0,
         "1993": 8,
         "1995": 6,
-        "2013": 14,
-        "2015": 5,
+        "2013": 18,
+        "2015": 6,
         "2017": 13,
         "2019": 0,
         "2021": 0,
-        "2023": 13,
-        "2025": 14
+        "2023": 19,
+        "2025": 20
       }
     },
     {
@@ -6549,7 +6918,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 34,
+      "filings": 42,
       "years": {
         "1989": 9,
         "1991": 7,
@@ -6560,8 +6929,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 0,
-        "2025": 6
+        "2023": 4,
+        "2025": 10
       }
     },
     {
@@ -6669,7 +7038,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 40,
+      "filings": 46,
       "years": {
         "1989": 6,
         "1991": 6,
@@ -6681,7 +7050,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 5,
-        "2025": 10
+        "2025": 16
       }
     },
     {
@@ -6699,7 +7068,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 34,
+      "filings": 38,
       "years": {
         "1989": 4,
         "1991": 6,
@@ -6711,7 +7080,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 4,
-        "2025": 9
+        "2025": 13
       }
     },
     {
@@ -6819,7 +7188,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 39,
+      "filings": 49,
       "years": {
         "1989": 6,
         "1991": 6,
@@ -6830,8 +7199,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 8,
-        "2025": 6
+        "2023": 14,
+        "2025": 10
       }
     },
     {
@@ -6909,7 +7278,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 39,
+      "filings": 44,
       "years": {
         "1989": 7,
         "1991": 9,
@@ -6920,7 +7289,7 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 8,
+        "2023": 13,
         "2025": 5
       }
     },
@@ -6939,7 +7308,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 35,
+      "filings": 38,
       "years": {
         "1989": 4,
         "1991": 7,
@@ -6951,7 +7320,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 0,
-        "2025": 10
+        "2025": 13
       }
     },
     {
@@ -7029,7 +7398,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 28,
+      "filings": 30,
       "years": {
         "1989": 4,
         "1991": 4,
@@ -7041,7 +7410,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 3,
-        "2025": 7
+        "2025": 9
       }
     },
     {
@@ -7089,7 +7458,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 11,
+      "filings": 15,
       "years": {
         "1989": 0,
         "1991": 0,
@@ -7100,7 +7469,7 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 7,
+        "2023": 11,
         "2025": 4
       }
     },
@@ -7179,7 +7548,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 22,
+      "filings": 26,
       "years": {
         "1989": 6,
         "1991": 2,
@@ -7190,7 +7559,7 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 6,
+        "2023": 10,
         "2025": 0
       }
     },
@@ -7359,7 +7728,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 38,
+      "filings": 40,
       "years": {
         "1989": 5,
         "1991": 7,
@@ -7370,7 +7739,7 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 7,
+        "2023": 9,
         "2025": 10
       }
     },
@@ -7389,7 +7758,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 48,
+      "filings": 54,
       "years": {
         "1989": 6,
         "1991": 3,
@@ -7401,7 +7770,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 14,
-        "2025": 9
+        "2025": 15
       }
     },
     {
@@ -7419,7 +7788,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 28,
+      "filings": 32,
       "years": {
         "1989": 9,
         "1991": 2,
@@ -7431,7 +7800,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 0,
-        "2025": 8
+        "2025": 12
       }
     },
     {
@@ -7449,7 +7818,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 15,
+      "filings": 17,
       "years": {
         "1989": 2,
         "1991": 3,
@@ -7461,7 +7830,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 0,
-        "2025": 3
+        "2025": 5
       }
     },
     {
@@ -7544,7 +7913,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 48,
+      "filings": 51,
       "years": {
         "1989": 6,
         "1991": 6,
@@ -7556,7 +7925,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 9,
-        "2025": 10
+        "2025": 13
       }
     },
     {
@@ -7574,7 +7943,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 12,
+      "filings": 16,
       "years": {
         "1989": 0,
         "1991": 0,
@@ -7585,8 +7954,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 7,
-        "2025": 5
+        "2023": 9,
+        "2025": 7
       }
     },
     {
@@ -7604,7 +7973,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 46,
+      "filings": 57,
       "years": {
         "1989": 6,
         "1991": 6,
@@ -7615,8 +7984,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 11,
-        "2025": 11
+        "2023": 17,
+        "2025": 16
       }
     },
     {
@@ -7724,7 +8093,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 36,
+      "filings": 42,
       "years": {
         "1989": 4,
         "1991": 5,
@@ -7736,7 +8105,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 6,
-        "2025": 9
+        "2025": 15
       }
     },
     {
@@ -7844,7 +8213,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 32,
+      "filings": 37,
       "years": {
         "1989": 5,
         "1991": 6,
@@ -7856,7 +8225,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 7,
-        "2025": 0
+        "2025": 5
       }
     },
     {
@@ -7874,7 +8243,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 32,
+      "filings": 36,
       "years": {
         "1989": 14,
         "1991": 3,
@@ -7886,7 +8255,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 5,
-        "2025": 0
+        "2025": 4
       }
     },
     {
@@ -7904,7 +8273,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 42,
+      "filings": 46,
       "years": {
         "1989": 8,
         "1991": 7,
@@ -7916,7 +8285,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 5,
-        "2025": 8
+        "2025": 12
       }
     },
     {
@@ -7934,7 +8303,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 41,
+      "filings": 46,
       "years": {
         "1989": 5,
         "1991": 7,
@@ -7945,7 +8314,7 @@
         "2017": 0,
         "2019": 2,
         "2021": 0,
-        "2023": 9,
+        "2023": 14,
         "2025": 6
       }
     },
@@ -8024,7 +8393,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 18,
+      "filings": 30,
       "years": {
         "1989": 0,
         "1991": 0,
@@ -8035,8 +8404,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 7,
-        "2025": 11
+        "2023": 13,
+        "2025": 17
       }
     },
     {
@@ -8174,7 +8543,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 40,
+      "filings": 44,
       "years": {
         "1989": 5,
         "1991": 6,
@@ -8186,7 +8555,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 6,
-        "2025": 8
+        "2025": 12
       }
     },
     {
@@ -8204,7 +8573,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 69,
+      "filings": 81,
       "years": {
         "1989": 6,
         "1991": 6,
@@ -8215,8 +8584,8 @@
         "2017": 5,
         "2019": 6,
         "2021": 0,
-        "2023": 17,
-        "2025": 14
+        "2023": 23,
+        "2025": 20
       }
     },
     {
@@ -8264,7 +8633,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 39,
+      "filings": 45,
       "years": {
         "1989": 5,
         "1991": 6,
@@ -8276,7 +8645,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 5,
-        "2025": 10
+        "2025": 16
       }
     },
     {
@@ -8294,7 +8663,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 57,
+      "filings": 69,
       "years": {
         "1989": 8,
         "1991": 11,
@@ -8305,8 +8674,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 12,
-        "2025": 12
+        "2023": 18,
+        "2025": 18
       }
     },
     {
@@ -8324,7 +8693,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 41,
+      "filings": 45,
       "years": {
         "1989": 9,
         "1991": 6,
@@ -8336,7 +8705,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 9,
-        "2025": 7
+        "2025": 11
       }
     },
     {
@@ -8354,7 +8723,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 41,
+      "filings": 47,
       "years": {
         "1989": 6,
         "1991": 6,
@@ -8365,7 +8734,7 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 7,
+        "2023": 13,
         "2025": 5
       }
     },
@@ -8384,7 +8753,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 77,
+      "filings": 87,
       "years": {
         "1989": 9,
         "1991": 8,
@@ -8395,8 +8764,8 @@
         "2017": 18,
         "2019": 0,
         "2021": 0,
-        "2023": 12,
-        "2025": 14
+        "2023": 14,
+        "2025": 22
       }
     },
     {
@@ -8444,7 +8813,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 26,
+      "filings": 30,
       "years": {
         "1989": 0,
         "1991": 0,
@@ -8456,7 +8825,7 @@
         "2019": 6,
         "2021": 0,
         "2023": 5,
-        "2025": 8
+        "2025": 12
       }
     },
     {
@@ -8474,7 +8843,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 38,
+      "filings": 50,
       "years": {
         "1989": 6,
         "1991": 4,
@@ -8485,8 +8854,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 8,
-        "2025": 8
+        "2023": 14,
+        "2025": 14
       }
     },
     {
@@ -8504,7 +8873,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 15,
+      "filings": 23,
       "years": {
         "1989": 0,
         "1991": 0,
@@ -8516,7 +8885,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 0,
-        "2025": 15
+        "2025": 23
       }
     },
     {
@@ -8534,7 +8903,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 37,
+      "filings": 42,
       "years": {
         "1989": 6,
         "1991": 6,
@@ -8545,7 +8914,7 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 8,
+        "2023": 13,
         "2025": 5
       }
     },
@@ -8564,7 +8933,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 34,
+      "filings": 40,
       "years": {
         "1989": 5,
         "1991": 4,
@@ -8576,7 +8945,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 7,
-        "2025": 10
+        "2025": 16
       }
     },
     {
@@ -8624,7 +8993,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 29,
+      "filings": 34,
       "years": {
         "1989": 5,
         "1991": 2,
@@ -8636,7 +9005,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 0,
-        "2025": 9
+        "2025": 14
       }
     },
     {
@@ -8684,7 +9053,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 45,
+      "filings": 51,
       "years": {
         "1989": 5,
         "1991": 6,
@@ -8696,7 +9065,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 11,
-        "2025": 11
+        "2025": 17
       }
     },
     {
@@ -8804,7 +9173,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 41,
+      "filings": 49,
       "years": {
         "1989": 6,
         "1991": 6,
@@ -8815,8 +9184,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 9,
-        "2025": 8
+        "2023": 14,
+        "2025": 11
       }
     },
     {
@@ -8864,7 +9233,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 18,
+      "filings": 24,
       "years": {
         "1989": 0,
         "1991": 0,
@@ -8875,7 +9244,7 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 9,
+        "2023": 15,
         "2025": 9
       }
     },
@@ -8894,7 +9263,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 32,
+      "filings": 42,
       "years": {
         "1989": 5,
         "1991": 0,
@@ -8905,8 +9274,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 7,
-        "2025": 9
+        "2023": 13,
+        "2025": 13
       }
     },
     {
@@ -8954,7 +9323,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 42,
+      "filings": 54,
       "years": {
         "1989": 4,
         "1991": 6,
@@ -8965,8 +9334,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 9,
-        "2025": 11
+        "2023": 15,
+        "2025": 17
       }
     },
     {
@@ -8984,7 +9353,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 37,
+      "filings": 47,
       "years": {
         "1989": 8,
         "1991": 4,
@@ -8995,8 +9364,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 8,
-        "2025": 8
+        "2023": 14,
+        "2025": 12
       }
     },
     {
@@ -9014,7 +9383,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 39,
+      "filings": 48,
       "years": {
         "1989": 8,
         "1991": 4,
@@ -9025,8 +9394,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 7,
-        "2025": 7
+        "2023": 13,
+        "2025": 10
       }
     },
     {
@@ -9044,7 +9413,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 24,
+      "filings": 30,
       "years": {
         "1989": 6,
         "1991": 0,
@@ -9056,7 +9425,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 0,
-        "2025": 10
+        "2025": 16
       }
     },
     {
@@ -9164,7 +9533,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 36,
+      "filings": 42,
       "years": {
         "1989": 7,
         "1991": 6,
@@ -9176,7 +9545,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 3,
-        "2025": 9
+        "2025": 15
       }
     },
     {
@@ -9194,7 +9563,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 49,
+      "filings": 60,
       "years": {
         "1989": 5,
         "1991": 6,
@@ -9205,8 +9574,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 16,
-        "2025": 11
+        "2023": 21,
+        "2025": 17
       }
     },
     {
@@ -9254,7 +9623,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 30,
+      "filings": 34,
       "years": {
         "1989": 5,
         "1991": 3,
@@ -9265,7 +9634,7 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 5,
+        "2023": 9,
         "2025": 6
       }
     },
@@ -9494,7 +9863,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 39,
+      "filings": 43,
       "years": {
         "1989": 7,
         "1991": 10,
@@ -9506,7 +9875,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 4,
-        "2025": 8
+        "2025": 12
       }
     },
     {
@@ -9524,7 +9893,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 16,
+      "filings": 22,
       "years": {
         "1989": 0,
         "1991": 0,
@@ -9535,8 +9904,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 10,
-        "2025": 6
+        "2023": 14,
+        "2025": 8
       }
     },
     {
@@ -9584,7 +9953,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 10,
+      "filings": 12,
       "years": {
         "1989": 0,
         "1991": 0,
@@ -9596,7 +9965,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 2,
-        "2025": 4
+        "2025": 6
       }
     },
     {
@@ -9614,7 +9983,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 33,
+      "filings": 45,
       "years": {
         "1989": 4,
         "1991": 3,
@@ -9625,8 +9994,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 7,
-        "2025": 8
+        "2023": 13,
+        "2025": 14
       }
     },
     {
@@ -9644,7 +10013,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 73,
+      "filings": 83,
       "years": {
         "1989": 14,
         "1991": 16,
@@ -9655,8 +10024,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 18,
-        "2025": 11
+        "2023": 24,
+        "2025": 15
       }
     },
     {
@@ -9674,7 +10043,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 27,
+      "filings": 39,
       "years": {
         "1989": 0,
         "1991": 0,
@@ -9686,7 +10055,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 0,
-        "2025": 27
+        "2025": 39
       }
     },
     {
@@ -9704,7 +10073,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 48,
+      "filings": 54,
       "years": {
         "1989": 11,
         "1991": 4,
@@ -9716,7 +10085,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 6,
-        "2025": 8
+        "2025": 14
       }
     },
     {
@@ -9734,7 +10103,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 35,
+      "filings": 39,
       "years": {
         "1989": 5,
         "1991": 8,
@@ -9746,7 +10115,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 5,
-        "2025": 7
+        "2025": 11
       }
     },
     {
@@ -9764,7 +10133,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 37,
+      "filings": 41,
       "years": {
         "1989": 5,
         "1991": 7,
@@ -9776,7 +10145,7 @@
         "2019": 0,
         "2021": 0,
         "2023": 4,
-        "2025": 7
+        "2025": 11
       }
     },
     {
@@ -9794,7 +10163,7 @@
         }
       ],
       "hasPlacePage": true,
-      "filings": 47,
+      "filings": 62,
       "years": {
         "1989": 6,
         "1991": 6,
@@ -9805,8 +10174,8 @@
         "2017": 0,
         "2019": 0,
         "2021": 0,
-        "2023": 10,
-        "2025": 14
+        "2023": 16,
+        "2025": 23
       }
     },
     {

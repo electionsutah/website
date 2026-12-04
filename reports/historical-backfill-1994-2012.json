@@ -146,9 +146,8 @@
   {
     "year": 2006,
     "existingNewspaperRecords": 0,
-    "records": 132,
+    "records": 261,
     "remainingWork": [
-      "General single-county House pages 8\u201318 remain for review.",
       "Published PDF repeats Senate tables on pages 19\u201320 where multi-county House coverage is expected; county sources are needed."
     ],
     "status": "partial",
@@ -167,7 +166,7 @@
       {
         "key": "2006-general",
         "url": "https://vote.utah.gov/wp-content/uploads/2023/09/2006Gen.pdf",
-        "ballotEntries": 103,
+        "ballotEntries": 239,
         "reviewedPages": [
           1,
           2,
@@ -176,6 +175,17 @@
           5,
           6,
           7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
           21,
           22,
           23,
@@ -212,9 +222,9 @@
   {
     "year": 2004,
     "existingNewspaperRecords": 0,
-    "records": 75,
+    "records": 335,
     "remainingWork": [
-      "General legislative, school-board and judicial rosters remain for review."
+      "Robert K. Hilder on page 26 lacks a court heading over his column; office assignment remains withheld pending corroboration."
     ],
     "status": "partial",
     "coverage": "Selected official state canvass ballot roster",
@@ -233,14 +243,37 @@
       {
         "key": "2004-general",
         "url": "https://vote.utah.gov/wp-content/uploads/2023/09/2004Gen.pdf",
-        "ballotEntries": 51,
+        "ballotEntries": 312,
         "reviewedPages": [
           1,
           2,
           3,
           4,
           5,
-          6
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
         ]
       }
     ],
@@ -271,9 +304,9 @@
   {
     "year": 2002,
     "existingNewspaperRecords": 0,
-    "records": 44,
+    "records": 263,
     "remainingWork": [
-      "General legislative, school-board and judicial rosters remain for review."
+      "Published pages 10\u201311 and 14 contain turnout columns without candidate headers; county evidence is needed to establish any omitted contests."
     ],
     "status": "partial",
     "coverage": "Selected official state canvass ballot roster",
@@ -295,11 +328,37 @@
       {
         "key": "2002-general",
         "url": "https://vote.utah.gov/wp-content/uploads/2023/09/2002Gen.pdf",
-        "ballotEntries": 15,
+        "ballotEntries": 247,
         "reviewedPages": [
           1,
           2,
-          3
+          3,
+          6,
+          7,
+          8,
+          9,
+          12,
+          13,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
         ]
       }
     ],
@@ -330,13 +389,11 @@
   {
     "year": 2000,
     "existingNewspaperRecords": 0,
-    "records": 96,
-    "remainingWork": [
-      "General legislative, school-board and judicial rosters remain for review."
-    ],
-    "status": "partial",
+    "records": 321,
+    "remainingWork": [],
+    "status": "imported",
     "coverage": "Selected official state canvass ballot roster",
-    "limitations": "General-election import covers selected reviewed PDF pages; additional pages remain for review. Older canvasses vary in legislative coverage; additional county sources are needed for full statewide coverage. Ballot rosters are not complete filing lists; no outcomes inferred. Unpublished or ambiguous party labels are left blank.",
+    "limitations": "Older canvasses vary in legislative coverage; additional county sources are needed for full statewide coverage. Ballot rosters are not complete filing lists; no outcomes inferred. Unpublished or ambiguous party labels are left blank.",
     "sources": [
       {
         "key": "2000-primary",
@@ -354,7 +411,7 @@
       {
         "key": "2000-general",
         "url": "https://vote.utah.gov/wp-content/uploads/2023/09/2000Gen.pdf",
-        "ballotEntries": 47,
+        "ballotEntries": 285,
         "reviewedPages": [
           1,
           2,
@@ -362,7 +419,38 @@
           4,
           5,
           6,
-          7
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
         ]
       }
     ],
@@ -371,14 +459,14 @@
   {
     "year": 1999,
     "existingNewspaperRecords": 0,
-    "records": 112,
+    "records": 124,
     "remainingWork": [
       "Salt Lake City general district 6 has conflicting headings; omitted.",
-      "August Holladay incorporation primary remains for review."
+      "August Holladay incorporation primary reviewed and imported; no district 3 contest appears in the source."
     ],
     "status": "partial",
     "coverage": "Salt Lake County municipal ballot roster",
-    "limitations": "1999 general Salt Lake City District 6 withheld because section and subheading conflict; Holladay incorporation primary remains pending. Ballot rosters are not complete filing lists; no outcomes inferred. Unpublished or ambiguous party labels are left blank.",
+    "limitations": "1999 general Salt Lake City District 6 withheld because section and subheading conflict; Holladay incorporation primary has been reviewed. Ballot rosters are not complete filing lists; no outcomes inferred. Unpublished or ambiguous party labels are left blank.",
     "sources": [
       {
         "key": "1999-general",
@@ -389,6 +477,16 @@
         "key": "1999-primary",
         "url": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
         "ballotEntries": 85
+      },
+      {
+        "key": "1999-incorporation-primary",
+        "url": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999--08-03-holladay-cottonwood-primary-election.pdf",
+        "ballotEntries": 18,
+        "reviewedPages": [
+          1,
+          2,
+          3
+        ]
       }
     ],
     "sourceIndex": "https://www.saltlakecounty.gov/clerk/elections/election-results/"
@@ -459,9 +557,9 @@
   {
     "year": 1996,
     "existingNewspaperRecords": 0,
-    "records": 151,
+    "records": 156,
     "remainingWork": [
-      "Judicial-retention page 17 remains for review."
+      "Page 17: remaining cropped judicial court headings require corroboration; five clearly labeled Fifth/Seventh/Eighth District candidates reviewed."
     ],
     "status": "partial",
     "coverage": "Selected official state canvass ballot roster",
@@ -482,7 +580,7 @@
       {
         "key": "1996-general",
         "url": "https://vote.utah.gov/wp-content/uploads/2023/09/1996Gen.pdf",
-        "ballotEntries": 119,
+        "ballotEntries": 124,
         "reviewedPages": [
           1,
           2,
@@ -497,7 +595,8 @@
           11,
           12,
           15,
-          16
+          16,
+          17
         ]
       }
     ],

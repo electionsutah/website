@@ -3,6 +3,7 @@ import { spawn } from 'node:child_process';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { createServer } from 'vite';
+import ts from 'typescript';
 import { prepare, root, workspace, syncRecord, validateRecord, json } from './workspace.mjs';
 import { collectionIndex } from './entry-index.mjs';
 import { inspectSchema, saveSchema } from './schema.mjs';
@@ -70,6 +71,12 @@ try {
       const host = request.headers.host?.split(':')[0];
       if (!['127.0.0.1', 'localhost'].includes(host)) { response.writeHead(403).end(); return; }
       const path = new URL(request.url, origin).pathname;
+      if (path === '/anchored-popover.js' && request.method === 'GET') {
+        const source = await readFile(join(root, 'src/lib/anchored-popover.ts'), 'utf8');
+        const script = ts.transpileModule(source, { compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.ES2022 } }).outputText
+          .replace('export function anchoredPopover', 'function anchoredPopover');
+        response.writeHead(200, { 'Content-Type': 'text/javascript', 'Cache-Control': 'no-store' }).end(`${script}\nwindow.elutAnchoredPopover = anchoredPopover;`); return;
+      }
       if (path === '/elut-theme.css' && request.method === 'GET') {
         response.writeHead(200, { 'Content-Type': 'text/css', 'Cache-Control': 'no-store' }).end(await elutThemeCss()); return;
       }

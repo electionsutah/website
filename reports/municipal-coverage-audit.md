@@ -8,17 +8,17 @@ These are coverage flags, not proof that elections were held or that no candidat
 
 | Election year | Municipalities with records | No records |
 | --- | ---: | ---: |
-| 1989 | 212 | 45 |
-| 1991 | 211 | 46 |
-| 1993 | 225 | 32 |
-| 1995 | 226 | 31 |
+| 1989 | 213 | 44 |
+| 1991 | 212 | 45 |
+| 1993 | 226 | 31 |
+| 1995 | 227 | 30 |
 | 2013 | 16 | 241 |
 | 2015 | 16 | 241 |
 | 2017 | 25 | 232 |
 | 2019 | 7 | 250 |
 | 2021 | 2 | 255 |
-| 2023 | 175 | 82 |
-| 2025 | 219 | 38 |
+| 2023 | 177 | 80 |
+| 2025 | 221 | 36 |
 
 ## Municipalities without candidate records
 
@@ -399,13 +399,15 @@ Status: Candidate records imported. Imported records: 4.
 
 Status: Candidate records imported. Imported records: 5.
 
-- Official June filing list names five candidates. A later cancellation resolution is indexed on the town site, but its content is currently inaccessible (HTTP 406). These records reflect filing only; later withdrawals/outcomes remain unresolved.
-- [Scott Kohler](https://www.electionsutah.org/people/scott-kohler/) · 2025 · [Daniel Mayor](https://www.electionsutah.org/offices/daniel-mayor/) · Filed
-- [Eric Bennett](https://www.electionsutah.org/people/eric-bennett/) · 2025 · [Daniel Town Council (2-Year Term)](https://www.electionsutah.org/offices/daniel-town-council-2-year-term/) · Filed
-- [Brooke Rose](https://www.electionsutah.org/people/brooke-rose/) · 2025 · [Daniel Town Council](https://www.electionsutah.org/offices/daniel-town-council/) · Filed
-- [Stefanie Grady](https://www.electionsutah.org/people/stefanie-grady/) · 2025 · [Daniel Town Council](https://www.electionsutah.org/offices/daniel-town-council/) · Filed
-- [Jon Blotter](https://www.electionsutah.org/people/jon-blotter/) · 2025 · [Daniel Town Council](https://www.electionsutah.org/offices/daniel-town-council/) · Filed
+- The official June filing list names five candidates. The formerly inaccessible cancellation announcement was retrieved and reviewed on 2026-12-04; named statuses are now applied with the original filing evidence preserved.
+- 2026-12-04 follow-up: the official named cancellation announcement is now readable. It explicitly records Jon Blotter withdrawing, Stefanie Grady and Brooke Rose winning unopposed four-year council seats, Scott Kohler winning the unopposed mayoral race, and Eric Bennett winning the unopposed two-year council seat. Original June filing records are preserved in each updated record's sourceHistory and in the application audit; no vote totals or event dates are inferred.
+- [Scott Kohler](https://www.electionsutah.org/people/scott-kohler/) · 2025 · [Daniel Mayor](https://www.electionsutah.org/offices/daniel-mayor/) · Elected unopposed (named municipal cancellation notice)
+- [Eric Bennett](https://www.electionsutah.org/people/eric-bennett/) · 2025 · [Daniel Town Council (2-Year Term)](https://www.electionsutah.org/offices/daniel-town-council-2-year-term/) · Elected unopposed (named municipal cancellation notice)
+- [Brooke Rose](https://www.electionsutah.org/people/brooke-rose/) · 2025 · [Daniel Town Council](https://www.electionsutah.org/offices/daniel-town-council/) · Elected unopposed (named municipal cancellation notice)
+- [Stefanie Grady](https://www.electionsutah.org/people/stefanie-grady/) · 2025 · [Daniel Town Council](https://www.electionsutah.org/offices/daniel-town-council/) · Elected unopposed (named municipal cancellation notice)
+- [Jon Blotter](https://www.electionsutah.org/people/jon-blotter/) · 2025 · [Daniel Town Council](https://www.electionsutah.org/offices/daniel-town-council/) · Withdrawn (named municipal cancellation notice)
 - [Source 1](https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf)
+- [Source 2](https://danielutah.gov/cancellation-of-november-4-2025-election/)
 
 ### [Independence](https://www.electionsutah.org/places/wasatch/independence/), [Wasatch County](https://www.electionsutah.org/places/wasatch/)
 
@@ -447,6 +449,7 @@ Status: Candidate records imported. Imported records: 2.
 
 - The signed August 19 write-in declaration supports a named council candidate. Remaining municipal roster and outcomes need review.
 - Signed declarations were visually checked against scans from the official county document index. Filed status only; complete roster and later election outcomes remain to be verified.
+- 2026-12-04: rechecked the cached signed Burke Torgerson write-in declaration visually. It names Mayor and is dated July 10, 2025; the existing mayoral filing remains unchanged. No result or council candidacy is inferred from that document.
 - [Melanie O. Grundy](https://www.electionsutah.org/people/melanie-o-grundy/) · 2025 · [Lyman Town Board](https://www.electionsutah.org/offices/lyman-town-board/) · Write-in candidate filed
 - [Burke Torgerson](https://www.electionsutah.org/people/burke-torgerson/) · 2025 · [Lyman Mayor](https://www.electionsutah.org/offices/lyman-mayor/) · Write-in candidate filed
 - [Source 1](https://waynecountyutah.gov/uploads/2025-lyman-declaration-of-candidacy-melanie-o.-grundy.pdf)
@@ -480,23 +483,58 @@ Status: Candidate records imported. Imported records: 3.
 
 | Year | Candidate records across all sections |
 | --- | ---: |
+| 1960 | 40 |
+| 1962 | 30 |
+| 1964 | 60 |
+| 1966 | 48 |
+| 1968 | 57 |
+| 1970 | 86 |
+| 1972 | 88 |
+| 1974 | 75 |
+| 1976 | 75 |
+| 1978 | 65 |
+| 1980 | 251 |
+| 1982 | 369 |
+| 1984 | 287 |
+| 1986 | 229 |
+| 1988 | 104 |
 | 1989 | 1220 |
+| 1990 | 101 |
 | 1991 | 1068 |
+| 1992 | 103 |
 | 1993 | 1399 |
+| 1994 | 126 |
 | 1995 | 1229 |
-| 2013 | 160 |
-| 2014 | 269 |
-| 2015 | 106 |
-| 2016 | 291 |
-| 2017 | 214 |
-| 2018 | 372 |
+| 1996 | 158 |
+| 1997 | 65 |
+| 1998 | 123 |
+| 1999 | 165 |
+| 2000 | 336 |
+| 2001 | 131 |
+| 2002 | 279 |
+| 2003 | 106 |
+| 2004 | 338 |
+| 2005 | 142 |
+| 2006 | 269 |
+| 2007 | 179 |
+| 2008 | 346 |
+| 2009 | 184 |
+| 2010 | 287 |
+| 2011 | 189 |
+| 2012 | 327 |
+| 2013 | 209 |
+| 2014 | 277 |
+| 2015 | 124 |
+| 2016 | 317 |
+| 2017 | 221 |
+| 2018 | 657 |
 | 2019 | 29 |
-| 2020 | 313 |
+| 2020 | 360 |
 | 2021 | 17 |
-| 2022 | 208 |
-| 2023 | 1151 |
-| 2024 | 827 |
-| 2025 | 1581 |
-| 2026 | 866 |
+| 2022 | 239 |
+| 2023 | 1497 |
+| 2024 | 937 |
+| 2025 | 2047 |
+| 2026 | 1006 |
 
 Full per-place and per-year counts and section inventory are in municipal-coverage-audit.json. This audit measures municipal coverage, not completeness within a recorded race or statewide filing-list completeness.

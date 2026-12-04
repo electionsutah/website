@@ -1,0 +1,396 @@
+{
+  "reviewedOn": "2026-12-04",
+  "source": "https://danielutah.gov/cancellation-of-november-4-2025-election/",
+  "changes": [
+    {
+      "before": {
+        "id": "scott-kohler",
+        "name": "Scott Kohler",
+        "office": "Daniel Mayor",
+        "party": "",
+        "status": "filed",
+        "sourceStatus": "Filed",
+        "section": "Municipal Offices",
+        "year": 2025,
+        "electionType": "general",
+        "city": "Daniel",
+        "county": "Wasatch",
+        "state": "UT",
+        "source": "https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf",
+        "lastUpdated": "",
+        "contact": {
+          "address": "",
+          "phone": "",
+          "email": "",
+          "website": "",
+          "facebook": "",
+          "twitter": ""
+        }
+      },
+      "after": {
+        "id": "scott-kohler",
+        "name": "Scott Kohler",
+        "office": "Daniel Mayor",
+        "party": "",
+        "status": "elected",
+        "sourceStatus": "Elected unopposed (named municipal cancellation notice)",
+        "section": "Municipal Offices",
+        "year": 2025,
+        "electionType": "general",
+        "city": "Daniel",
+        "county": "Wasatch",
+        "state": "UT",
+        "source": "https://danielutah.gov/cancellation-of-november-4-2025-election/",
+        "lastUpdated": "2026-12-04",
+        "contact": {
+          "address": "",
+          "phone": "",
+          "email": "",
+          "website": "",
+          "facebook": "",
+          "twitter": ""
+        },
+        "sourceHistory": [
+          {
+            "id": "scott-kohler",
+            "name": "Scott Kohler",
+            "office": "Daniel Mayor",
+            "party": "",
+            "status": "filed",
+            "sourceStatus": "Filed",
+            "section": "Municipal Offices",
+            "year": 2025,
+            "electionType": "general",
+            "city": "Daniel",
+            "county": "Wasatch",
+            "state": "UT",
+            "source": "https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf",
+            "lastUpdated": "",
+            "contact": {
+              "address": "",
+              "phone": "",
+              "email": "",
+              "website": "",
+              "facebook": "",
+              "twitter": ""
+            }
+          }
+        ]
+      },
+      "identityEvidence": "Scott Kohler: exact name, Daniel municipal office and 2025 cycle match.",
+      "reviewedOn": "2026-12-04"
+    },
+    {
+      "before": {
+        "id": "eric-bennett",
+        "name": "Eric Bennett",
+        "office": "Daniel Town Council (2-Year Term)",
+        "party": "",
+        "status": "filed",
+        "sourceStatus": "Filed",
+        "section": "Municipal Offices",
+        "year": 2025,
+        "electionType": "general",
+        "city": "Daniel",
+        "county": "Wasatch",
+        "state": "UT",
+        "source": "https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf",
+        "lastUpdated": "",
+        "contact": {
+          "address": "",
+          "phone": "",
+          "email": "",
+          "website": "",
+          "facebook": "",
+          "twitter": ""
+        }
+      },
+      "after": {
+        "id": "eric-bennett",
+        "name": "Eric Bennett",
+        "office": "Daniel Town Council (2-Year Term)",
+        "party": "",
+        "status": "elected",
+        "sourceStatus": "Elected unopposed (named municipal cancellation notice)",
+        "section": "Municipal Offices",
+        "year": 2025,
+        "electionType": "general",
+        "city": "Daniel",
+        "county": "Wasatch",
+        "state": "UT",
+        "source": "https://danielutah.gov/cancellation-of-november-4-2025-election/",
+        "lastUpdated": "2026-12-04",
+        "contact": {
+          "address": "",
+          "phone": "",
+          "email": "",
+          "website": "",
+          "facebook": "",
+          "twitter": ""
+        },
+        "sourceHistory": [
+          {
+            "id": "eric-bennett",
+            "name": "Eric Bennett",
+            "office": "Daniel Town Council (2-Year Term)",
+            "party": "",
+            "status": "filed",
+            "sourceStatus": "Filed",
+            "section": "Municipal Offices",
+            "year": 2025,
+            "electionType": "general",
+            "city": "Daniel",
+            "county": "Wasatch",
+            "state": "UT",
+            "source": "https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf",
+            "lastUpdated": "",
+            "contact": {
+              "address": "",
+              "phone": "",
+              "email": "",
+              "website": "",
+              "facebook": "",
+              "twitter": ""
+            }
+          }
+        ]
+      },
+      "identityEvidence": "Eric Bennett: exact name, Daniel municipal office and 2025 cycle match.",
+      "reviewedOn": "2026-12-04"
+    },
+    {
+      "before": {
+        "id": "brooke-rose",
+        "name": "Brooke Rose",
+        "office": "Daniel Town Council",
+        "party": "",
+        "status": "filed",
+        "sourceStatus": "Filed",
+        "section": "Municipal Offices",
+        "year": 2025,
+        "electionType": "general",
+        "city": "Daniel",
+        "county": "Wasatch",
+        "state": "UT",
+        "source": "https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf",
+        "lastUpdated": "",
+        "contact": {
+          "address": "",
+          "phone": "",
+          "email": "",
+          "website": "",
+          "facebook": "",
+          "twitter": ""
+        }
+      },
+      "after": {
+        "id": "brooke-rose",
+        "name": "Brooke Rose",
+        "office": "Daniel Town Council",
+        "party": "",
+        "status": "elected",
+        "sourceStatus": "Elected unopposed (named municipal cancellation notice)",
+        "section": "Municipal Offices",
+        "year": 2025,
+        "electionType": "general",
+        "city": "Daniel",
+        "county": "Wasatch",
+        "state": "UT",
+        "source": "https://danielutah.gov/cancellation-of-november-4-2025-election/",
+        "lastUpdated": "2026-12-04",
+        "contact": {
+          "address": "",
+          "phone": "",
+          "email": "",
+          "website": "",
+          "facebook": "",
+          "twitter": ""
+        },
+        "sourceHistory": [
+          {
+            "id": "brooke-rose",
+            "name": "Brooke Rose",
+            "office": "Daniel Town Council",
+            "party": "",
+            "status": "filed",
+            "sourceStatus": "Filed",
+            "section": "Municipal Offices",
+            "year": 2025,
+            "electionType": "general",
+            "city": "Daniel",
+            "county": "Wasatch",
+            "state": "UT",
+            "source": "https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf",
+            "lastUpdated": "",
+            "contact": {
+              "address": "",
+              "phone": "",
+              "email": "",
+              "website": "",
+              "facebook": "",
+              "twitter": ""
+            }
+          }
+        ]
+      },
+      "identityEvidence": "Brooke Rose: exact name, Daniel municipal office and 2025 cycle match.",
+      "reviewedOn": "2026-12-04"
+    },
+    {
+      "before": {
+        "id": "stefanie-grady",
+        "name": "Stefanie Grady",
+        "office": "Daniel Town Council",
+        "party": "",
+        "status": "filed",
+        "sourceStatus": "Filed",
+        "section": "Municipal Offices",
+        "year": 2025,
+        "electionType": "general",
+        "city": "Daniel",
+        "county": "Wasatch",
+        "state": "UT",
+        "source": "https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf",
+        "lastUpdated": "",
+        "contact": {
+          "address": "",
+          "phone": "",
+          "email": "",
+          "website": "",
+          "facebook": "",
+          "twitter": ""
+        }
+      },
+      "after": {
+        "id": "stefanie-grady",
+        "name": "Stefanie Grady",
+        "office": "Daniel Town Council",
+        "party": "",
+        "status": "elected",
+        "sourceStatus": "Elected unopposed (named municipal cancellation notice)",
+        "section": "Municipal Offices",
+        "year": 2025,
+        "electionType": "general",
+        "city": "Daniel",
+        "county": "Wasatch",
+        "state": "UT",
+        "source": "https://danielutah.gov/cancellation-of-november-4-2025-election/",
+        "lastUpdated": "2026-12-04",
+        "contact": {
+          "address": "",
+          "phone": "",
+          "email": "",
+          "website": "",
+          "facebook": "",
+          "twitter": ""
+        },
+        "sourceHistory": [
+          {
+            "id": "stefanie-grady",
+            "name": "Stefanie Grady",
+            "office": "Daniel Town Council",
+            "party": "",
+            "status": "filed",
+            "sourceStatus": "Filed",
+            "section": "Municipal Offices",
+            "year": 2025,
+            "electionType": "general",
+            "city": "Daniel",
+            "county": "Wasatch",
+            "state": "UT",
+            "source": "https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf",
+            "lastUpdated": "",
+            "contact": {
+              "address": "",
+              "phone": "",
+              "email": "",
+              "website": "",
+              "facebook": "",
+              "twitter": ""
+            }
+          }
+        ]
+      },
+      "identityEvidence": "Stefanie Grady: exact name, Daniel municipal office and 2025 cycle match.",
+      "reviewedOn": "2026-12-04"
+    },
+    {
+      "before": {
+        "id": "jon-blotter",
+        "name": "Jon Blotter",
+        "office": "Daniel Town Council",
+        "party": "",
+        "status": "filed",
+        "sourceStatus": "Filed",
+        "section": "Municipal Offices",
+        "year": 2025,
+        "electionType": "general",
+        "city": "Daniel",
+        "county": "Wasatch",
+        "state": "UT",
+        "source": "https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf",
+        "lastUpdated": "",
+        "contact": {
+          "address": "",
+          "phone": "",
+          "email": "",
+          "website": "",
+          "facebook": "",
+          "twitter": ""
+        }
+      },
+      "after": {
+        "id": "jon-blotter",
+        "name": "Jon Blotter",
+        "office": "Daniel Town Council",
+        "party": "",
+        "status": "withdrew",
+        "sourceStatus": "Withdrawn (named municipal cancellation notice)",
+        "section": "Municipal Offices",
+        "year": 2025,
+        "electionType": "general",
+        "city": "Daniel",
+        "county": "Wasatch",
+        "state": "UT",
+        "source": "https://danielutah.gov/cancellation-of-november-4-2025-election/",
+        "lastUpdated": "2026-12-04",
+        "contact": {
+          "address": "",
+          "phone": "",
+          "email": "",
+          "website": "",
+          "facebook": "",
+          "twitter": ""
+        },
+        "sourceHistory": [
+          {
+            "id": "jon-blotter",
+            "name": "Jon Blotter",
+            "office": "Daniel Town Council",
+            "party": "",
+            "status": "filed",
+            "sourceStatus": "Filed",
+            "section": "Municipal Offices",
+            "year": 2025,
+            "electionType": "general",
+            "city": "Daniel",
+            "county": "Wasatch",
+            "state": "UT",
+            "source": "https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf",
+            "lastUpdated": "",
+            "contact": {
+              "address": "",
+              "phone": "",
+              "email": "",
+              "website": "",
+              "facebook": "",
+              "twitter": ""
+            }
+          }
+        ]
+      },
+      "identityEvidence": "Jon Blotter: exact name, Daniel municipal office and 2025 cycle match.",
+      "reviewedOn": "2026-12-04"
+    }
+  ]
+}

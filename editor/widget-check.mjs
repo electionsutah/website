@@ -21,7 +21,7 @@ await vm.runInNewContext(await readFile(new URL('./app.js', import.meta.url), 'u
   fetch: async url => ({ ok: true, json: async () => url === '/config.json' ? { collections: [] } : url === '/schema.json' ? { people: fields, filings: fields, offices: fields } : url === '/status.json' ? { counts: { people: 1, filings: 1, places: 1 }, siteUrl: 'http://localhost' } : {} })
 });
 let writes = 0;
-const instance = { ...widget, state: widget.getInitialState(), setState(patch) { Object.assign(this.state, patch); }, props: {
+const instance = { ...widget, state: widget.getInitialState(), setState(patch) { Object.assign(this.state, typeof patch === 'function' ? patch(this.state) : patch); }, props: {
   forID: 'record', field: { get() { return 'people'; } },
   value: { context: { identity: 'test' }, source: { photo: { src: '/images/people/original.webp', artist: 'Original creator' } }, overrides: {
     resources: [{ label: 'Guide', description: 'A guide', url: 'https://example.org/guide' }],
@@ -144,3 +144,23 @@ assert(find(filingTree, n => n.tag === 'a' && n.props.href === '#/collections/fi
 assert(find(filingTree, n => n.tag === 'a' && n.props.href === 'https://example.org/declaration.pdf').length);
 assert(find(filingTree, n => n.tag === 'strong' && n.children.includes('General-election result record (current record)')).length);
 console.log('PASS: filing headings, related declaration navigation, current-record marker, and source links');
+
+const sourceDisclosures = all(n => n.props.label?.startsWith('Imported value:'));
+assert.equal(sourceDisclosures.length, fields.length, 'Every field exposes a named imported-value disclosure');
+assert.equal(all(n => n.tag === 'details').length, 0, 'Source and context evidence use shared popovers');
+const evidenceSpec = sourceDisclosures[0].tag;
+const evidenceTree = evidenceSpec.render.call({ props: { id:'test-evidence', label:'Imported value: Portrait', value:'Original value' } });
+assert.equal(find(evidenceTree, n => n.tag === 'div' && n.props.popover === 'auto').length,1);
+assert.equal(find(evidenceTree, n => n.tag === 'button' && n.props.popovertargetaction === 'hide').length,1);
+console.log('PASS: named evidence popovers, native close controls, and no disclosure details');
+
+const queued = [];
+const vacantImage = { ...widget, state: widget.getInitialState(), setState(patch) { queued.push(patch); }, props: {
+  ...instance.props, value: { context: { identity: 'vacant-image' }, source: { photo: {} }, overrides: {} },
+  onChange(value) { vacantImage.props.value = value; }
+} };
+const vacantField = () => find(vacantImage.render(), n => n.tag === 'section' && n.props.key === 'photo.src')[0];
+find(vacantField(), n => n.tag === 'select' && n.props['aria-label'] === 'Portrait value source')[0].props.onChange({ target: { value: 'override' } });
+for (const patch of queued) Object.assign(vacantImage.state, typeof patch === 'function' ? patch(vacantImage.state) : patch);
+assert.equal(find(vacantField(), n => n.tag === 'button' && n.children.includes('Choose image'))[0].props.disabled, false, 'Batched image-credit resets do not revert Override to Clear for a first portrait');
+console.log('PASS: choosing a first portrait survives React batched mode updates');

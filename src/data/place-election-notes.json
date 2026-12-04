@@ -260,6 +260,13 @@
       "title": "Municipal candidate source review",
       "summary": "Official June filing list names five candidates. A later cancellation resolution is indexed on the town site, but its content is currently inaccessible (HTTP 406). These records reflect filing only; later withdrawals/outcomes remain unresolved.",
       "source": "https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf"
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "election_cancelled",
+      "title": "2025 named cancellation and withdrawal review",
+      "summary": "2026-12-04 follow-up: the official named cancellation announcement is now readable. It explicitly records Jon Blotter withdrawing, Stefanie Grady and Brooke Rose winning unopposed four-year council seats, Scott Kohler winning the unopposed mayoral race, and Eric Bennett winning the unopposed two-year council seat. Original June filing records are preserved in each updated record's sourceHistory and in the application audit; no vote totals or event dates are inferred.",
+      "source": "https://danielutah.gov/cancellation-of-november-4-2025-election/"
     }
   ],
   "box-elder/fielding": [

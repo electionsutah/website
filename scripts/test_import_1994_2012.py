@@ -76,11 +76,20 @@ REN SOUZA                100  50.00%
         self.assertEqual(older['status'], 'existing_unofficial')
         self.assertEqual(older['existingNewspaperRecords'],1225)
 
+    def test_additions_preserve_distinct_stages_and_curated_values(self):
+        prior = dict(year=1982, id='same-person', office='State House District 1', party='Republican', electionType='primary', votes=7)
+        other_stage = dict(prior, electionType='general', votes=19)
+        curated = dict(prior, year=2006, contact={'email': 'kept@example.org'})
+        new = dict(prior, year=2006, id='new-person')
+        merged = module.merge_rosters([prior, other_stage, curated], [dict(curated, votes=0), new])
+        self.assertEqual(merged, [prior, other_stage, curated, new])
+        self.assertEqual(module.merge_rosters(merged, [new]), merged)
+
     def test_published_roster_integrity(self):
         archive = json.loads((module.ROOT/'src/data/historical-candidates.json').read_text())
         rows = [r for r in archive if 1994 <= r['year'] <= 2012]
-        self.assertEqual(len(rows), 2518)
-        keys = [(r['year'],r['id'],r['office'],r['party']) for r in rows]
+        self.assertEqual(len(rows), 3750)
+        keys = [(r['year'],r['id'],r['office'],r['party'],r['source'],r['electionType']) for r in rows]
         self.assertEqual(len(keys),len(set(keys)))
         for r in rows:
             self.assertIn(r['source'].split('#')[0],module.SOURCES.values())

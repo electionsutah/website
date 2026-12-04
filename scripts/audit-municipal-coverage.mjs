@@ -8,7 +8,9 @@ const reference = await read('reports/municipality-coverage-reference.json');
 const investigation = await read('reports/municipal-gap-investigation.json').catch(error => { if (error.code === 'ENOENT') return null; throw error; });
 const server = await createServer({ configFile: false, logLevel: 'error', server: { middlewareMode: true, hmr: false, ws: false } });
 try {
-  const { filings, placesById, peopleById, officesById, slug } = await server.ssrLoadModule('/src/lib/entities.ts');
+  const { filings, placesById, peopleById, officesById, slug, cleanOfficeName } = await server.ssrLoadModule('/src/lib/entities.ts');
+  const { formatOfficeName } = await server.ssrLoadModule('/src/lib/office-names.ts');
+  const officeLabel = value => formatOfficeName(cleanOfficeName(value));
   const siteUrl = 'https://www.electionsutah.org';
   const entityUrl = (kind, id) => `${siteUrl}/${kind}/${id}/`;
   const siteEntities = new Map();
@@ -18,7 +20,7 @@ try {
     entry.siteUrl = municipality ? entityUrl('places', municipality.id) : null;
     entry.countySiteUrl = entityUrl('places', slug(entry.county));
     for (const candidate of entry.candidates ?? []) {
-      const filing = filings.find(row => row.name === candidate.name && row.officeName === candidate.office && row.year === candidate.year && row.city === entry.name && row.county === entry.county);
+      const filing = filings.find(row => row.name === candidate.name && row.officeName === officeLabel(candidate.office) && row.year === candidate.year && row.city === entry.name && row.county === entry.county);
       candidate.siteUrl = filing && peopleById.has(filing.personId) ? entityUrl('people', filing.personId) : null;
       candidate.officeSiteUrl = filing && officesById.has(filing.officeId) ? entityUrl('offices', filing.officeId) : null;
       if (candidate.siteUrl) siteEntities.set(candidate.name, candidate.siteUrl);
@@ -62,7 +64,10 @@ try {
       cohort: investigation.municipalities.length,
       withImportedRecords: investigation.municipalities.filter(row => row.importedRecords > 0).length,
       importedRecords: investigation.municipalities.reduce((n, row) => n + row.importedRecords, 0),
-      unresolved: investigation.municipalities.filter(row => !row.importedRecords).length
+      withoutAnyImportedRecords: investigation.municipalities.filter(row => !row.importedRecords).length,
+      without2025CandidateRecords: investigation.municipalities.filter(row => !(row.candidates ?? []).some(candidate => candidate.year === 2025)).length,
+      without2025NamedOutcomeEvidence: investigation.municipalities.filter(row => !(row.candidates ?? []).some(candidate => candidate.year === 2025 && ['elected', 'withdrew'].includes(candidate.status))).length,
+      caveat: 'Any historical import does not resolve a missing 2025 roster. Named outcomes for some candidates do not establish a complete roster or every outcome.'
     } : null,
     recordInventory, municipalities: rows };
   await writeFile(new URL('reports/municipal-coverage-audit.json', root), JSON.stringify(report, null, 2) + '\n');

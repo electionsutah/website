@@ -1,0 +1,1199 @@
+{
+  "reconciledOn": "2026-12-04",
+  "productionChanges": 0,
+  "batches": [
+    {
+      "id": "batch-01",
+      "manifest": "reports/people-enrichment-review/batch-01.json",
+      "audit": "reports/people-enrichment-review/batch-01-application.json",
+      "contentHash": "b78efa21a22d12c631114a2a6f19c01a16c401eb95713459f6e86196ca061eeb",
+      "status": "applied",
+      "applied": 26,
+      "excluded": 5,
+      "exclusions": [
+        {
+          "personId": "ashlee-matthews",
+          "url": "https://facebook.com/photo.php",
+          "reason": "Photo endpoint, not an account",
+          "resolved": false
+        },
+        {
+          "personId": "ashlee-matthews",
+          "url": "https://facebook.com/113431180365167",
+          "reason": "Embedded-feed link labeled Artesanías Mi México; unrelated business",
+          "resolved": false
+        },
+        {
+          "personId": "ashlee-matthews",
+          "url": "https://facebook.com/4702314249832056",
+          "reason": "Embedded-feed topic link labeled #ChooseKearns",
+          "resolved": false
+        },
+        {
+          "personId": "ashlee-matthews",
+          "url": "https://facebook.com/389460791151415",
+          "reason": "Embedded-feed topic link labeled #ShopSmall",
+          "resolved": false
+        },
+        {
+          "personId": "ashlee-matthews",
+          "url": "https://facebook.com/492545704143315",
+          "reason": "Embedded-feed topic link labeled #shoplocal",
+          "resolved": false
+        }
+      ],
+      "accounts": [
+        {
+          "personId": "alan-jimenez",
+          "url": "https://facebook.com/alanforutah",
+          "source": "https://alanforutah.com/",
+          "reviewId": "5af6ff0c61b4",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "alan-jimenez",
+          "url": "https://instagram.com/alanforutah",
+          "source": "https://alanforutah.com/",
+          "reviewId": "e15201bf4f7e",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "amanda-finlayson",
+          "url": "https://instagram.com/afinlayson4slcschools",
+          "source": "https://afinlayson4slcschools.com/",
+          "reviewId": "091cfa0bafbd",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "amanda-finlayson",
+          "url": "https://linkedin.com/in/amanda-k-f-slc",
+          "source": "https://afinlayson4slcschools.com/",
+          "reviewId": "c7215157fb05",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "anita-dalrymple",
+          "url": "https://facebook.com/anita.dalrymple.2025",
+          "source": "https://anitadalrymple4utah.vote/",
+          "reviewId": "1c4d4f6929cd",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "anna-graff",
+          "url": "https://instagram.com/electannagraff",
+          "source": "https://www.electannagraff.com/",
+          "reviewId": "60f20895d450",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "anna-graff",
+          "url": "https://threads.com/@annagraff801",
+          "source": "https://www.electannagraff.com/",
+          "reviewId": "21b35d707ad4",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "anna-graff",
+          "url": "https://facebook.com/ElectAnnaGraff",
+          "source": "https://www.electannagraff.com/",
+          "reviewId": "84c136196891",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "annette-mcrae",
+          "url": "https://facebook.com/McRaeForUtah",
+          "source": "https://mcraeforsenate.com/",
+          "reviewId": "fe307e888b0a",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "annette-mcrae",
+          "url": "https://x.com/mcraeforutah",
+          "source": "https://mcraeforsenate.com/",
+          "reviewId": "e49c94df8d36",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "annette-mcrae",
+          "url": "https://instagram.com/mcraeforsenate",
+          "source": "https://mcraeforsenate.com/",
+          "reviewId": "0e4a28ea0769",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "annette-mcrae",
+          "url": "https://tiktok.com/@mommacrae",
+          "source": "https://mcraeforsenate.com/",
+          "reviewId": "fa7407d21b20",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "annette-mcrae",
+          "url": "https://linkedin.com/in/themommacrae",
+          "source": "https://mcraeforsenate.com/",
+          "reviewId": "139045183764",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "annette-mcrae",
+          "url": "https://x.com/mcraeforsenate",
+          "source": "https://mcraeforsenate.com/",
+          "reviewId": "32107906ced2",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "annette-mcrae",
+          "url": "https://facebook.com/McRaeForsenate",
+          "source": "https://mcraeforsenate.com/",
+          "reviewId": "c23e37e49890",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "anthony-loubet",
+          "url": "https://facebook.com/AnthonyLoubetUT",
+          "source": "https://www.anthonyloubet.com/",
+          "reviewId": "4641bdea4046",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "anthony-loubet",
+          "url": "https://instagram.com/anthonyloubetut",
+          "source": "https://www.anthonyloubet.com/",
+          "reviewId": "36534c6523aa",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "ashlee-matthews",
+          "url": "https://facebook.com/AshleeforUtah",
+          "source": "https://www.ashleeforutah.com/",
+          "reviewId": "1f40b643bb94",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "ashlee-matthews",
+          "url": "https://facebook.com/100456098248154",
+          "source": "https://www.ashleeforutah.com/",
+          "reviewId": "9577ffaed438",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "ashlee-matthews",
+          "url": "https://x.com/AshleeUT38",
+          "source": "https://www.ashleeforutah.com/",
+          "reviewId": "851dd07941ab",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "bianca-mittendorf",
+          "url": "https://instagram.com/elect_bianca_hd7",
+          "source": "https://www.electbianca.com/",
+          "reviewId": "cfcfddaab00b",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "bianca-mittendorf",
+          "url": "https://facebook.com/electbiancahd7",
+          "source": "https://www.electbianca.com/",
+          "reviewId": "42f2d9cf1821",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "bianca-mittendorf",
+          "url": "https://threads.com/@elect_bianca_hd7",
+          "source": "https://www.electbianca.com/",
+          "reviewId": "833895a2e758",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "bob-j-stevenson",
+          "url": "https://facebook.com/electbobstevenson",
+          "source": "https://www.electbobstevenson.com/",
+          "reviewId": "cc7ec8060fe5",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "bob-j-stevenson",
+          "url": "https://youtube.com/@BobStevensonUtah",
+          "source": "https://www.electbobstevenson.com/",
+          "reviewId": "420d917e294b",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "braeden-j-oswald",
+          "url": "https://instagram.com/braeden.j.oswald",
+          "source": "https://votebraedenoswald.com/",
+          "reviewId": "1f008a5c6200",
+          "recorded": true,
+          "resolved": true
+        }
+      ]
+    },
+    {
+      "id": "batch-02",
+      "manifest": "reports/people-enrichment-review/batch-02.json",
+      "audit": "reports/people-enrichment-review/batch-02-application.json",
+      "contentHash": "9c5b7aea1d57b4c68e9a35b437213060118d2b4855d3529d92d0e0f3da69ad56",
+      "status": "applied",
+      "applied": 23,
+      "excluded": 0,
+      "exclusions": [],
+      "accounts": [
+        {
+          "personId": "brandon-young",
+          "url": "https://facebook.com/profile.php?id=61577546979131",
+          "source": "https://www.youngforhouse.com/",
+          "reviewId": "e77072ec6b1a",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "brandon-young",
+          "url": "https://instagram.com/bydirector",
+          "source": "https://www.youngforhouse.com/",
+          "reviewId": "766f66315d5f",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "brett-nielsen",
+          "url": "https://instagram.com/brettforutah",
+          "source": "https://www.brettforutah.com/",
+          "reviewId": "e4b17e75e1c0",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "brett-nielsen",
+          "url": "https://tiktok.com/@brettforutah",
+          "source": "https://www.brettforutah.com/",
+          "reviewId": "22fc951939f4",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "brett-nielsen",
+          "url": "https://facebook.com/brettforutah",
+          "source": "https://www.brettforutah.com/",
+          "reviewId": "7a5f33491502",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "brett-nielsen",
+          "url": "https://threads.com/@brettforutah",
+          "source": "https://www.brettforutah.com/",
+          "reviewId": "e72d1b11fc26",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "brooks-benson",
+          "url": "https://facebook.com/profile.php?id=100068498047572",
+          "source": "https://brooksbenson4utah.com/",
+          "reviewId": "e880c9f9f9db",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "brooks-benson",
+          "url": "https://instagram.com/brooksbenson4utahsenate",
+          "source": "https://brooksbenson4utah.com/",
+          "reviewId": "6bc544b313bf",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "cabot-w-nelson",
+          "url": "https://facebook.com/cabotnelson",
+          "source": "https://votecabotnelson.com/",
+          "reviewId": "e61eadd3e1d0",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "cabot-w-nelson",
+          "url": "https://x.com/cabotnelson",
+          "source": "https://votecabotnelson.com/",
+          "reviewId": "d5a89f4b3d68",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "cal-roberts",
+          "url": "https://facebook.com/calroberts.housedistrict46",
+          "source": "https://www.votecalroberts.com/",
+          "reviewId": "f4a8bf0784fb",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "cal-roberts",
+          "url": "https://linkedin.com/in/cal-roberts-a9761244",
+          "source": "https://www.votecalroberts.com/",
+          "reviewId": "1ee252990bc5",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "cal-roberts",
+          "url": "https://instagram.com/calroberts.housedistrict46",
+          "source": "https://www.votecalroberts.com/",
+          "reviewId": "f1d47838fdcd",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "cal-roberts",
+          "url": "https://substack.com/@calroberts46",
+          "source": "https://www.votecalroberts.com/",
+          "reviewId": "4f5c517d0dd9",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "clint-okerlund",
+          "url": "https://facebook.com/profile.php?id=61556878780395",
+          "source": "https://www.electclint.com/",
+          "reviewId": "9ff9d053ac6c",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "clint-okerlund",
+          "url": "https://instagram.com/electclint",
+          "source": "https://www.electclint.com/",
+          "reviewId": "619b2e0bfac2",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "cory-maloy",
+          "url": "https://facebook.com/RepCoryMaloy",
+          "source": "https://corymaloy.com/",
+          "reviewId": "48459f732114",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "cory-maloy",
+          "url": "https://linkedin.com/in/acorymaloy",
+          "source": "https://corymaloy.com/",
+          "reviewId": "523839a8cdc1",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "darren-croft",
+          "url": "https://facebook.com/Darren.Croft.House41",
+          "source": "https://darrencroft.org/",
+          "reviewId": "bb7e0d54b906",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "darren-croft",
+          "url": "https://instagram.com/Darren.Croft.House41",
+          "source": "https://darrencroft.org/",
+          "reviewId": "5f85df4f7deb",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "david-shallenberger",
+          "url": "https://facebook.com/david4utah",
+          "source": "https://www.david4utah.com/",
+          "reviewId": "156214b890c2",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "david-shallenberger",
+          "url": "https://instagram.com/david4utah",
+          "source": "https://www.david4utah.com/",
+          "reviewId": "e4a39c0f11e1",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "daylene-ann-redhorse",
+          "url": "https://facebook.com/profile.php?id=61591553882329",
+          "source": "https://www.votedaylene.com/",
+          "reviewId": "f803b9caf19b",
+          "recorded": true,
+          "resolved": true
+        }
+      ]
+    },
+    {
+      "id": "batch-03",
+      "manifest": "reports/people-enrichment-review/batch-03.json",
+      "audit": "reports/people-enrichment-review/batch-03-application.json",
+      "contentHash": "098942c562ca9c4a571b99560663b14c9c71d73d776854b811480f7f3a2e95f4",
+      "status": "applied",
+      "applied": 18,
+      "excluded": 1,
+      "exclusions": [
+        {
+          "personId": "garret-rushforth",
+          "url": "https://x.com/jituux",
+          "reason": "Threads-labeled footer points to unrelated-looking X handle; person ownership not established",
+          "resolved": false
+        }
+      ],
+      "accounts": [
+        {
+          "personId": "eric-last",
+          "url": "https://instagram.com/ericlast4utah",
+          "source": "https://ericlast.com/",
+          "reviewId": "b3ee4b0b4bc9",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "eric-last",
+          "url": "https://threads.com/@ericlast4utah",
+          "source": "https://ericlast.com/",
+          "reviewId": "85a65f15ae66",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "eric-last",
+          "url": "https://facebook.com/profile.php?id=61587108901980",
+          "source": "https://ericlast.com/",
+          "reviewId": "fb889201e32e",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "fred-c-cox",
+          "url": "https://x.com/fredcox4utah",
+          "source": "https://fredcox4utah.com/",
+          "reviewId": "5bdddb4619e8",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "garret-rushforth",
+          "url": "https://instagram.com/rushforth4utah",
+          "source": "https://voterushforth.com/about",
+          "reviewId": "1f796abe168f",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "iva-williams",
+          "url": "https://instagram.com/elect.iva",
+          "source": "https://www.electivawilliams.com/",
+          "reviewId": "63802253c9c0",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "james-rich",
+          "url": "https://instagram.com/move.forwardwith.us",
+          "source": "https://move.forwardwith.us/",
+          "reviewId": "3920a1606048",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "james-rich",
+          "url": "https://youtube.com/@MoveForwardWithUs",
+          "source": "https://move.forwardwith.us/",
+          "reviewId": "2d3c4189ac4b",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "jay-blain",
+          "url": "https://x.com/jbpascal",
+          "source": "https://www.jayblain.com/",
+          "reviewId": "60607e1596da",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "jay-blain",
+          "url": "https://linkedin.com/in/jay-blain-ab658724",
+          "source": "https://www.jayblain.com/",
+          "reviewId": "5fc726aaa58f",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "jeffrey-anderson",
+          "url": "https://facebook.com/profile.php?id=61588558991700",
+          "source": "https://jeffandersonforutahhouse.com/",
+          "reviewId": "258653b15164",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "jennifer-smith",
+          "url": "https://instagram.com/smith4slc_schoolboard",
+          "source": "https://www.smithforslcschoolboard.com/",
+          "reviewId": "7e20e26b4f30",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "jess-birtcher",
+          "url": "https://instagram.com/yes2jesshd44",
+          "source": "https://www.yes2jesshd44.com/",
+          "reviewId": "6ffaf871325f",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "jess-birtcher",
+          "url": "https://facebook.com/yes2jesshd44",
+          "source": "https://www.yes2jesshd44.com/",
+          "reviewId": "40365ec3e71c",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "jill-f-koford",
+          "url": "https://x.com/JillKoford",
+          "source": "https://www.votekoford.com/",
+          "reviewId": "acdc92396494",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "jill-f-koford",
+          "url": "https://facebook.com/VoteKoford",
+          "source": "https://www.votekoford.com/",
+          "reviewId": "d1d9ace8a59f",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "jill-f-koford",
+          "url": "https://instagram.com/votekoford",
+          "source": "https://www.votekoford.com/",
+          "reviewId": "fa82191fd3b2",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "jill-f-koford",
+          "url": "https://linkedin.com/in/jill-koford-346358130",
+          "source": "https://www.votekoford.com/",
+          "reviewId": "e64fad9cfc06",
+          "recorded": true,
+          "resolved": true
+        }
+      ]
+    },
+    {
+      "id": "batch-04",
+      "manifest": "reports/people-enrichment-review/batch-04.json",
+      "audit": "reports/people-enrichment-review/batch-04-application.json",
+      "contentHash": "4e51ac02f52a04cca319981804f8f35b0fe09e55fb0c7cc33bfb2d522f8f1dac",
+      "status": "applied",
+      "applied": 10,
+      "excluded": 9,
+      "exclusions": [
+        {
+          "personId": "john-knotwell",
+          "url": "https://facebook.com/407231955959632_1330551635555119",
+          "reason": "Individual Facebook post, not an account",
+          "resolved": false
+        },
+        {
+          "personId": "john-knotwell",
+          "url": "https://facebook.com/407231955959632_1330113262265623",
+          "reason": "Individual Facebook post, not an account",
+          "resolved": false
+        },
+        {
+          "personId": "john-knotwell",
+          "url": "https://facebook.com/407231955959632_1329035782373371",
+          "reason": "Individual Facebook post, not an account",
+          "resolved": false
+        },
+        {
+          "personId": "john-knotwell",
+          "url": "https://facebook.com/407231955959632_1316981133578836",
+          "reason": "Individual Facebook post, not an account",
+          "resolved": false
+        },
+        {
+          "personId": "john-knotwell",
+          "url": "https://facebook.com/1416795205071201",
+          "reason": "Hashtag/topic link #TeamKnotwell, not a person account",
+          "resolved": false
+        },
+        {
+          "personId": "john-knotwell",
+          "url": "https://facebook.com/407231955959632_1312745167335766",
+          "reason": "Individual Facebook post, not an account",
+          "resolved": false
+        },
+        {
+          "personId": "john-knotwell",
+          "url": "https://facebook.com/407231955959632_1311688600774756",
+          "reason": "Individual Facebook post, not an account",
+          "resolved": false
+        },
+        {
+          "personId": "josh-smith",
+          "url": "https://x.com/FWDUtah",
+          "reason": "Forward Utah party account, not Josh Smith’s personal account",
+          "resolved": false
+        },
+        {
+          "personId": "josh-smith",
+          "url": "https://instagram.com/fwdutah",
+          "reason": "Forward Utah party account, not Josh Smith’s personal account",
+          "resolved": false
+        }
+      ],
+      "accounts": [
+        {
+          "personId": "jiro-johnson",
+          "url": "https://instagram.com/jiroforslco",
+          "source": "https://www.jiroforsaltlake.com/",
+          "reviewId": "3c61993ac6f2",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "john-boyd",
+          "url": "https://instagram.com/johnboyd4utah",
+          "source": "https://johnboydforutah.com/",
+          "reviewId": "3ed56faf1adb",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "john-boyd",
+          "url": "https://facebook.com/profile.php?id=61585370650743",
+          "source": "https://johnboydforutah.com/",
+          "reviewId": "4bbd04e93de5",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "john-boyd",
+          "url": "https://linkedin.com/in/mjohnboyd",
+          "source": "https://johnboydforutah.com/",
+          "reviewId": "e79be55d0f33",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "john-knotwell",
+          "url": "https://facebook.com/407231955959632",
+          "source": "https://johnknotwell.com/",
+          "reviewId": "83253c673774",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "john-taylor",
+          "url": "https://x.com/toolmanjtaylor",
+          "source": "https://www.johntaylor4utah.com/",
+          "reviewId": "7bc47ad1b939",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "john-taylor",
+          "url": "https://facebook.com/profile.php?id=61584419274500",
+          "source": "https://www.johntaylor4utah.com/",
+          "reviewId": "c21d566afd53",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "john-taylor",
+          "url": "https://instagram.com/johntaylor4utah",
+          "source": "https://www.johntaylor4utah.com/",
+          "reviewId": "8fb28d3f1713",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "john-taylor",
+          "url": "https://truthsocial.com/@johntaylor4utah",
+          "source": "https://www.johntaylor4utah.com/",
+          "reviewId": "cd5476011e5d",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "josh-smith",
+          "url": "https://facebook.com/profile.php?id=61561841812613",
+          "source": "https://www.electjoshsmith.com/",
+          "reviewId": "4c36ad76f0a7",
+          "recorded": true,
+          "resolved": true
+        }
+      ]
+    },
+    {
+      "id": "batch-05",
+      "manifest": "reports/people-enrichment-next-200-review/batch-05.json",
+      "audit": "reports/people-enrichment-next-200-review/batch-05-application.json",
+      "contentHash": "4e6594e13c2d309952bff5177499eefd92568b5607fe07dad216fc0f5dbef27f",
+      "status": "applied",
+      "applied": 19,
+      "excluded": 0,
+      "exclusions": [],
+      "accounts": [
+        {
+          "personId": "kacee-weaver",
+          "url": "https://facebook.com/profile.php?id=61586007654873",
+          "source": "https://kaceeforutahschools.com/",
+          "reviewId": "f94a1873882e",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "kacee-weaver",
+          "url": "https://instagram.com/mskaceesclass",
+          "source": "https://kaceeforutahschools.com/",
+          "reviewId": "79edd27c49ed",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "kendra-penry",
+          "url": "https://instagram.com/electkendrapenry",
+          "source": "https://www.kendraforutah.com/",
+          "reviewId": "ccd4f578889c",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "kendra-penry",
+          "url": "https://facebook.com/profile.php?id=61586127689861",
+          "source": "https://www.kendraforutah.com/",
+          "reviewId": "1d60c0e12c8f",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "kendra-penry",
+          "url": "https://linkedin.com/in/kendra-penry-clutter-0b40b716",
+          "source": "https://www.kendraforutah.com/",
+          "reviewId": "8bb245e12d69",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "lacey-peterson",
+          "url": "https://instagram.com/vote_laceypeterson",
+          "source": "https://www.laceypetersoncampaign.org/",
+          "reviewId": "903044748365",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "linda-hanks",
+          "url": "https://instagram.com/votelindahanks",
+          "source": "https://www.linda4stateschoolboard.com/",
+          "reviewId": "79ca9a6e386f",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "lisa-shepherd",
+          "url": "https://facebook.com/lisamshepherd",
+          "source": "https://lisa61.com/",
+          "reviewId": "498056fe4e1a",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "logan-j-monson",
+          "url": "https://facebook.com/profile.php?id=61554357322615",
+          "source": "https://www.votemonson.com/",
+          "reviewId": "817ab069d298",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "luke-maynes",
+          "url": "https://facebook.com/lukemaynesforslco3",
+          "source": "https://www.lukeforcountycouncil.com/",
+          "reviewId": "6c030f440c09",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "luke-maynes",
+          "url": "https://instagram.com/lukemaynesforslco3",
+          "source": "https://www.lukeforcountycouncil.com/",
+          "reviewId": "03503700f4ec",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "matt-macpherson",
+          "url": "https://facebook.com/UtahVote4Matt",
+          "source": "https://www.electmattmacpherson.com/",
+          "reviewId": "e6c8bbbda73c",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "matt-macpherson",
+          "url": "https://instagram.com/utahvote4matt",
+          "source": "https://www.electmattmacpherson.com/",
+          "reviewId": "1010a50513d0",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "matt-macpherson",
+          "url": "https://x.com/UtahVote4Matt",
+          "source": "https://www.electmattmacpherson.com/",
+          "reviewId": "c7827ed0af43",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "mike-petersen",
+          "url": "https://facebook.com/restoreyourvoiceutah",
+          "source": "https://votemikepetersen.com/",
+          "reviewId": "55bd68288181",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "mike-petersen",
+          "url": "https://x.com/RepMikePetersen",
+          "source": "https://votemikepetersen.com/",
+          "reviewId": "e73fd4b70bb8",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "mike-petersen",
+          "url": "https://youtube.com/@voteformikepetersen",
+          "source": "https://votemikepetersen.com/",
+          "reviewId": "21f0308794ed",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "mike-petersen",
+          "url": "https://linkedin.com/in/mike-petersen-phd-0b401a4",
+          "source": "https://votemikepetersen.com/",
+          "reviewId": "f4c4bce69254",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "monique-i-ketcham",
+          "url": "https://facebook.com/profile.php?id=61586507513241",
+          "source": "https://monique4office.com/",
+          "reviewId": "e6c8f8a2d4a4",
+          "recorded": true,
+          "resolved": true
+        }
+      ]
+    },
+    {
+      "id": "batch-06",
+      "manifest": "reports/people-enrichment-next-200-review/batch-06.json",
+      "audit": "reports/people-enrichment-next-200-review/batch-06-application.json",
+      "contentHash": "9a6931042b9be6ccc46275d96ae278319c830e36df209451c4dbb7004464225d",
+      "status": "applied",
+      "applied": 26,
+      "excluded": 0,
+      "exclusions": [],
+      "accounts": [
+        {
+          "personId": "paul-cutler",
+          "url": "https://facebook.com/CutlerLegislature",
+          "source": "https://votepaulcutler.com/",
+          "reviewId": "6fa9683ff108",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "paul-cutler",
+          "url": "https://instagram.com/parttimepolitician",
+          "source": "https://votepaulcutler.com/",
+          "reviewId": "94059771ac2d",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "paul-cutler",
+          "url": "https://linkedin.com/in/paul-cutler-364182",
+          "source": "https://votepaulcutler.com/",
+          "reviewId": "791f24d841cd",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "paul-cutler",
+          "url": "https://x.com/parttimepolpaul",
+          "source": "https://votepaulcutler.com/",
+          "reviewId": "4227ba14682b",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "paul-cutler",
+          "url": "https://youtube.com/channel/UCuEOACsPXlClDKUVkKHLfDw",
+          "source": "https://votepaulcutler.com/",
+          "reviewId": "9115ad643a0a",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "scott-sandall",
+          "url": "https://facebook.com/votescottsandalldistrict17",
+          "source": "https://www.votescottsandall.com/",
+          "reviewId": "6825d46cac91",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "scott-troxel",
+          "url": "https://threads.com/@scotrox",
+          "source": "https://troxelforutah.com/",
+          "reviewId": "9a0a09c61f8a",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "scott-troxel",
+          "url": "https://instagram.com/scotrox",
+          "source": "https://troxelforutah.com/",
+          "reviewId": "dee63fd234b6",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "scott-troxel",
+          "url": "https://facebook.com/scotrox",
+          "source": "https://troxelforutah.com/",
+          "reviewId": "2059791aee41",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "sergio-sotelo",
+          "url": "https://instagram.com/electsergiosotelo",
+          "source": "https://www.electsergiosotelo.com/",
+          "reviewId": "eadaa379d797",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "sergio-sotelo",
+          "url": "https://facebook.com/profile.php?id=61577704186714",
+          "source": "https://www.electsergiosotelo.com/",
+          "reviewId": "607b0799a8ce",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "sim-gill",
+          "url": "https://facebook.com/SimGillDA",
+          "source": "https://www.votesim.com/",
+          "reviewId": "268098d63785",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "sim-gill",
+          "url": "https://x.com/simgillda",
+          "source": "https://www.votesim.com/",
+          "reviewId": "cdc5c5136e72",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "sim-gill",
+          "url": "https://instagram.com/simgillda",
+          "source": "https://www.votesim.com/",
+          "reviewId": "e3492e714245",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "steve-eliason",
+          "url": "https://facebook.com/VoteSteveEliason",
+          "source": "https://steveeliasonforutah.com/",
+          "reviewId": "1420ce3fead2",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "travis-hysell",
+          "url": "https://facebook.com/travis.hysell",
+          "source": "https://www.votehysell.com/",
+          "reviewId": "1c160fd89742",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "travis-hysell",
+          "url": "https://instagram.com/travisforutah",
+          "source": "https://www.votehysell.com/",
+          "reviewId": "9d642441a02a",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "trevor-lee",
+          "url": "https://facebook.com/VoteTrevorLee",
+          "source": "https://votetrevorlee.com/",
+          "reviewId": "0ce79a15f1ab",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "trevor-lee",
+          "url": "https://instagram.com/trevorlee451",
+          "source": "https://votetrevorlee.com/",
+          "reviewId": "e08cfd8a9ef3",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "trevor-lee",
+          "url": "https://x.com/votetrevorlee",
+          "source": "https://votetrevorlee.com/",
+          "reviewId": "2036b8682e2c",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "trevor-lee",
+          "url": "https://linkedin.com/in/trevor-lee-025b64a1",
+          "source": "https://votetrevorlee.com/",
+          "reviewId": "1e13e31ab206",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "tucker-smith",
+          "url": "https://x.com/tuckerforutah",
+          "source": "https://tuckersmithforutah.com/",
+          "reviewId": "6af68eb89ffa",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "tucker-smith",
+          "url": "https://youtube.com/@TuckerSmithforUtah",
+          "source": "https://tuckersmithforutah.com/",
+          "reviewId": "6072432dfaba",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "tucker-smith",
+          "url": "https://instagram.com/tuckersmithforutah",
+          "source": "https://tuckersmithforutah.com/",
+          "reviewId": "8f711f53ed0d",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "tucker-smith",
+          "url": "https://linkedin.com/company/tucker-smith-for-utah",
+          "source": "https://tuckersmithforutah.com/",
+          "reviewId": "982fdf997a1a",
+          "recorded": true,
+          "resolved": true
+        },
+        {
+          "personId": "tucker-smith",
+          "url": "https://tiktok.com/@tuckersmithforutah",
+          "source": "https://tuckersmithforutah.com/",
+          "reviewId": "f322ff2edd6c",
+          "recorded": true,
+          "resolved": true
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "approvedBatches": 6,
+    "appliedAccounts": 122,
+    "excludedAccounts": 15,
+    "recordedAccounts": 122,
+    "resolvedAccounts": 122
+  },
+  "exceptions": {
+    "total": 205,
+    "counts": {
+      "organization": 123,
+      "current_person_review": 11,
+      "historical_person_review": 36,
+      "identity_conflict": 3,
+      "unrelated_site": 8,
+      "post_or_topic": 23,
+      "duplicate": 1
+    },
+    "batches": [
+      {
+        "id": "exception-batch-01",
+        "category": "current_person_review",
+        "people": 5,
+        "proposals": 11,
+        "file": "exception-batch-01.html",
+        "contentHash": "d9ddd7a43f12573b1aa6d20904e2f16e22a779166eda318f160a61d63330b221",
+        "status": "pending_explicit_batch_approval",
+        "manifest": "reports/people-enrichment-exceptions/exception-batch-01.json"
+      },
+      {
+        "id": "exception-batch-02",
+        "category": "historical_person_review",
+        "people": 10,
+        "proposals": 30,
+        "file": "exception-batch-02.html",
+        "contentHash": "cc062bddcfe8e340a712ffd2f0df9569ed581f8c361d21961c52e8850817d8d4",
+        "status": "pending_explicit_batch_approval",
+        "manifest": "reports/people-enrichment-exceptions/exception-batch-02.json"
+      },
+      {
+        "id": "exception-batch-03",
+        "category": "historical_person_review",
+        "people": 1,
+        "proposals": 6,
+        "file": "exception-batch-03.html",
+        "contentHash": "8a5d667622f304b1fccb50a3c1f6b20811dc6efa91029410b253540e0fd7f8f9",
+        "status": "pending_explicit_batch_approval",
+        "manifest": "reports/people-enrichment-exceptions/exception-batch-03.json"
+      }
+    ]
+  },
+  "caveat": "Older pending status text is a discovery snapshot, not a new approval request. Applied batches are reconciled against their immutable hashes and explicit application audits. Editorial clears and exclusions are preserved; unresolved accounts are not reapplied."
+}

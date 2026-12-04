@@ -1,0 +1,1958 @@
+{
+  "baselineCommit": "950c675",
+  "reviewedOn": "2026-12-04",
+  "preservedSupplementalKeys": [
+    {
+      "person": "Carlton Christensen",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1997-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1997-primary-carlton-christensen-salt-lake-city-council-district-1-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "1997-carlton-christensen-source-30916f996d730193"
+    },
+    {
+      "person": "Ronald J. Whitehead",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1997-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1997-primary-ronald-j-whitehead-salt-lake-city-council-district-1-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "1997-ronald-j-whitehead-source-d3ebb072e045840c"
+    },
+    {
+      "person": "Polly S. Hart",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1997-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1997-primary-polly-s-hart-salt-lake-city-council-district-3-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "1997-polly-s-hart-source-584ddec63fe3e1cd"
+    },
+    {
+      "person": "Tom Rogan",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1997-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1997-primary-tom-rogan-salt-lake-city-council-district-3-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "1997-tom-rogan-source-2ef82739e990572e"
+    },
+    {
+      "person": "Jackie Biskupski",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1997-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1997-primary-jackie-biskupski-salt-lake-city-council-district-5-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "1997-jackie-biskupski-source-5d93d65bc4fb4a27"
+    },
+    {
+      "person": "Roger H. Thompson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1997-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1997-primary-roger-h-thompson-salt-lake-city-council-district-5-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "1997-roger-h-thompson-source-7b6945b022986c2b"
+    },
+    {
+      "person": "Karen Nielsen",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1997-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1997-primary-karen-nielsen-salt-lake-city-council-district-7-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "1997-karen-nielsen-source-eb6c54ec02839849"
+    },
+    {
+      "person": "Keith S Christensen",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1997-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1997-primary-keith-s-christensen-salt-lake-city-council-district-7-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "1997-keith-s-christensen-source-af9bea439205a03f"
+    },
+    {
+      "person": "George R. McNeill",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1997-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1997-primary-george-r-mcneill-sandy-council-at-large-nonpartisan-salt-lake-sandy",
+      "proposedSourceKey": "1997-george-r-mcneill-source-c7384992dd22ab7f"
+    },
+    {
+      "person": "John Winder",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1997-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1997-primary-john-winder-sandy-council-at-large-nonpartisan-salt-lake-sandy",
+      "proposedSourceKey": "1997-john-winder-source-187918bac8ddc1d3"
+    },
+    {
+      "person": "Charles C. Waldo",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1997-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1997-primary-charles-c-waldo-taylorsville-council-at-large-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "1997-charles-c-waldo-source-8728d4fbc713fda5"
+    },
+    {
+      "person": "Jim Dunnigan",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1997-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1997-primary-jim-dunnigan-taylorsville-council-at-large-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "1997-jim-dunnigan-source-26a5a12dd02dd942"
+    },
+    {
+      "person": "Kathleen M. Charon",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1997-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1997-primary-kathleen-m-charon-taylorsville-council-at-large-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "1997-kathleen-m-charon-source-33f7cb902787ba5c"
+    },
+    {
+      "person": "L. Keith Sorensen",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1997-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1997-primary-l-keith-sorensen-taylorsville-council-at-large-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "1997-l-keith-sorensen-source-932195fc23f63ec0"
+    },
+    {
+      "person": "Bob Olsen",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1997-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1997-primary-bob-olsen-taylorsville-council-at-large-2-year-term-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "1997-bob-olsen-source-ec0fe5b089b79a41"
+    },
+    {
+      "person": "Brooks Terry",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1997-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1997-primary-brooks-terry-taylorsville-council-at-large-2-year-term-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "1997-brooks-terry-source-58c3bafd2b0d30e3"
+    },
+    {
+      "person": "Bruce L. Wasden",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1997-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1997-primary-bruce-l-wasden-taylorsville-council-at-large-2-year-term-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "1997-bruce-l-wasden-source-f9fe8bbc1e2a460f"
+    },
+    {
+      "person": "D.L. \u201dBud\u201d Catlin",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1997-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1997-primary-d-l-bud-catlin-taylorsville-council-at-large-2-year-term-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "1997-d-l-bud-catlin-source-ec6baa06085ca242"
+    },
+    {
+      "person": "Ken Cook",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1997-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1997-primary-ken-cook-taylorsville-council-at-large-2-year-term-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "1997-ken-cook-source-af201c6ec6a68ed2"
+    },
+    {
+      "person": "Lana Sue Gray",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1997-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1997-primary-lana-sue-gray-taylorsville-council-at-large-2-year-term-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "1997-lana-sue-gray-source-419ddf0bfcc18edd"
+    },
+    {
+      "person": "Don Krause",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-don-krause-murray-council-district-1-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "1999-don-krause-source-ba9829923335805b"
+    },
+    {
+      "person": "Richard V. Stauffer",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-richard-v-stauffer-murray-council-district-1-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "1999-richard-v-stauffer-source-84e9a85e9cf76c0b"
+    },
+    {
+      "person": "John C. Brinkerhoff",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-john-c-brinkerhoff-murray-council-district-2-2-year-term-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "1999-john-c-brinkerhoff-source-9c86e391d2c84b72"
+    },
+    {
+      "person": "Ren Souza",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-ren-souza-murray-council-district-2-2-year-term-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "1999-ren-souza-source-b4be8a1906611e1a"
+    },
+    {
+      "person": "John Christensen",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-john-christensen-murray-council-district-3-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "1999-john-christensen-source-a629c322f4945e81"
+    },
+    {
+      "person": "Wendell D. Coombs",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-wendell-d-coombs-murray-council-district-3-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "1999-wendell-d-coombs-source-b423e458c7073e5d"
+    },
+    {
+      "person": "Krista K. Dunn",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-krista-k-dunn-murray-council-district-5-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "1999-krista-k-dunn-source-445e847a984a4d91"
+    },
+    {
+      "person": "Russ Bergstrom",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-russ-bergstrom-murray-council-district-5-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "1999-russ-bergstrom-source-ea56794d0c6b8ce1"
+    },
+    {
+      "person": "Robert \u201dArchie\u201d Archuleta",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-robert-archie-archuleta-salt-lake-city-council-district-2-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "1999-robert-archie-archuleta-source-2c4ed51c3a41a04c"
+    },
+    {
+      "person": "Van Blair Turner",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-van-blair-turner-salt-lake-city-council-district-2-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "1999-van-blair-turner-source-d3319f6906fb663c"
+    },
+    {
+      "person": "Linda Lepreau",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-linda-lepreau-salt-lake-city-council-district-4-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "1999-linda-lepreau-source-3a72e4b08bcf6aba"
+    },
+    {
+      "person": "Nancy Saxton",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-nancy-saxton-salt-lake-city-council-district-4-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "1999-nancy-saxton-source-04da2c3790538d0c"
+    },
+    {
+      "person": "Ross \u201dRocky\u201d Anderson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-ross-rocky-anderson-salt-lake-city-mayor-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "1999-ross-rocky-anderson-source-5f5e8b4edd1c483f"
+    },
+    {
+      "person": "Stuart Reid",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-stuart-reid-salt-lake-city-mayor-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "1999-stuart-reid-source-f7612800c0108460"
+    },
+    {
+      "person": "Charles Campbell Hardy",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-charles-campbell-hardy-sandy-council-at-large-nonpartisan-salt-lake-sandy",
+      "proposedSourceKey": "1999-charles-campbell-hardy-source-45c9c573897d949c"
+    },
+    {
+      "person": "Linda M. Saville",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-linda-m-saville-sandy-council-at-large-nonpartisan-salt-lake-sandy",
+      "proposedSourceKey": "1999-linda-m-saville-source-8575bb97f0613606"
+    },
+    {
+      "person": "Sylvia Brunisholz",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-sylvia-brunisholz-sandy-council-at-large-nonpartisan-salt-lake-sandy",
+      "proposedSourceKey": "1999-sylvia-brunisholz-source-a0e8c36eda4fc221"
+    },
+    {
+      "person": "\u201dCrickett\u201d Raulston",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-crickett-raulston-sandy-council-at-large-nonpartisan-salt-lake-sandy",
+      "proposedSourceKey": "1999-crickett-raulston-source-f046d78740031418"
+    },
+    {
+      "person": "Eugene H. Findlay",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-eugene-h-findlay-south-jordan-council-at-large-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "1999-eugene-h-findlay-source-ed80b2521de2e73e"
+    },
+    {
+      "person": "Janalee Tobias",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-janalee-tobias-south-jordan-council-at-large-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "1999-janalee-tobias-source-214f5c6e4dd9fe03"
+    },
+    {
+      "person": "Richard N. Warne",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-richard-n-warne-south-jordan-council-at-large-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "1999-richard-n-warne-source-d93c399a4c846791"
+    },
+    {
+      "person": "Shelly M. Wilburn",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-shelly-m-wilburn-south-jordan-council-at-large-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "1999-shelly-m-wilburn-source-5bd3033e94730c42"
+    },
+    {
+      "person": "Stanley M. Wells",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-stanley-m-wells-south-jordan-council-at-large-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "1999-stanley-m-wells-source-45a2dd5879ce1cc9"
+    },
+    {
+      "person": "Drew Chamberlain",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-drew-chamberlain-south-jordan-council-at-large-2-year-term-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "1999-drew-chamberlain-source-a7536fa6c43852d4"
+    },
+    {
+      "person": "Russell R Sanderson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-russell-r-sanderson-south-jordan-council-at-large-2-year-term-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "1999-russell-r-sanderson-source-e5ab517ca6db8abc"
+    },
+    {
+      "person": "Bruce Wasden",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-bruce-wasden-taylorsville-council-at-large-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "1999-bruce-wasden-source-273a6ba6d601921a"
+    },
+    {
+      "person": "Connie Steadman Taney",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-connie-steadman-taney-taylorsville-council-at-large-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "1999-connie-steadman-taney-source-471daf4effe63b0c"
+    },
+    {
+      "person": "D.L. \u201dBud\u201d Catlin",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-d-l-bud-catlin-taylorsville-council-at-large-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "1999-d-l-bud-catlin-source-da86e361525a49e5"
+    },
+    {
+      "person": "Jerry Milne",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-jerry-milne-taylorsville-council-at-large-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "1999-jerry-milne-source-3146623b9e84564e"
+    },
+    {
+      "person": "Kaye Lee Henningsen",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-kaye-lee-henningsen-taylorsville-council-at-large-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "1999-kaye-lee-henningsen-source-9f1fc32b6e392c32"
+    },
+    {
+      "person": "Ken Cook",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-ken-cook-taylorsville-council-at-large-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "1999-ken-cook-source-4430d7bbe0018b02"
+    },
+    {
+      "person": "Carolyn G Nelson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-carolyn-g-nelson-west-jordan-council-district-2-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "1999-carolyn-g-nelson-source-90365ef410ea88d7"
+    },
+    {
+      "person": "Jamie D Gordon",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-jamie-d-gordon-west-jordan-council-district-2-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "1999-jamie-d-gordon-source-486bbc4f99730a66"
+    },
+    {
+      "person": "Andrew M. Allison",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-andrew-m-allison-west-jordan-council-district-4-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "1999-andrew-m-allison-source-5aa90df7b1dc9cc7"
+    },
+    {
+      "person": "Gregg A. Galecki",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/1999-10-05-municipal-primary-election.pdf",
+      "oldEstablishedKey": "1999-primary-gregg-a-galecki-west-jordan-council-district-4-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "1999-gregg-a-galecki-source-2b4276aaf5bed086"
+    },
+    {
+      "person": "Mark L. Shurtleff",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2000Pri.xls",
+      "oldEstablishedKey": "2000-primary-mark-l-shurtleff-attorney-general-utah-republican-party--",
+      "proposedSourceKey": "2000-mark-l-shurtleff-source-63f465105799bcc7"
+    },
+    {
+      "person": "Derek W. Smith",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2000Pri.xls",
+      "oldEstablishedKey": "2000-primary-derek-w-smith-u-s-house-district-2-utah-republican-party--",
+      "proposedSourceKey": "2000-derek-w-smith-source-c9fc8d894ff39f8b"
+    },
+    {
+      "person": "Jesse W. Kelley",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-jesse-w-kelley-bluffdale-council-at-large-2-year-term-nonpartisan-salt-lake-bluffdale",
+      "proposedSourceKey": "2001-jesse-w-kelley-source-62ec83f8c5ddd7b4"
+    },
+    {
+      "person": "Steve Levesque",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-steve-levesque-bluffdale-council-at-large-2-year-term-nonpartisan-salt-lake-bluffdale",
+      "proposedSourceKey": "2001-steve-levesque-source-743915675a42e7da"
+    },
+    {
+      "person": "Claudia Anderson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-claudia-anderson-bluffdale-mayor-nonpartisan-salt-lake-bluffdale",
+      "proposedSourceKey": "2001-claudia-anderson-source-d7e1d0d9b720750f"
+    },
+    {
+      "person": "Wayne Mortimer",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-wayne-mortimer-bluffdale-mayor-nonpartisan-salt-lake-bluffdale",
+      "proposedSourceKey": "2001-wayne-mortimer-source-c2f1ad2cb454940d"
+    },
+    {
+      "person": "Jenny Orgill",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-jenny-orgill-draper-council-at-large-nonpartisan-salt-lake-draper",
+      "proposedSourceKey": "2001-jenny-orgill-source-aa8026f820e19258"
+    },
+    {
+      "person": "Lamont Smith",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-lamont-smith-draper-council-at-large-nonpartisan-salt-lake-draper",
+      "proposedSourceKey": "2001-lamont-smith-source-9c007ca53ac49e11"
+    },
+    {
+      "person": "Ryan D. Davies",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-ryan-d-davies-draper-council-at-large-nonpartisan-salt-lake-draper",
+      "proposedSourceKey": "2001-ryan-d-davies-source-da2a1a95882ecb41"
+    },
+    {
+      "person": "Summer L. Pugh",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-summer-l-pugh-draper-council-at-large-nonpartisan-salt-lake-draper",
+      "proposedSourceKey": "2001-summer-l-pugh-source-2b4f1a96e04a171c"
+    },
+    {
+      "person": "Paul Ryan Sorensen",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-paul-ryan-sorensen-murray-council-district-2-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "2001-paul-ryan-sorensen-source-66ada6290c76313d"
+    },
+    {
+      "person": "Robert D. (Robbie) Robertson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-robert-d-robbie-robertson-murray-council-district-2-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "2001-robert-d-robbie-robertson-source-fd2f1bb022b638e3"
+    },
+    {
+      "person": "John C. Rush",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-john-c-rush-murray-council-district-4-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "2001-john-c-rush-source-99cfdb66305911c2"
+    },
+    {
+      "person": "Pat Griffiths",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-pat-griffiths-murray-council-district-4-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "2001-pat-griffiths-source-de7c815ffd84222b"
+    },
+    {
+      "person": "Chad A. Soffe",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-chad-a-soffe-murray-mayor-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "2001-chad-a-soffe-source-17edf9fa8cdba842"
+    },
+    {
+      "person": "Dan Snarr",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-dan-snarr-murray-mayor-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "2001-dan-snarr-source-2839982799b0b3a7"
+    },
+    {
+      "person": "Eric Jergensen",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-eric-jergensen-salt-lake-city-council-district-3-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2001-eric-jergensen-source-22dc65889e922af1"
+    },
+    {
+      "person": "Polly Hart",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-polly-hart-salt-lake-city-council-district-3-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2001-polly-hart-source-33def4bbac31b375"
+    },
+    {
+      "person": "John Winder",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-john-winder-sandy-council-at-large-nonpartisan-salt-lake-sandy",
+      "proposedSourceKey": "2001-john-winder-source-02853320ddb61dcb"
+    },
+    {
+      "person": "Richard J Kuchinsky, Jr",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-richard-j-kuchinsky-jr-sandy-council-at-large-nonpartisan-salt-lake-sandy",
+      "proposedSourceKey": "2001-richard-j-kuchinsky-jr-source-ce5f30144f92a530"
+    },
+    {
+      "person": "Tom Dolan",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-tom-dolan-sandy-mayor-nonpartisan-salt-lake-sandy",
+      "proposedSourceKey": "2001-tom-dolan-source-1fb4cfbb8233c596"
+    },
+    {
+      "person": "Trisha Beck",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-trisha-beck-sandy-mayor-nonpartisan-salt-lake-sandy",
+      "proposedSourceKey": "2001-trisha-beck-source-1953752d8dfe9cf6"
+    },
+    {
+      "person": "Mary Wenner",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-mary-wenner-south-jordan-council-district-3-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "2001-mary-wenner-source-ed4a0b3ffbe1d642"
+    },
+    {
+      "person": "Ronald G. Holt",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-ronald-g-holt-south-jordan-council-district-3-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "2001-ronald-g-holt-source-1077feaeaa223701"
+    },
+    {
+      "person": "Kent Money",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-kent-money-south-jordan-mayor-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "2001-kent-money-source-29670c472bdda23b"
+    },
+    {
+      "person": "Roy Harward",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-roy-harward-south-jordan-mayor-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "2001-roy-harward-source-ca0ccd98eb01a4de"
+    },
+    {
+      "person": "Dave Goddard",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-dave-goddard-taylorsville-council-district-4-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "2001-dave-goddard-source-f164e4dca89083da"
+    },
+    {
+      "person": "Les N. Matsumura",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-les-n-matsumura-taylorsville-council-district-4-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "2001-les-n-matsumura-source-1197f89bfe1814ac"
+    },
+    {
+      "person": "Jim Dunnigan",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-jim-dunnigan-taylorsville-council-district-5-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "2001-jim-dunnigan-source-4d2a3ca52459c36f"
+    },
+    {
+      "person": "Russ Wall",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-russ-wall-taylorsville-council-district-5-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "2001-russ-wall-source-6b4887f181485eb1"
+    },
+    {
+      "person": "Janice Auger",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-janice-auger-taylorsville-mayor-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "2001-janice-auger-source-41e9b8d6d2aa0813"
+    },
+    {
+      "person": "L. Keith Sorensen",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-l-keith-sorensen-taylorsville-mayor-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "2001-l-keith-sorensen-source-6f6ef08b6f4cbaff"
+    },
+    {
+      "person": "Kathy Hilton",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-kathy-hilton-west-jordan-council-at-large-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2001-kathy-hilton-source-945324554c5e6a1f"
+    },
+    {
+      "person": "Kevin L. Mertin",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-kevin-l-mertin-west-jordan-council-at-large-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2001-kevin-l-mertin-source-4b24417422e9042e"
+    },
+    {
+      "person": "Nola Duncan",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-nola-duncan-west-jordan-council-at-large-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2001-nola-duncan-source-081723eee460895c"
+    },
+    {
+      "person": "Stuart Richardson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-stuart-richardson-west-jordan-council-at-large-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2001-stuart-richardson-source-2a953fb220a7c26f"
+    },
+    {
+      "person": "Bryan D. Holladay",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-bryan-d-holladay-west-jordan-mayor-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2001-bryan-d-holladay-source-604f15a8e00d7cec"
+    },
+    {
+      "person": "Donna Evans",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2001-10-02-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2001-primary-donna-evans-west-jordan-mayor-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2001-donna-evans-source-41cbea0d6247bf76"
+    },
+    {
+      "person": "Jeff Dredge",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-jeff-dredge-murray-council-district-1-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "2003-jeff-dredge-source-5043a8ce308a567e"
+    },
+    {
+      "person": "Jeremiah B. Watson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-jeremiah-b-watson-murray-council-district-1-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "2003-jeremiah-b-watson-source-ed258263903c8853"
+    },
+    {
+      "person": "D.G. \u201dJohn\u201d Christensen",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-d-g-john-christensen-murray-council-district-3-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "2003-d-g-john-christensen-source-640287880b0af28f"
+    },
+    {
+      "person": "Jim Brass",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-jim-brass-murray-council-district-3-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "2003-jim-brass-source-d086a007ee97450e"
+    },
+    {
+      "person": "Dennis Guy-Sell",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-dennis-guy-sell-salt-lake-city-council-district-4-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2003-dennis-guy-sell-source-b74a3d0ea5e63625"
+    },
+    {
+      "person": "Nancy Saxton",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-nancy-saxton-salt-lake-city-council-district-4-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2003-nancy-saxton-source-03a2e288e495f672"
+    },
+    {
+      "person": "Frank R. Pignanelli",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-frank-r-pignanelli-salt-lake-city-mayor-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2003-frank-r-pignanelli-source-88109aa44a53c5c7"
+    },
+    {
+      "person": "Lawrence Rey Topham",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-lawrence-rey-topham-salt-lake-city-mayor-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2003-lawrence-rey-topham-source-e8f367e1a692279e"
+    },
+    {
+      "person": "Ross C. \u201dRocky\u201d Anderson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-ross-c-rocky-anderson-salt-lake-city-mayor-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2003-ross-c-rocky-anderson-source-469a8f5fc029d76f"
+    },
+    {
+      "person": "Brigitte Dawson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-brigitte-dawson-sandy-council-at-large-nonpartisan-salt-lake-sandy",
+      "proposedSourceKey": "2003-brigitte-dawson-source-3565f6c3a227132f"
+    },
+    {
+      "person": "Crickett Raulston",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-crickett-raulston-sandy-council-at-large-nonpartisan-salt-lake-sandy",
+      "proposedSourceKey": "2003-crickett-raulston-source-3c5d8d401681204f"
+    },
+    {
+      "person": "Linda M. Saville",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-linda-m-saville-sandy-council-at-large-nonpartisan-salt-lake-sandy",
+      "proposedSourceKey": "2003-linda-m-saville-source-a4d9787a335bb5f8"
+    },
+    {
+      "person": "Steve Fairbanks",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-steve-fairbanks-sandy-council-at-large-nonpartisan-salt-lake-sandy",
+      "proposedSourceKey": "2003-steve-fairbanks-source-5c67434149a0d3ae"
+    },
+    {
+      "person": "Leona Winger",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-leona-winger-south-jordan-council-district-1-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "2003-leona-winger-source-6a41fbffc37dbb3d"
+    },
+    {
+      "person": "Richard Staples",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-richard-staples-south-jordan-council-district-1-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "2003-richard-staples-source-22dbaf3dc7375e5f"
+    },
+    {
+      "person": "Aleta A. Taylor",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-aleta-a-taylor-south-jordan-council-district-4-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "2003-aleta-a-taylor-source-66aa66d8c1563758"
+    },
+    {
+      "person": "David W. Colton",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-david-w-colton-south-jordan-council-district-4-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "2003-david-w-colton-source-92a2a8e10378084b"
+    },
+    {
+      "person": "Bruce L Wasden",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-bruce-l-wasden-taylorsville-council-district-3-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "2003-bruce-l-wasden-source-475f3c61785b15ea"
+    },
+    {
+      "person": "Jerry W. Rechtenbach",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-jerry-w-rechtenbach-taylorsville-council-district-3-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "2003-jerry-w-rechtenbach-source-91571987120f4748"
+    },
+    {
+      "person": "Kim Rolfe",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-kim-rolfe-west-jordan-council-district-1-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2003-kim-rolfe-source-3fcf986fca834c60"
+    },
+    {
+      "person": "Natalie G. Argyle",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-natalie-g-argyle-west-jordan-council-district-1-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2003-natalie-g-argyle-source-1d2900398d4315ac"
+    },
+    {
+      "person": "C Jay Bowcutt",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-c-jay-bowcutt-west-jordan-council-district-2-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2003-c-jay-bowcutt-source-ff13de2ee88dbe25"
+    },
+    {
+      "person": "Rob Bennett",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-rob-bennett-west-jordan-council-district-2-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2003-rob-bennett-source-9bf03838e49b2b36"
+    },
+    {
+      "person": "David Rees",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-david-rees-west-jordan-council-district-3-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2003-david-rees-source-8a0e292ec184ece1"
+    },
+    {
+      "person": "Mike Kellermeyer",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-mike-kellermeyer-west-jordan-council-district-3-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2003-mike-kellermeyer-source-22fcab2f75b31c3a"
+    },
+    {
+      "person": "Duane R. Moss",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-duane-r-moss-west-valley-city-council-at-large-nonpartisan-salt-lake-west-valley-city",
+      "proposedSourceKey": "2003-duane-r-moss-source-181a798b31ae4af0"
+    },
+    {
+      "person": "Margaret K. Peterson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2003-10-07-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2003-primary-margaret-k-peterson-west-valley-city-council-at-large-nonpartisan-salt-lake-west-valley-city",
+      "proposedSourceKey": "2003-margaret-k-peterson-source-f51696f1cb05c7b9"
+    },
+    {
+      "person": "Bill Maxwell",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-bill-maxwell-bluffdale-council-at-large-nonpartisan-salt-lake-bluffdale",
+      "proposedSourceKey": "2005-bill-maxwell-source-b1722e23b757df80"
+    },
+    {
+      "person": "John C Roberts Jr",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-john-c-roberts-jr-bluffdale-council-at-large-nonpartisan-salt-lake-bluffdale",
+      "proposedSourceKey": "2005-john-c-roberts-jr-source-36de22347faf0de5"
+    },
+    {
+      "person": "Morris Ruel Clark",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-morris-ruel-clark-bluffdale-council-at-large-nonpartisan-salt-lake-bluffdale",
+      "proposedSourceKey": "2005-morris-ruel-clark-source-3af9fe7157257827"
+    },
+    {
+      "person": "Nancy Lord",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-nancy-lord-bluffdale-council-at-large-nonpartisan-salt-lake-bluffdale",
+      "proposedSourceKey": "2005-nancy-lord-source-456ee81dcf1befa8"
+    },
+    {
+      "person": "Claudia Anderson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-claudia-anderson-bluffdale-mayor-nonpartisan-salt-lake-bluffdale",
+      "proposedSourceKey": "2005-claudia-anderson-source-02de258d65e7fa13"
+    },
+    {
+      "person": "Wayne Moss Mortimer",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-wayne-moss-mortimer-bluffdale-mayor-nonpartisan-salt-lake-bluffdale",
+      "proposedSourceKey": "2005-wayne-moss-mortimer-source-abe1354429a5dc65"
+    },
+    {
+      "person": "Jeff Stenquist",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-jeff-stenquist-draper-council-at-large-nonpartisan-salt-lake-draper",
+      "proposedSourceKey": "2005-jeff-stenquist-source-cd2185150f27dc3b"
+    },
+    {
+      "person": "Lamont Smith",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-lamont-smith-draper-council-at-large-nonpartisan-salt-lake-draper",
+      "proposedSourceKey": "2005-lamont-smith-source-f43e128d08d52072"
+    },
+    {
+      "person": "Stephanie G. Davis",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-stephanie-g-davis-draper-council-at-large-nonpartisan-salt-lake-draper",
+      "proposedSourceKey": "2005-stephanie-g-davis-source-94d8d2e145eec03c"
+    },
+    {
+      "person": "Troy K. Walker",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-troy-k-walker-draper-council-at-large-nonpartisan-salt-lake-draper",
+      "proposedSourceKey": "2005-troy-k-walker-source-dc7e0ad50ff36f87"
+    },
+    {
+      "person": "Daniel C. Snarr",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-daniel-c-snarr-murray-mayor-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "2005-daniel-c-snarr-source-856c305159625a39"
+    },
+    {
+      "person": "David A. Wilde",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-david-a-wilde-murray-mayor-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "2005-david-a-wilde-source-559e912001a44c16"
+    },
+    {
+      "person": "Carlton Christensen",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-carlton-christensen-salt-lake-city-council-district-1-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2005-carlton-christensen-source-561bf2103249da1e"
+    },
+    {
+      "person": "Leslie Benns",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-leslie-benns-salt-lake-city-council-district-1-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2005-leslie-benns-source-ea1c6b1f4bcb8add"
+    },
+    {
+      "person": "Eric Jergensen",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-eric-jergensen-salt-lake-city-council-district-3-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2005-eric-jergensen-source-441d2d5817c4aacb"
+    },
+    {
+      "person": "Janneke House",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-janneke-house-salt-lake-city-council-district-3-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2005-janneke-house-source-e723bc64bc4e6815"
+    },
+    {
+      "person": "Gordon O. Poulson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-gordon-o-poulson-salt-lake-city-council-district-7-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2005-gordon-o-poulson-source-a693a3721949b91f"
+    },
+    {
+      "person": "Soren D. Simonsen",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-soren-d-simonsen-salt-lake-city-council-district-7-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2005-soren-d-simonsen-source-43d781423ffa0338"
+    },
+    {
+      "person": "Brigitte Dawson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-brigitte-dawson-sandy-council-district-3-nonpartisan-salt-lake-sandy",
+      "proposedSourceKey": "2005-brigitte-dawson-source-c2730fb006e3eb7c"
+    },
+    {
+      "person": "Bryant F. Anderson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-bryant-f-anderson-sandy-council-district-3-nonpartisan-salt-lake-sandy",
+      "proposedSourceKey": "2005-bryant-f-anderson-source-0cc419f17e1f9051"
+    },
+    {
+      "person": "Max Burdick",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-max-burdick-sandy-council-at-large-nonpartisan-salt-lake-sandy",
+      "proposedSourceKey": "2005-max-burdick-source-06f37f2f33fb39b5"
+    },
+    {
+      "person": "Steve Smith",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-steve-smith-sandy-council-at-large-nonpartisan-salt-lake-sandy",
+      "proposedSourceKey": "2005-steve-smith-source-8ce8fec39ee45bfe"
+    },
+    {
+      "person": "Gary T. Forbush",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-gary-t-forbush-sandy-mayor-nonpartisan-salt-lake-sandy",
+      "proposedSourceKey": "2005-gary-t-forbush-source-edfee905f7df4784"
+    },
+    {
+      "person": "Tom Dolan",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-tom-dolan-sandy-mayor-nonpartisan-salt-lake-sandy",
+      "proposedSourceKey": "2005-tom-dolan-source-3c8924ff07cabe46"
+    },
+    {
+      "person": "Brian C. Butters",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-brian-c-butters-south-jordan-council-district-3-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "2005-brian-c-butters-source-16b96ad67ce59c48"
+    },
+    {
+      "person": "Linda Auger",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-linda-auger-south-jordan-council-district-3-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "2005-linda-auger-source-c93c539e1de633b3"
+    },
+    {
+      "person": "Larry Short",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-larry-short-south-jordan-council-district-5-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "2005-larry-short-source-5a820c8c8511e96c"
+    },
+    {
+      "person": "Mark T. Woolley",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-mark-t-woolley-south-jordan-council-district-5-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "2005-mark-t-woolley-source-572be961226ad0b0"
+    },
+    {
+      "person": "Russ Wall",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-russ-wall-taylorsville-mayor-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "2005-russ-wall-source-df2d43d428064217"
+    },
+    {
+      "person": "Karen Shaeffer",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-karen-shaeffer-west-jordan-council-at-large-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2005-karen-shaeffer-source-ed1be033c0e68720"
+    },
+    {
+      "person": "Kathy Hilton",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-kathy-hilton-west-jordan-council-at-large-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2005-kathy-hilton-source-94ee2fa9c42fda05"
+    },
+    {
+      "person": "Melissa Johnson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-melissa-johnson-west-jordan-council-at-large-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2005-melissa-johnson-source-7008cca90fdca7e9"
+    },
+    {
+      "person": "Stuart Richardson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-stuart-richardson-west-jordan-council-at-large-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2005-stuart-richardson-source-343f6f0f7cf0f70b"
+    },
+    {
+      "person": "Brian D. Pitts",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-brian-d-pitts-west-jordan-mayor-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2005-brian-d-pitts-source-2f9392b93cb74f22"
+    },
+    {
+      "person": "David B. Newton",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-david-b-newton-west-jordan-mayor-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2005-david-b-newton-source-f3458b270220c33e"
+    },
+    {
+      "person": "Barbara Thomas",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-barbara-thomas-west-valley-city-council-at-large-nonpartisan-salt-lake-west-valley-city",
+      "proposedSourceKey": "2005-barbara-thomas-source-b8a4d2d2a2a6e942"
+    },
+    {
+      "person": "Mike Winder",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2005-10-04-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2005-primary-mike-winder-west-valley-city-council-at-large-nonpartisan-salt-lake-west-valley-city",
+      "proposedSourceKey": "2005-mike-winder-source-8bf7ea8b624907a8"
+    },
+    {
+      "person": "Bruce M. Kartchner",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-bruce-m-kartchner-bluffdale-council-at-large-nonpartisan-salt-lake-bluffdale",
+      "proposedSourceKey": "2007-bruce-m-kartchner-source-77303bb8db14b4f8"
+    },
+    {
+      "person": "Don T. White",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-don-t-white-bluffdale-council-at-large-nonpartisan-salt-lake-bluffdale",
+      "proposedSourceKey": "2007-don-t-white-source-45707e6c04a434d2"
+    },
+    {
+      "person": "Martha Speed",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-martha-speed-bluffdale-council-at-large-nonpartisan-salt-lake-bluffdale",
+      "proposedSourceKey": "2007-martha-speed-source-25e87b8ba59f0b42"
+    },
+    {
+      "person": "Rod L. Flanigan",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-rod-l-flanigan-bluffdale-council-at-large-nonpartisan-salt-lake-bluffdale",
+      "proposedSourceKey": "2007-rod-l-flanigan-source-3d72acd3fa92ac8b"
+    },
+    {
+      "person": "Troy E. Chisholm",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-troy-e-chisholm-bluffdale-council-at-large-nonpartisan-salt-lake-bluffdale",
+      "proposedSourceKey": "2007-troy-e-chisholm-source-f870a8e1ceda7255"
+    },
+    {
+      "person": "Alan Summerhays",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-alan-summerhays-draper-council-at-large-nonpartisan-salt-lake-draper",
+      "proposedSourceKey": "2007-alan-summerhays-source-baeaf693ebc99874"
+    },
+    {
+      "person": "Bart Barker",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-bart-barker-draper-council-at-large-nonpartisan-salt-lake-draper",
+      "proposedSourceKey": "2007-bart-barker-source-50e3491359a6a784"
+    },
+    {
+      "person": "Bill Colbert",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-bill-colbert-draper-council-at-large-nonpartisan-salt-lake-draper",
+      "proposedSourceKey": "2007-bill-colbert-source-86c210efaf3b53d0"
+    },
+    {
+      "person": "Paul Tonks",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-paul-tonks-draper-council-at-large-nonpartisan-salt-lake-draper",
+      "proposedSourceKey": "2007-paul-tonks-source-cece5fe16fce1f53"
+    },
+    {
+      "person": "Scott Tanner",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-scott-tanner-draper-council-at-large-nonpartisan-salt-lake-draper",
+      "proposedSourceKey": "2007-scott-tanner-source-26bbdd35c95b6939"
+    },
+    {
+      "person": "Troy K. Walker",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-troy-k-walker-draper-council-at-large-nonpartisan-salt-lake-draper",
+      "proposedSourceKey": "2007-troy-k-walker-source-9ce469956950186f"
+    },
+    {
+      "person": "Matt Robinson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-matt-robinson-herriman-council-at-large-nonpartisan-salt-lake-herriman",
+      "proposedSourceKey": "2007-matt-robinson-source-4a265613b71f15df"
+    },
+    {
+      "person": "Michelle Bailey",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-michelle-bailey-herriman-council-at-large-nonpartisan-salt-lake-herriman",
+      "proposedSourceKey": "2007-michelle-bailey-source-d83d6804b42688b5"
+    },
+    {
+      "person": "Mike Day",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-mike-day-herriman-council-at-large-nonpartisan-salt-lake-herriman",
+      "proposedSourceKey": "2007-mike-day-source-fffcd21db2b618ba"
+    },
+    {
+      "person": "Raquel H. Deluca",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-raquel-h-deluca-herriman-council-at-large-nonpartisan-salt-lake-herriman",
+      "proposedSourceKey": "2007-raquel-h-deluca-source-ea9b5fb1abc5be09"
+    },
+    {
+      "person": "E. Barry Topham",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-e-barry-topham-holladay-council-district-4-nonpartisan-salt-lake-holladay",
+      "proposedSourceKey": "2007-e-barry-topham-source-96dae26b8685bdef"
+    },
+    {
+      "person": "Steven R. Peterson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-steven-r-peterson-holladay-council-district-4-nonpartisan-salt-lake-holladay",
+      "proposedSourceKey": "2007-steven-r-peterson-source-33c0637921e280b0"
+    },
+    {
+      "person": "Kelly H Bennett",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-kelly-h-bennett-midvale-council-district-1-nonpartisan-salt-lake-midvale",
+      "proposedSourceKey": "2007-kelly-h-bennett-source-d5029f427517f350"
+    },
+    {
+      "person": "Robert M Hale",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-robert-m-hale-midvale-council-district-1-nonpartisan-salt-lake-midvale",
+      "proposedSourceKey": "2007-robert-m-hale-source-71af3037057540b9"
+    },
+    {
+      "person": "Roy Tingey",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-roy-tingey-riverton-council-district-1-nonpartisan-salt-lake-riverton",
+      "proposedSourceKey": "2007-roy-tingey-source-e5bf163898f69ed0"
+    },
+    {
+      "person": "Sheldon Stewart",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-sheldon-stewart-riverton-council-district-1-nonpartisan-salt-lake-riverton",
+      "proposedSourceKey": "2007-sheldon-stewart-source-07abb74c8bcdbed0"
+    },
+    {
+      "person": "Galen K. Mills",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-galen-k-mills-riverton-council-district-5-nonpartisan-salt-lake-riverton",
+      "proposedSourceKey": "2007-galen-k-mills-source-a8a797d981cf9d50"
+    },
+    {
+      "person": "Randy Brinkerhoff",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-randy-brinkerhoff-riverton-council-district-5-nonpartisan-salt-lake-riverton",
+      "proposedSourceKey": "2007-randy-brinkerhoff-source-3aa366a3acee17c8"
+    },
+    {
+      "person": "Luke Garrott",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-luke-garrott-salt-lake-city-council-district-4-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2007-luke-garrott-source-64f35a906cac2cc9"
+    },
+    {
+      "person": "Nancy Saxton",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-nancy-saxton-salt-lake-city-council-district-4-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2007-nancy-saxton-source-e8ef86ad37c43c06"
+    },
+    {
+      "person": "J T Martin",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-j-t-martin-salt-lake-city-council-district-6-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2007-j-t-martin-source-d47190bfd99bd442"
+    },
+    {
+      "person": "Roger J. McConkie",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-roger-j-mcconkie-salt-lake-city-council-district-6-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2007-roger-j-mcconkie-source-3bdc32b5aec7b77d"
+    },
+    {
+      "person": "Dave Buhler",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-dave-buhler-salt-lake-city-mayor-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2007-dave-buhler-source-71ce3788f05d2201"
+    },
+    {
+      "person": "Ralph Becker",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-ralph-becker-salt-lake-city-mayor-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2007-ralph-becker-source-eee844aa32114586"
+    },
+    {
+      "person": "Jim Lems",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-jim-lems-west-jordan-council-district-2-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2007-jim-lems-source-70bb475832142ce0"
+    },
+    {
+      "person": "Rob Bennett",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-rob-bennett-west-jordan-council-district-2-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2007-rob-bennett-source-7c39868192161c5c"
+    },
+    {
+      "person": "Ben Southworth",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-ben-southworth-west-jordan-council-district-3-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2007-ben-southworth-source-af3a9c8d35f43664"
+    },
+    {
+      "person": "Mike Kellermeyer",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-mike-kellermeyer-west-jordan-council-district-3-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2007-mike-kellermeyer-source-7611f870c27d2612"
+    },
+    {
+      "person": "Clive M. Killpack",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-clive-m-killpack-west-jordan-council-district-4-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2007-clive-m-killpack-source-a408b1898a4e90a9"
+    },
+    {
+      "person": "Lyle C. Summers",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-lyle-c-summers-west-jordan-council-district-4-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2007-lyle-c-summers-source-ee1fa1d37cf9984f"
+    },
+    {
+      "person": "Adam Calvin Leffler",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-adam-calvin-leffler-west-valley-city-council-district-1-nonpartisan-salt-lake-west-valley-city",
+      "proposedSourceKey": "2007-adam-calvin-leffler-source-1641acfbef5da139"
+    },
+    {
+      "person": "Carolynn Burt",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-carolynn-burt-west-valley-city-council-district-1-nonpartisan-salt-lake-west-valley-city",
+      "proposedSourceKey": "2007-carolynn-burt-source-0f49a843de97e589"
+    },
+    {
+      "person": "Clint Child",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-clint-child-west-valley-city-council-district-3-nonpartisan-salt-lake-west-valley-city",
+      "proposedSourceKey": "2007-clint-child-source-4a094aa31ee087f0"
+    },
+    {
+      "person": "Russel K. Brooks",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2007-09-11-primary-election.pdf",
+      "oldEstablishedKey": "2007-primary-russel-k-brooks-west-valley-city-council-district-3-nonpartisan-salt-lake-west-valley-city",
+      "proposedSourceKey": "2007-russel-k-brooks-source-9ea421de30a01191"
+    },
+    {
+      "person": "Becky Edwards",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/08-Primary-Election-Results.pdf#page=1",
+      "oldEstablishedKey": "2008-primary-becky-edwards-state-house-district-20-utah-republican-party--",
+      "proposedSourceKey": "2008-becky-edwards-source-6daee15ed7c8e154"
+    },
+    {
+      "person": "Kraig Powell",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/08-Primary-Election-Results.pdf#page=1",
+      "oldEstablishedKey": "2008-primary-kraig-powell-state-house-district-54-utah-republican-party--",
+      "proposedSourceKey": "2008-kraig-powell-source-074285e64018dea6"
+    },
+    {
+      "person": "Dan Liljenquist",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/08-Primary-Election-Results.pdf#page=1",
+      "oldEstablishedKey": "2008-primary-dan-liljenquist-state-senate-district-23-utah-republican-party--",
+      "proposedSourceKey": "2008-dan-liljenquist-source-ae1f572595e09235"
+    },
+    {
+      "person": "Richard K. Ellis",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/08-Primary-Election-Results.pdf#page=1",
+      "oldEstablishedKey": "2008-primary-richard-k-ellis-state-treasurer-utah-republican-party--",
+      "proposedSourceKey": "2008-richard-k-ellis-source-d0d2e22b866244c2"
+    },
+    {
+      "person": "Jason Chaffetz",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/08-Primary-Election-Results.pdf#page=1",
+      "oldEstablishedKey": "2008-primary-jason-chaffetz-u-s-house-district-3-utah-republican-party--",
+      "proposedSourceKey": "2008-jason-chaffetz-source-2df8c2953b4fa4be"
+    },
+    {
+      "person": "Alan Jackson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-alan-jackson-bluffdale-council-at-large-nonpartisan-salt-lake-bluffdale",
+      "proposedSourceKey": "2009-alan-jackson-source-05c3fc9476e66ecc"
+    },
+    {
+      "person": "Bill Maxwell",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-bill-maxwell-bluffdale-council-at-large-nonpartisan-salt-lake-bluffdale",
+      "proposedSourceKey": "2009-bill-maxwell-source-8ba5bd5e6fecc3c1"
+    },
+    {
+      "person": "Nancy Lord",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-nancy-lord-bluffdale-council-at-large-nonpartisan-salt-lake-bluffdale",
+      "proposedSourceKey": "2009-nancy-lord-source-cfff96a542211e65"
+    },
+    {
+      "person": "Noell Nelson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-noell-nelson-bluffdale-council-at-large-nonpartisan-salt-lake-bluffdale",
+      "proposedSourceKey": "2009-noell-nelson-source-8fa9b45143a84f22"
+    },
+    {
+      "person": "Derk P. Timothy",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-derk-p-timothy-bluffdale-mayor-nonpartisan-salt-lake-bluffdale",
+      "proposedSourceKey": "2009-derk-p-timothy-source-50d0e12e85edd24f"
+    },
+    {
+      "person": "Kim E. Fuller",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-kim-e-fuller-bluffdale-mayor-nonpartisan-salt-lake-bluffdale",
+      "proposedSourceKey": "2009-kim-e-fuller-source-ce4f4ab15c7b2419"
+    },
+    {
+      "person": "Don J. Antczak",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-don-j-antczak-cottonwood-heights-council-district-3-nonpartisan-salt-lake-cottonwood-heights",
+      "proposedSourceKey": "2009-don-j-antczak-source-2c861d4caa6a185c"
+    },
+    {
+      "person": "Nicole Omer",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-nicole-omer-cottonwood-heights-council-district-3-nonpartisan-salt-lake-cottonwood-heights",
+      "proposedSourceKey": "2009-nicole-omer-source-2bdaf354193c8f80"
+    },
+    {
+      "person": "Gregory Powers",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-gregory-powers-draper-council-at-large-nonpartisan-salt-lake-draper",
+      "proposedSourceKey": "2009-gregory-powers-source-84fc6f4800c18da7"
+    },
+    {
+      "person": "Jeff Stenquist",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-jeff-stenquist-draper-council-at-large-nonpartisan-salt-lake-draper",
+      "proposedSourceKey": "2009-jeff-stenquist-source-940983e8c4c4802f"
+    },
+    {
+      "person": "Paul Edwards",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-paul-edwards-draper-council-at-large-nonpartisan-salt-lake-draper",
+      "proposedSourceKey": "2009-paul-edwards-source-f85c1aceceb94c1f"
+    },
+    {
+      "person": "William E. Rappleye",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-william-e-rappleye-draper-council-at-large-nonpartisan-salt-lake-draper",
+      "proposedSourceKey": "2009-william-e-rappleye-source-278e9ccb06415012"
+    },
+    {
+      "person": "Craig B. Tischner",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-craig-b-tischner-herriman-council-at-large-nonpartisan-salt-lake-herriman",
+      "proposedSourceKey": "2009-craig-b-tischner-source-d426d7b4c263e0d1"
+    },
+    {
+      "person": "Jerry W. Walker",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-jerry-w-walker-herriman-council-at-large-nonpartisan-salt-lake-herriman",
+      "proposedSourceKey": "2009-jerry-w-walker-source-0b5ad83cc1659e90"
+    },
+    {
+      "person": "Michelle Facer-Baguley",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-michelle-facer-baguley-herriman-council-at-large-nonpartisan-salt-lake-herriman",
+      "proposedSourceKey": "2009-michelle-facer-baguley-source-b78d57949cdae633"
+    },
+    {
+      "person": "Mick Shannon",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-mick-shannon-herriman-council-at-large-nonpartisan-salt-lake-herriman",
+      "proposedSourceKey": "2009-mick-shannon-source-7481672a561d8898"
+    },
+    {
+      "person": "J. Lynn Crane",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-j-lynn-crane-herriman-mayor-nonpartisan-salt-lake-herriman",
+      "proposedSourceKey": "2009-j-lynn-crane-source-56771ea023e511f0"
+    },
+    {
+      "person": "Josh Mills",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-josh-mills-herriman-mayor-nonpartisan-salt-lake-herriman",
+      "proposedSourceKey": "2009-josh-mills-source-b49e665bf274a5be"
+    },
+    {
+      "person": "Carol Scott",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-carol-scott-holladay-council-district-1-nonpartisan-salt-lake-holladay",
+      "proposedSourceKey": "2009-carol-scott-source-0a58b7b5baa4ba6a"
+    },
+    {
+      "person": "Sabrina R. Petersen",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-sabrina-r-petersen-holladay-council-district-1-nonpartisan-salt-lake-holladay",
+      "proposedSourceKey": "2009-sabrina-r-petersen-source-88c4480840e4fa93"
+    },
+    {
+      "person": "Daniel C. Snarr",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-daniel-c-snarr-murray-mayor-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "2009-daniel-c-snarr-source-70f1150eed1fa1be"
+    },
+    {
+      "person": "Krista K. Dunn",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-krista-k-dunn-murray-mayor-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "2009-krista-k-dunn-source-540a428431514ddf"
+    },
+    {
+      "person": "Mark C. Mills",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-mark-c-mills-riverton-council-district-3-nonpartisan-salt-lake-riverton",
+      "proposedSourceKey": "2009-mark-c-mills-source-a29738366baaab00"
+    },
+    {
+      "person": "Tracy C. Thaxton",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-tracy-c-thaxton-riverton-council-district-3-nonpartisan-salt-lake-riverton",
+      "proposedSourceKey": "2009-tracy-c-thaxton-source-275a122e2986a3d3"
+    },
+    {
+      "person": "Bill Applegarth",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-bill-applegarth-riverton-mayor-nonpartisan-salt-lake-riverton",
+      "proposedSourceKey": "2009-bill-applegarth-source-240e2c71dd0f2ddc"
+    },
+    {
+      "person": "William Mark Newman",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-william-mark-newman-riverton-mayor-nonpartisan-salt-lake-riverton",
+      "proposedSourceKey": "2009-william-mark-newman-source-de0d6f422b628f8a"
+    },
+    {
+      "person": "Carlton Christensen",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-carlton-christensen-salt-lake-city-council-district-1-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2009-carlton-christensen-source-d66dc301519641f6"
+    },
+    {
+      "person": "Leslie Reynolds-Benns",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-leslie-reynolds-benns-salt-lake-city-council-district-1-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2009-leslie-reynolds-benns-source-1f7bf6e12daebe99"
+    },
+    {
+      "person": "Phil Carroll",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-phil-carroll-salt-lake-city-council-district-3-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2009-phil-carroll-source-e66771289b1457bb"
+    },
+    {
+      "person": "Stan Penfold",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-stan-penfold-salt-lake-city-council-district-3-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2009-stan-penfold-source-e41aba5f97dffb93"
+    },
+    {
+      "person": "Aaron V. Osmond",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-aaron-v-osmond-south-jordan-mayor-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "2009-aaron-v-osmond-source-e00e6ab7565a8a15"
+    },
+    {
+      "person": "W. Kent Money",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-w-kent-money-south-jordan-mayor-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "2009-w-kent-money-source-998d73aeda9e480c"
+    },
+    {
+      "person": "Cherie Wood",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-cherie-wood-south-salt-lake-mayor-nonpartisan-salt-lake-south-salt-lake",
+      "proposedSourceKey": "2009-cherie-wood-source-faa76bd007d98b7e"
+    },
+    {
+      "person": "Wes Losser",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-wes-losser-south-salt-lake-mayor-nonpartisan-salt-lake-south-salt-lake",
+      "proposedSourceKey": "2009-wes-losser-source-0bd1227341c9689d"
+    },
+    {
+      "person": "Chad Nichols",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-chad-nichols-west-jordan-council-at-large-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2009-chad-nichols-source-2c116b6cda74fc7e"
+    },
+    {
+      "person": "Clive M. Killpack",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-clive-m-killpack-west-jordan-council-at-large-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2009-clive-m-killpack-source-08c5135db4deea65"
+    },
+    {
+      "person": "Karen Shaeffer",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-karen-shaeffer-west-jordan-council-at-large-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2009-karen-shaeffer-source-85c4894663898482"
+    },
+    {
+      "person": "Kathy Hilton",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-kathy-hilton-west-jordan-council-at-large-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2009-kathy-hilton-source-c5352362c6324526"
+    },
+    {
+      "person": "David Musselman",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-david-musselman-west-valley-city-council-district-2-nonpartisan-salt-lake-west-valley-city",
+      "proposedSourceKey": "2009-david-musselman-source-4bb60f04c12c2ca6"
+    },
+    {
+      "person": "Steve Buhler",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-steve-buhler-west-valley-city-council-district-2-nonpartisan-salt-lake-west-valley-city",
+      "proposedSourceKey": "2009-steve-buhler-source-a172d7fed94c0703"
+    },
+    {
+      "person": "Matthew Harris",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-matthew-harris-west-valley-city-council-district-4-nonpartisan-salt-lake-west-valley-city",
+      "proposedSourceKey": "2009-matthew-harris-source-027f68b6293de811"
+    },
+    {
+      "person": "Steve Vincent",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-steve-vincent-west-valley-city-council-district-4-nonpartisan-salt-lake-west-valley-city",
+      "proposedSourceKey": "2009-steve-vincent-source-75d51b01bec916a4"
+    },
+    {
+      "person": "Bill Barton",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-bill-barton-west-valley-city-council-at-large-nonpartisan-salt-lake-west-valley-city",
+      "proposedSourceKey": "2009-bill-barton-source-a1c028887c175e0d"
+    },
+    {
+      "person": "Don Christensen",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-don-christensen-west-valley-city-council-at-large-nonpartisan-salt-lake-west-valley-city",
+      "proposedSourceKey": "2009-don-christensen-source-d7a184918a6debe0"
+    },
+    {
+      "person": "Kevin Fayles",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-kevin-fayles-west-valley-city-mayor-nonpartisan-salt-lake-west-valley-city",
+      "proposedSourceKey": "2009-kevin-fayles-source-1e48085527d2cf6b"
+    },
+    {
+      "person": "Mike Winder",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2009-09-15-municipal-primary-election.pdf",
+      "oldEstablishedKey": "2009-primary-mike-winder-west-valley-city-mayor-nonpartisan-salt-lake-west-valley-city",
+      "proposedSourceKey": "2009-mike-winder-source-f100358d9da32da9"
+    },
+    {
+      "person": "Brad R Wilson",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2010-Primary-Canvass-Reports.xls",
+      "oldEstablishedKey": "2010-primary-brad-r-wilson-state-house-district-15-utah-republican-party--",
+      "proposedSourceKey": "2010-brad-r-wilson-source-a708bb6f5d7b7119"
+    },
+    {
+      "person": "Jim Nielson",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2010-Primary-Canvass-Reports.xls",
+      "oldEstablishedKey": "2010-primary-jim-nielson-state-house-district-19-utah-republican-party--",
+      "proposedSourceKey": "2010-jim-nielson-source-ec22b5f674a0fb9f"
+    },
+    {
+      "person": "Becky Edwards",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2010-Primary-Canvass-Reports.xls",
+      "oldEstablishedKey": "2010-primary-becky-edwards-state-house-district-20-utah-republican-party--",
+      "proposedSourceKey": "2010-becky-edwards-source-96c4c28839c990fc"
+    },
+    {
+      "person": "Joel K Briscoe",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2010-Primary-Canvass-Reports.xls",
+      "oldEstablishedKey": "2010-primary-joel-k-briscoe-state-house-district-25-utah-democratic-party--",
+      "proposedSourceKey": "2010-joel-k-briscoe-source-8609593299e19f30"
+    },
+    {
+      "person": "R. Curt Webb",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2010-Primary-Canvass-Reports.xls",
+      "oldEstablishedKey": "2010-primary-r-curt-webb-state-house-district-5-utah-republican-party--",
+      "proposedSourceKey": "2010-r-curt-webb-source-cb2af32ad59ba12e"
+    },
+    {
+      "person": "Merlynn T Newbold",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2010-Primary-Canvass-Reports.xls",
+      "oldEstablishedKey": "2010-primary-merlynn-t-newbold-state-house-district-50-utah-republican-party--",
+      "proposedSourceKey": "2010-merlynn-t-newbold-source-f747061946d666cf"
+    },
+    {
+      "person": "Melvin R Brown",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2010-Primary-Canvass-Reports.xls",
+      "oldEstablishedKey": "2010-primary-melvin-r-brown-state-house-district-53-utah-republican-party--",
+      "proposedSourceKey": "2010-melvin-r-brown-source-d73c745345100ebf"
+    },
+    {
+      "person": "Val Peterson",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2010-Primary-Canvass-Reports.xls",
+      "oldEstablishedKey": "2010-primary-val-peterson-state-house-district-59-utah-republican-party--",
+      "proposedSourceKey": "2010-val-peterson-source-1d2daa04ae11ec75"
+    },
+    {
+      "person": "Jim Matheson",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2010-Primary-Canvass-Reports.xls",
+      "oldEstablishedKey": "2010-primary-jim-matheson-u-s-house-district-2-utah-democratic-party--",
+      "proposedSourceKey": "2010-jim-matheson-source-50e5344282c72769"
+    },
+    {
+      "person": "Mike Lee",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2010-Primary-Canvass-Reports.xls",
+      "oldEstablishedKey": "2010-primary-mike-lee-u-s-senate-utah-republican-party--",
+      "proposedSourceKey": "2010-mike-lee-source-4a470d6982db18b2"
+    },
+    {
+      "person": "Janet Janke",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-janet-janke-cottonwood-heights-council-district-1-nonpartisan-salt-lake-cottonwood-heights",
+      "proposedSourceKey": "2011-janet-janke-source-2c9dac165c8cfd3a"
+    },
+    {
+      "person": "Mike Shelton",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-mike-shelton-cottonwood-heights-council-district-1-nonpartisan-salt-lake-cottonwood-heights",
+      "proposedSourceKey": "2011-mike-shelton-source-f46eaa38b68c94e2"
+    },
+    {
+      "person": "John Knotwell",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-john-knotwell-herriman-council-district-1-nonpartisan-salt-lake-herriman",
+      "proposedSourceKey": "2011-john-knotwell-source-64ef67e1f81b336e"
+    },
+    {
+      "person": "Matt Robinson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-matt-robinson-herriman-council-district-1-nonpartisan-salt-lake-herriman",
+      "proposedSourceKey": "2011-matt-robinson-source-6af338cba8b5b512"
+    },
+    {
+      "person": "Coralee Wessman-Moser",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-coralee-wessman-moser-herriman-council-district-2-nonpartisan-salt-lake-herriman",
+      "proposedSourceKey": "2011-coralee-wessman-moser-source-3b1d70e89b1ca41b"
+    },
+    {
+      "person": "Raquel Hamilton Deluca",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-raquel-hamilton-deluca-herriman-council-district-2-nonpartisan-salt-lake-herriman",
+      "proposedSourceKey": "2011-raquel-hamilton-deluca-source-80a486ddea582625"
+    },
+    {
+      "person": "Janet Olander",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-janet-olander-herriman-council-district-4-nonpartisan-salt-lake-herriman",
+      "proposedSourceKey": "2011-janet-olander-source-569cbb9df1c874ea"
+    },
+    {
+      "person": "John Michael Day",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-john-michael-day-herriman-council-district-4-nonpartisan-salt-lake-herriman",
+      "proposedSourceKey": "2011-john-michael-day-source-ce09264609a8d071"
+    },
+    {
+      "person": "Robert (Bob) Neslen",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-robert-bob-neslen-holladay-council-district-4-nonpartisan-salt-lake-holladay",
+      "proposedSourceKey": "2011-robert-bob-neslen-source-872d77617f2cbd5f"
+    },
+    {
+      "person": "Steven H. Gunn",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-steven-h-gunn-holladay-council-district-4-nonpartisan-salt-lake-holladay",
+      "proposedSourceKey": "2011-steven-h-gunn-source-cd2f7715e8b572b8"
+    },
+    {
+      "person": "Alan C Anderson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-alan-c-anderson-midvale-council-district-3-nonpartisan-salt-lake-midvale",
+      "proposedSourceKey": "2011-alan-c-anderson-source-d130b0d5db22a272"
+    },
+    {
+      "person": "Paul Hunt",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-paul-hunt-midvale-council-district-3-nonpartisan-salt-lake-midvale",
+      "proposedSourceKey": "2011-paul-hunt-source-ef2ddf4a413b042e"
+    },
+    {
+      "person": "David Nicponski",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-david-nicponski-murray-council-district-1-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "2011-david-nicponski-source-2175c724535a74c3"
+    },
+    {
+      "person": "Phil Markham",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-phil-markham-murray-council-district-1-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "2011-phil-markham-source-d197d75ca56893b6"
+    },
+    {
+      "person": "Brett A. Hales",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-brett-a-hales-murray-council-district-5-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "2011-brett-a-hales-source-ce5d59d6a4acb4d7"
+    },
+    {
+      "person": "Krista K. Dunn",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-krista-k-dunn-murray-council-district-5-nonpartisan-salt-lake-murray",
+      "proposedSourceKey": "2011-krista-k-dunn-source-2fd258a7dc36f73c"
+    },
+    {
+      "person": "Douglas R. Carlile",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-douglas-r-carlile-riverton-council-district-1-nonpartisan-salt-lake-riverton",
+      "proposedSourceKey": "2011-douglas-r-carlile-source-08fb7b6459da3389"
+    },
+    {
+      "person": "Sheldon B. Stewart",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-sheldon-b-stewart-riverton-council-district-1-nonpartisan-salt-lake-riverton",
+      "proposedSourceKey": "2011-sheldon-b-stewart-source-fd310d9a96b1709e"
+    },
+    {
+      "person": "Brent Johnson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-brent-johnson-riverton-council-district-5-nonpartisan-salt-lake-riverton",
+      "proposedSourceKey": "2011-brent-johnson-source-40c8ca3c12af0372"
+    },
+    {
+      "person": "Scott Silcox",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-scott-silcox-riverton-council-district-5-nonpartisan-salt-lake-riverton",
+      "proposedSourceKey": "2011-scott-silcox-source-73c673bc10bbdce7"
+    },
+    {
+      "person": "Kyle Lamalfa",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-kyle-lamalfa-salt-lake-city-council-district-2-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2011-kyle-lamalfa-source-88eb2e4e86f237b9"
+    },
+    {
+      "person": "Van Blair Turner",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-van-blair-turner-salt-lake-city-council-district-2-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2011-van-blair-turner-source-3b3e12fc78c834cd"
+    },
+    {
+      "person": "Charlie Luke",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-charlie-luke-salt-lake-city-council-district-6-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2011-charlie-luke-source-2d0978325088af0d"
+    },
+    {
+      "person": "J T Martin",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-j-t-martin-salt-lake-city-council-district-6-nonpartisan-salt-lake-salt-lake-city",
+      "proposedSourceKey": "2011-j-t-martin-source-236cc2ab4c011aab"
+    },
+    {
+      "person": "Chuck Newton",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-chuck-newton-south-jordan-council-district-2-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "2011-chuck-newton-source-715b4ddf17160e1f"
+    },
+    {
+      "person": "Kathie Johnson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-kathie-johnson-south-jordan-council-district-2-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "2011-kathie-johnson-source-833b59516c7b8b3a"
+    },
+    {
+      "person": "Aleta A. Taylor",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-aleta-a-taylor-south-jordan-council-district-4-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "2011-aleta-a-taylor-source-6d9c4d85931ecb9d"
+    },
+    {
+      "person": "Steve Barnes",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-steve-barnes-south-jordan-council-district-4-nonpartisan-salt-lake-south-jordan",
+      "proposedSourceKey": "2011-steve-barnes-source-2cacd64b59829af7"
+    },
+    {
+      "person": "Jerusha Riser",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-jerusha-riser-south-salt-lake-council-district-4-nonpartisan-salt-lake-south-salt-lake",
+      "proposedSourceKey": "2011-jerusha-riser-source-716af603cdc509e8"
+    },
+    {
+      "person": "Roy Turner",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-roy-turner-south-salt-lake-council-district-4-nonpartisan-salt-lake-south-salt-lake",
+      "proposedSourceKey": "2011-roy-turner-source-392b947bcd6ca6fa"
+    },
+    {
+      "person": "Ernest Glen Burgess",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-ernest-glen-burgess-taylorsville-council-district-1-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "2011-ernest-glen-burgess-source-e61caac4d1bc30cc"
+    },
+    {
+      "person": "Israel M. Grossman",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-israel-m-grossman-taylorsville-council-district-1-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "2011-israel-m-grossman-source-f93412676cefbfdb"
+    },
+    {
+      "person": "Kristie Steadman Overson",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-kristie-steadman-overson-taylorsville-council-district-2-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "2011-kristie-steadman-overson-source-8434c98c4faa953c"
+    },
+    {
+      "person": "Morris K. Pratt",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-morris-k-pratt-taylorsville-council-district-2-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "2011-morris-k-pratt-source-1e277ffe483b8fff"
+    },
+    {
+      "person": "Dave Ballou",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-dave-ballou-taylorsville-council-district-3-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "2011-dave-ballou-source-02794a60c2e34e6f"
+    },
+    {
+      "person": "Jerry W. Rechtenbach",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-jerry-w-rechtenbach-taylorsville-council-district-3-nonpartisan-salt-lake-taylorsville",
+      "proposedSourceKey": "2011-jerry-w-rechtenbach-source-9012f614ca5bc0a2"
+    },
+    {
+      "person": "Christopher M McConnehey",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-christopher-m-mcconnehey-west-jordan-council-district-1-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2011-christopher-m-mcconnehey-source-beb9840545cd1f06"
+    },
+    {
+      "person": "Ellen Smith",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-ellen-smith-west-jordan-council-district-1-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2011-ellen-smith-source-e9ee2d45e0592926"
+    },
+    {
+      "person": "Jim Lems",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-jim-lems-west-jordan-council-district-2-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2011-jim-lems-source-161dad41c17b4e6e"
+    },
+    {
+      "person": "Judith M. Hansen",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-judith-m-hansen-west-jordan-council-district-2-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2011-judith-m-hansen-source-364f1054f19042a2"
+    },
+    {
+      "person": "Ben Southworth",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-ben-southworth-west-jordan-council-district-3-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2011-ben-southworth-source-84f34a14d8294efc"
+    },
+    {
+      "person": "Jeff A. Griffin",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-jeff-a-griffin-west-jordan-council-district-3-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2011-jeff-a-griffin-source-af51282ff8d40f4b"
+    },
+    {
+      "person": "Cheryl Acker",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-cheryl-acker-west-jordan-council-district-4-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2011-cheryl-acker-source-2d588b9da2907316"
+    },
+    {
+      "person": "Justin Stoker",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-justin-stoker-west-jordan-council-district-4-nonpartisan-salt-lake-west-jordan",
+      "proposedSourceKey": "2011-justin-stoker-source-e088786e0d413faa"
+    },
+    {
+      "person": "Brent Fuller",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-brent-fuller-west-valley-city-council-district-1-nonpartisan-salt-lake-west-valley-city",
+      "proposedSourceKey": "2011-brent-fuller-source-cb3f306b0b74ceaa"
+    },
+    {
+      "person": "Tom Huynh",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-tom-huynh-west-valley-city-council-district-1-nonpartisan-salt-lake-west-valley-city",
+      "proposedSourceKey": "2011-tom-huynh-source-e79895d4fb917384"
+    },
+    {
+      "person": "Dean Whitworth",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-dean-whitworth-west-valley-city-council-district-3-nonpartisan-salt-lake-west-valley-city",
+      "proposedSourceKey": "2011-dean-whitworth-source-21aff57f01d574df"
+    },
+    {
+      "person": "Karen Lang",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-karen-lang-west-valley-city-council-district-3-nonpartisan-salt-lake-west-valley-city",
+      "proposedSourceKey": "2011-karen-lang-source-ac9e3dde4443362a"
+    },
+    {
+      "person": "Corey Lynn Rushton",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-corey-lynn-rushton-west-valley-city-council-at-large-nonpartisan-salt-lake-west-valley-city",
+      "proposedSourceKey": "2011-corey-lynn-rushton-source-c649fa51af0316b6"
+    },
+    {
+      "person": "John Huntinghouse",
+      "source": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2011-09-13-primary-election.pdf",
+      "oldEstablishedKey": "2011-primary-john-huntinghouse-west-valley-city-council-at-large-nonpartisan-salt-lake-west-valley-city",
+      "proposedSourceKey": "2011-john-huntinghouse-source-c6f9d017c75547c8"
+    },
+    {
+      "person": "Kirk D. Pearson",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2012-Primary-Canvass-Reports-1.xlsx",
+      "oldEstablishedKey": "2012-primary-kirk-d-pearson-governor-lieutenant-governor-utah-constitution-party--",
+      "proposedSourceKey": "2012-kirk-d-pearson-source-4a58f586fa5c8e97"
+    },
+    {
+      "person": "Steve Handy",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2012-Primary-Canvass-Reports-1.xlsx",
+      "oldEstablishedKey": "2012-primary-steve-handy-state-house-district-16-utah-republican-party--",
+      "proposedSourceKey": "2012-steve-handy-source-060481c6736703cd"
+    },
+    {
+      "person": "Doug Macdonald",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2012-Primary-Canvass-Reports-1.xlsx",
+      "oldEstablishedKey": "2012-primary-doug-macdonald-state-house-district-18-utah-democratic-party--",
+      "proposedSourceKey": "2012-doug-macdonald-source-0290dd04c320b79a"
+    },
+    {
+      "person": "Douglas V. Sagers",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2012-Primary-Canvass-Reports-1.xlsx",
+      "oldEstablishedKey": "2012-primary-douglas-v-sagers-state-house-district-21-utah-republican-party--",
+      "proposedSourceKey": "2012-douglas-v-sagers-source-7a890c9c895475e7"
+    },
+    {
+      "person": "Mike Kennedy",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2012-Primary-Canvass-Reports-1.xlsx",
+      "oldEstablishedKey": "2012-primary-mike-kennedy-state-house-district-27-utah-republican-party--",
+      "proposedSourceKey": "2012-mike-kennedy-source-e7d6d56d5e82b2dc"
+    },
+    {
+      "person": "Lee B. Perry",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2012-Primary-Canvass-Reports-1.xlsx",
+      "oldEstablishedKey": "2012-primary-lee-b-perry-state-house-district-29-utah-republican-party--",
+      "proposedSourceKey": "2012-lee-b-perry-source-ae9f36fc94913d01"
+    },
+    {
+      "person": "Liz Muniz",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2012-Primary-Canvass-Reports-1.xlsx",
+      "oldEstablishedKey": "2012-primary-liz-muniz-state-house-district-33-utah-democratic-party--",
+      "proposedSourceKey": "2012-liz-muniz-source-0f413f69d37a17f2"
+    },
+    {
+      "person": "Edward Redd",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2012-Primary-Canvass-Reports-1.xlsx",
+      "oldEstablishedKey": "2012-primary-edward-redd-state-house-district-4-utah-republican-party--",
+      "proposedSourceKey": "2012-edward-redd-source-663c6c34d12ccc23"
+    },
+    {
+      "person": "Kay J. Christofferson",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2012-Primary-Canvass-Reports-1.xlsx",
+      "oldEstablishedKey": "2012-primary-kay-j-christofferson-state-house-district-56-utah-republican-party--",
+      "proposedSourceKey": "2012-kay-j-christofferson-source-eb398b91ae0e5d3a"
+    },
+    {
+      "person": "Jake Anderegg",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2012-Primary-Canvass-Reports-1.xlsx",
+      "oldEstablishedKey": "2012-primary-jake-anderegg-state-house-district-6-utah-republican-party--",
+      "proposedSourceKey": "2012-jake-anderegg-source-91df5a0b51df4b7f"
+    },
+    {
+      "person": "Dana Layton",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2012-Primary-Canvass-Reports-1.xlsx",
+      "oldEstablishedKey": "2012-primary-dana-layton-state-house-district-60-utah-republican-party--",
+      "proposedSourceKey": "2012-dana-layton-source-83627c54ad558c62"
+    },
+    {
+      "person": "Merrill Nelson",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2012-Primary-Canvass-Reports-1.xlsx",
+      "oldEstablishedKey": "2012-primary-merrill-nelson-state-house-district-68-utah-republican-party--",
+      "proposedSourceKey": "2012-merrill-nelson-source-e09a8758226a960c"
+    },
+    {
+      "person": "John R. Westwood",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2012-Primary-Canvass-Reports-1.xlsx",
+      "oldEstablishedKey": "2012-primary-john-r-westwood-state-house-district-72-utah-republican-party--",
+      "proposedSourceKey": "2012-john-r-westwood-source-441a5b3f68ca4692"
+    },
+    {
+      "person": "Ralph Okerlund",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2012-Primary-Canvass-Reports-1.xlsx",
+      "oldEstablishedKey": "2012-primary-ralph-okerlund-state-senate-district-24-utah-republican-party--",
+      "proposedSourceKey": "2012-ralph-okerlund-source-58d1ec9fedb5d0ed"
+    },
+    {
+      "person": "Evan J. Vickers",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2012-Primary-Canvass-Reports-1.xlsx",
+      "oldEstablishedKey": "2012-primary-evan-j-vickers-state-senate-district-28-utah-republican-party--",
+      "proposedSourceKey": "2012-evan-j-vickers-source-0c7d7b18d58d0783"
+    },
+    {
+      "person": "Josie Valdez",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2012-Primary-Canvass-Reports-1.xlsx",
+      "oldEstablishedKey": "2012-primary-josie-valdez-state-senate-district-8-utah-democratic-party--",
+      "proposedSourceKey": "2012-josie-valdez-source-8712559bd12476b7"
+    },
+    {
+      "person": "Mitt Romney",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2012-Primary-Canvass-Reports-1.xlsx",
+      "oldEstablishedKey": "2012-primary-mitt-romney-u-s-president-vice-president-utah-republican-party--",
+      "proposedSourceKey": "2012-mitt-romney-source-bb6788cf65437658"
+    },
+    {
+      "person": "Orrin G. Hatch",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2012-Primary-Canvass-Reports-1.xlsx",
+      "oldEstablishedKey": "2012-primary-orrin-g-hatch-u-s-senate-utah-republican-party--",
+      "proposedSourceKey": "2012-orrin-g-hatch-source-8ff9fddcd4e8ea0b"
+    }
+  ],
+  "baselineSupplementalRecords": 1858,
+  "missingEstablishedKeys": 0
+}

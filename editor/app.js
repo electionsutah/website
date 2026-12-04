@@ -67,6 +67,22 @@
     return (!group || fieldGroup(field) === group) && query.toLowerCase().replace(/[._-]+/g, ' ').trim().split(/\s+/).every(term => text.includes(term));
   };
 
+  // Native popovers reuse the public site's positioning action and theme styles.
+  const Evidence = createClass({
+    componentDidMount() { this.position = window.elutAnchoredPopover(this.node, this.props.id); },
+    componentDidUpdate() { this.position?.update(this.props.id); },
+    componentWillUnmount() { this.position?.destroy(); },
+    render() {
+      const { id, label, value } = this.props;
+      return h('div', { className: 'editor-evidence' },
+        h('button', { id: `${id}-trigger`, type: 'button', popovertarget: id, 'aria-haspopup': 'dialog' }, label),
+        h('div', { id, className: 'evidence-popover', popover: 'auto', role: 'dialog', 'aria-labelledby': `${id}-title`, ref: node => { this.node = node; } },
+          h('header', {}, h('strong', { id: `${id}-title` }, label),
+            h('button', { type: 'button', popovertarget: id, popovertargetaction: 'hide', 'aria-label': `Close ${label.toLowerCase()}` }, '×')),
+          h('pre', {}, value)));
+    }
+  });
+
   const Control = createClass({
     getInitialState() { return { drafts: {}, errors: {}, modes: {}, collapsedGroups: {}, fieldQuery: '', fieldGroup: '' }; },
     componentDidUpdate(previous) {
@@ -148,7 +164,7 @@
             related.recordId === record.context.identity ? h('strong', {}, `${related.label} (current record)`) : h('a', { href: related.editorUrl }, related.label),
             ' · ', h('a', { href: related.source, target: '_blank', rel: 'noopener' }, 'View source'))))) : null,
         (record.context.personPath || record.context.placePath || record.context.entityPath) ? h('a', { href: initialStatus.siteUrl + (record.context.personPath || record.context.placePath || record.context.entityPath), target: '_blank', rel: 'noopener' }, 'Open on the local site ↗') : null,
-        h('details', { className: 'editor-context' }, h('summary', {}, 'All entity fields, imported values, and relationships'), h('pre', {}, JSON.stringify({ ...record.context, importedFields: record.source }, null, 2))),
+        h(Evidence, { id: `${this.props.forID}-context`, label: 'All entity fields, imported values, and relationships', value: JSON.stringify({ ...record.context, importedFields: record.source }, null, 2) }),
         ...[...new Set(fields.map(fieldGroup))].map((group, index) => {
           const groupFields = fields.filter(field => fieldGroup(field) === group);
           const matchCount = groupFields.filter(field => matchesField(field, this.state.fieldQuery, this.state.fieldGroup)).length;
@@ -179,7 +195,7 @@
             : '';
           const inputProps = {
             id, value: this.state.drafts[path] ?? format(value, field), disabled: mode !== 'override',
-            'aria-invalid': !!this.state.errors[path], 'aria-describedby': `${id}-source${fieldHelp ? ` ${id}-field-help` : ''}${this.state.errors[path] ? ` ${id}-error` : ''}`,
+            'aria-invalid': !!this.state.errors[path], 'aria-describedby': `${id}-source-trigger${fieldHelp ? ` ${id}-field-help` : ''}${this.state.errors[path] ? ` ${id}-error` : ''}`,
             onChange: event => {
               const text = event.target.value;
               try {
@@ -272,13 +288,15 @@
               h('select', { 'aria-label': `${field.label} value source`, value: mode,
                 onChange: event => {
                   resetDraft();
-                  this.setState({ modes: { ...this.state.modes, [path]: event.target.value } });
-                  this.change(path, event.target.value === 'inherit' ? undefined : event.target.value === 'clear' ? blank(field) : (empty ? source : value));
+                  const nextMode = event.target.value;
+                  this.change(path, nextMode === 'inherit' ? undefined : nextMode === 'clear' ? blank(field) : (empty ? source : value));
+                  // Image credit resets also update modes; merge after those batched updates.
+                  this.setState(state => ({ modes: { ...state.modes, [path]: nextMode } }));
                 }
               }, h('option', { value: 'inherit' }, 'Use imported value'), h('option', { value: 'override' }, 'Override'), !['name', 'personId', 'officeId', 'partyId', 'parentId', 'year'].includes(path) ? h('option', { value: 'clear' }, 'Clear') : null)),
             input,
             fieldHelp ? h('p', { id: `${id}-field-help`, className: 'editor-list-help' }, fieldHelp) : null,
-            h('details', { id: `${id}-source`, className: 'editor-source' }, h('summary', {}, 'Imported value'), h('pre', {}, format(source, field) || '(not published)')),
+            h(Evidence, { id: `${id}-source`, label: `Imported value: ${field.label}`, value: format(source, field) || '(not published)' }),
             this.state.errors[path] ? h('p', { id: `${id}-error`, className: 'editor-error', role: 'alert' }, this.state.errors[path]) : null
           );
         })));

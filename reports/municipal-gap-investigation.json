@@ -1436,10 +1436,12 @@
       "county": "Wasatch",
       "status": "Candidate records imported",
       "sources": [
-        "https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf"
+        "https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf",
+        "https://danielutah.gov/cancellation-of-november-4-2025-election/"
       ],
       "notes": [
-        "Official June filing list names five candidates. A later cancellation resolution is indexed on the town site, but its content is currently inaccessible (HTTP 406). These records reflect filing only; later withdrawals/outcomes remain unresolved."
+        "The official June filing list names five candidates. The formerly inaccessible cancellation announcement was retrieved and reviewed on 2026-12-04; named statuses are now applied with the original filing evidence preserved.",
+        "2026-12-04 follow-up: the official named cancellation announcement is now readable. It explicitly records Jon Blotter withdrawing, Stefanie Grady and Brooke Rose winning unopposed four-year council seats, Scott Kohler winning the unopposed mayoral race, and Eric Bennett winning the unopposed two-year council seat. Original June filing records are preserved in each updated record's sourceHistory and in the application audit; no vote totals or event dates are inferred."
       ],
       "importedRecords": 5,
       "candidates": [
@@ -1447,43 +1449,99 @@
           "name": "Scott Kohler",
           "office": "Daniel Mayor",
           "year": 2025,
-          "status": "filed",
-          "sourceStatus": "Filed",
-          "source": "https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf"
+          "status": "elected",
+          "sourceStatus": "Elected unopposed (named municipal cancellation notice)",
+          "source": "https://danielutah.gov/cancellation-of-november-4-2025-election/",
+          "sourceHistory": [
+            {
+              "name": "Scott Kohler",
+              "office": "Daniel Mayor",
+              "year": 2025,
+              "status": "filed",
+              "sourceStatus": "Filed",
+              "source": "https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf"
+            }
+          ]
         },
         {
           "name": "Eric Bennett",
           "office": "Daniel Town Council (2-Year Term)",
           "year": 2025,
-          "status": "filed",
-          "sourceStatus": "Filed",
-          "source": "https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf"
+          "status": "elected",
+          "sourceStatus": "Elected unopposed (named municipal cancellation notice)",
+          "source": "https://danielutah.gov/cancellation-of-november-4-2025-election/",
+          "sourceHistory": [
+            {
+              "name": "Eric Bennett",
+              "office": "Daniel Town Council (2-Year Term)",
+              "year": 2025,
+              "status": "filed",
+              "sourceStatus": "Filed",
+              "source": "https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf"
+            }
+          ]
         },
         {
           "name": "Brooke Rose",
           "office": "Daniel Town Council",
           "year": 2025,
-          "status": "filed",
-          "sourceStatus": "Filed",
-          "source": "https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf"
+          "status": "elected",
+          "sourceStatus": "Elected unopposed (named municipal cancellation notice)",
+          "source": "https://danielutah.gov/cancellation-of-november-4-2025-election/",
+          "sourceHistory": [
+            {
+              "name": "Brooke Rose",
+              "office": "Daniel Town Council",
+              "year": 2025,
+              "status": "filed",
+              "sourceStatus": "Filed",
+              "source": "https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf"
+            }
+          ]
         },
         {
           "name": "Stefanie Grady",
           "office": "Daniel Town Council",
           "year": 2025,
-          "status": "filed",
-          "sourceStatus": "Filed",
-          "source": "https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf"
+          "status": "elected",
+          "sourceStatus": "Elected unopposed (named municipal cancellation notice)",
+          "source": "https://danielutah.gov/cancellation-of-november-4-2025-election/",
+          "sourceHistory": [
+            {
+              "name": "Stefanie Grady",
+              "office": "Daniel Town Council",
+              "year": 2025,
+              "status": "filed",
+              "sourceStatus": "Filed",
+              "source": "https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf"
+            }
+          ]
         },
         {
           "name": "Jon Blotter",
           "office": "Daniel Town Council",
           "year": 2025,
-          "status": "filed",
-          "sourceStatus": "Filed",
-          "source": "https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf"
+          "status": "withdrew",
+          "sourceStatus": "Withdrawn (named municipal cancellation notice)",
+          "source": "https://danielutah.gov/cancellation-of-november-4-2025-election/",
+          "sourceHistory": [
+            {
+              "name": "Jon Blotter",
+              "office": "Daniel Town Council",
+              "year": 2025,
+              "status": "filed",
+              "sourceStatus": "Filed",
+              "source": "https://danielutah.gov/wp-content/uploads/2025/06/2025-ELECTION-CANDIDATES_0001.pdf"
+            }
+          ]
         }
-      ]
+      ],
+      "evidenceReview": {
+        "reviewedOn": "2026-12-04",
+        "roster": "verified",
+        "namedOutcomes": "verified",
+        "source": "https://danielutah.gov/cancellation-of-november-4-2025-election/"
+      }
     },
     {
       "id": "wasatch/independence",
@@ -1624,7 +1682,8 @@
       ],
       "notes": [
         "The signed August 19 write-in declaration supports a named council candidate. Remaining municipal roster and outcomes need review.",
-        "Signed declarations were visually checked against scans from the official county document index. Filed status only; complete roster and later election outcomes remain to be verified."
+        "Signed declarations were visually checked against scans from the official county document index. Filed status only; complete roster and later election outcomes remain to be verified.",
+        "2026-12-04: rechecked the cached signed Burke Torgerson write-in declaration visually. It names Mayor and is dated July 10, 2025; the existing mayoral filing remains unchanged. No result or council candidacy is inferred from that document."
       ],
       "importedRecords": 2,
       "candidates": [

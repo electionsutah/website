@@ -168,13 +168,15 @@ extraction, plus `xlrd` for legacy Excel. Downloads live in `.firecrawl/pre2017/
 Reviewed older PDF facts are committed in
 `src/data/history/reviewed-canvass-rosters.tsv`, with document keys and page
 numbers. Local OCR was used to aid transcription; raw OCR output is not imported.
-The importer replaces only its covered years and preserves all other cycles and
-the separate newspaper dataset. The 2013–2016 importer remains independent.
+The importer appends missing source appearances while preserving all existing
+records and editorial keys. Newly imported appearances receive stable, source-specific
+record IDs. The separate newspaper dataset and 2013–2016 importer remain independent.
 
 **Remaining source work:** selected 1996/1998 judicial entries, the conflicting
-1999 general Salt Lake City District 6 section and August incorporation primary,
-the 2000/2002/2004 general legislative/school-board/judicial rosters, and 2006
-general House coverage. The 2006 official PDF repeats Senate tables where
+1999 general Salt Lake City District 6 section, blank candidate-header pages in
+2002, an unlabeled judicial column in 2004, and 2006 multi-county House coverage.
+The 2000/2002/2004 legislative, school-board and judicial tables, 2006 single-county
+House pages, and August 1999 Holladay incorporation primary have been reviewed. The 2006 official PDF repeats Senate tables where
 multi-county House coverage is expected; county sources will be needed. Details
 and reviewed page numbers are in `reports/historical-backfill-1994-2012.json`.
 
@@ -404,9 +406,14 @@ these indexed outputs so the lab and filing cards use the same saved publication
 votes, inconsistent source totals and source artifacts awaiting adapters. Coverage
 is limited to each source: the 2022 baseline has 13 multi-county contests;
 reviewed municipal PDF parsers cover Salt Lake County mayor/council races and
-withhold percentage bars when aggregate write-ins were not extracted. Older
-reviewed state PDFs currently supply candidate rosters, not verified vote totals;
-raw OCR is never promoted to votes automatically. Alternative PDF versions can
+withhold percentage bars when aggregate write-ins were not extracted. Reviewed total-row cells now add 354 selected general-election contests and 774
+candidate totals across 2000, 2002, 2004 and 2006. Their source PDF hashes, pages,
+nonempty numeric cell positions and original values are pinned in
+`src/data/history/reviewed-general-vote-cells.json`; verify cached evidence with
+`python3 scripts/check-reviewed-vote-cells.py`. Contest totals are labeled sums of
+published candidate cells; inconsistent printed percentages remain recorded.
+Other PDF vote extraction remains pending; raw OCR is never promoted to votes
+automatically. Alternative PDF versions can
 remain pending even when their Excel counterpart has been imported. Adding a
 source adapter must preserve its full candidate/options list, provenance, stage,
 missing-vote semantics and independently published totals before replacing output.

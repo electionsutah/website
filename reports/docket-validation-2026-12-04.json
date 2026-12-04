@@ -1,0 +1,44 @@
+{
+  "reviewedOn": "2026-12-04",
+  "checks": [
+    "Results contract: 8 tests and all 57 dataset loads passed; zero, write-in, stage, geography and ambiguity semantics verified.",
+    "Historical import: 24 tests passed; all 6,944 prior archive records preserved unchanged, with stable new source-record keys.",
+    "Cached historical regeneration is byte-for-byte identical. All 1,858 baseline supplemental Editor keys remain available; 325 are explicitly retained on newly archived source records.",
+    "All 774 reviewed numeric cells matched cached PDF hashes, pages and total-row positions.",
+    "Candidacy history and reviewed batches passed: stage, terminal status, evidence preservation, geography and event dates.",
+    "151 researched candidates passed source, municipal/district separation and named-status validation.",
+    "Enrichment: 31 tests passed; six manifest/application hashes and 122 production/resolved accounts reconciled.",
+    "Office, party, person and place link checks passed.",
+    "Editor save, persistence, regeneration, inheritance, clearing, geography, validation, media destination and picker checks passed.",
+    "Widget regression checks passed for structured rows, evidence popovers and batched first-portrait Override mode.",
+    "Svelte check: zero errors and zero warnings. Production build passed. git diff --check passed."
+  ],
+  "browser": {
+    "widths": [
+      320,
+      1440
+    ],
+    "verified": [
+      "no horizontal overflow",
+      "anchored evidence within viewport",
+      "visible 44px close controls",
+      "Escape focus return",
+      "field filtering",
+      "empty-portrait Override enables picker",
+      "43 destination folders",
+      "image dialog fits narrow viewport"
+    ],
+    "productionEditsSaved": false,
+    "limits": "Sampled desktop-browser QA. No screen-reader or physical-device conformance claim."
+  },
+  "prerenderedRoutes": 14804,
+  "warnings": [
+    "existing large bundle chunk warning",
+    "one short generic Council office description"
+  ],
+  "publication": {
+    "resultsCommit": "950c675",
+    "resultsPushedTo": "origin/master",
+    "subsequentWork": "Included in the docket commit; see Git history for publication status."
+  }
+}

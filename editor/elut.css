@@ -112,7 +112,7 @@ body #nc-root .repository-record .editor-field-heading>label { flex: 1 1 auto; m
 body #nc-root .repository-record input, body #nc-root .repository-record select, body #nc-root .repository-record textarea { max-width: 100%; min-width: 0; }
 body #nc-root .editor-group-heading .editor-error { margin: 0; font-size: var(--text-xs); }
 body #nc-root button { min-height: var(--size-touch-target); }
-body #nc-root .editor-source summary, body #nc-root .editor-context summary { min-height: var(--size-touch-target); padding-block: var(--space-3); }
+body #nc-root .editor-evidence > button { min-height: var(--size-touch-target); padding-block: var(--space-3); }
 body #nc-root .repository-record a { color: var(--color-blue); text-underline-offset: var(--space-0-5); }
 body #nc-root [class*='ToolbarContainer'] { box-shadow: none; border-bottom: 1px solid var(--color-rule-strong); }
 body #nc-root [class*='ControlPaneContainer']:has(.repository-record) { padding-bottom: calc(var(--size-touch-target) * 3); }
@@ -198,3 +198,8 @@ body #nc-root .editor-image>button { min-height: var(--size-touch-target); paddi
 .editor-media-tile img { width: 100%; height: 120px; object-fit: contain; }
 .editor-media-tile span { overflow-wrap: anywhere; font-size: var(--text-xs); }
 .editor-media-actions { justify-content: flex-end; }
+
+/* Popover headers are evidence controls, separate from Decap's navigation bar. */
+body #nc-root .evidence-popover header { display:flex; align-items:start; justify-content:space-between; gap:var(--space-3); padding:0; background:none; color:inherit; border:0; box-shadow:none; }
+body #nc-root .evidence-popover header button { min-width:var(--size-touch-target); min-height:var(--size-touch-target); color:var(--color-muted); background:none; font-size:var(--text-xl); }
+body #nc-root .evidence-popover header button:hover { color:var(--color-ink); background:var(--color-page); }

@@ -52,7 +52,7 @@ Calculated token contrast ratios: text/paper 13.20:1; muted/paper 6.50:1; blue/p
 
 - People expose distinct top-level and contact website/social fields under duplicate display labels. This is observed UI ambiguity; do not merge stored fields without deciding their intended meaning. Clarify labels or consolidate with an explicit data migration.
 - Resources and links still require JSON entry. Predictably harder for routine editing and recovery; a row-based list editor would reduce format knowledge and typing errors.
-- Existing provenance disclosures still use details instead of the site's evidence popover. A shared implementation for Decap and the site remains a design-system gap.
+- Source disclosures now share the site's evidence popover styles and positioning action; screen-reader testing remains outstanding.
 - Legacy editor CSS still contains hard-coded fallback styling beneath the shared theme. Consolidating those styles would reduce future override conflicts.
 - Review was sampled, not a complete audit of every collection, toolbar menu, media dialog, save failure, or status state. No screen-reader session, physical-device test, full 200% text/400% zoom pass, axe/Lighthouse scan, or measured Core Web Vitals run was performed. No installed axe/Lighthouse tooling was found, and no audit dependencies were added. Reduced-motion behavior was implemented but not emulated in this pass.
 - No user sessions were conducted. Suggested task test: locate a town, add a missed social account, find a contact field by search, recover from an invalid resource entry, and save. Observe hesitation around duplicate labels, imported/override/clear modes, and save status with keyboard and touch users.
@@ -159,3 +159,22 @@ The guarded sync now includes reviewed/newspaper candidates, place notes/profile
 and source/public municipal results. It rejects mismatched result mirrors during
 an incomplete import. Application code remains explicitly integrated rather than
 mirrored between worktrees. No research source files were edited or pushed.
+
+## Follow-up: source evidence and first portrait (2026-12-04)
+
+Imported values and raw entity context now use native evidence popovers with the
+site's shared `anchoredPopover` action and shared stylesheet rules. The Editor
+serves a transpiled copy directly from the source action, avoiding a separate
+positioning implementation. Popovers have named triggers, labelled headers,
+visible close controls and wrapping source text.
+
+A batched image-credit reset could erase Override mode when an imported portrait
+was empty, leaving Choose image disabled. Mode updates now merge after the reset;
+a regression check simulates React's queued state updates. Separate source
+appearances also retain stable IDs so Editor preparation preserves established
+keys without collisions.
+
+Browser checks covered source/context open and close, Escape focus return, field
+filtering and 320px reflow. Save, regeneration, inheritance, clearing, validation
+and image destination/selection controls passed integration checks. This remains
+a sampled review; screen-reader and physical-device testing are still outstanding.

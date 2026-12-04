@@ -18,6 +18,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 from generate_state_backfill import read_workbook, clean_office, slug, display_name, PARTY_CODES, section_for
 from result_contract import validate_contest, atomic_json
+from reviewed_document_results import reviewed_document_sources
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / '.firecrawl/normalized-results'
@@ -353,7 +354,7 @@ def main():
     parser.add_argument('--reviewed-only',action='store_true',help='Apply reviewed document results to existing normalized snapshots without network requests')
     args=parser.parse_args()
     CACHE.mkdir(parents=True,exist_ok=True)
-    reviewed=reviewed_primary_sources()
+    reviewed=[*reviewed_primary_sources(), *reviewed_document_sources()]
     if args.reviewed_only:
         reviewed_ids={row['id'] for row in reviewed}
         existing_index=json.loads((ROOT/'src/data/result-index.json').read_text())
@@ -380,7 +381,7 @@ def main():
     imported={c['source'].split('#')[0] for c in contests if not c.get('reviewedSelection')}
     partial={c['source'].split('#')[0] for c in contests if c.get('reviewedSelection')}
     pending=[dict(year=e['yearLabel'],election=e['label'],source=s['url'],status='Selected contest imported; remaining document contests pending vote extraction' if s['url'] in partial else 'Vote extraction pending; roster coverage is separate') for e in inventory['elections'] for s in e['sources'] if s['url'] not in imported]
-    atomic_json(ROOT/'reports/result-import-coverage.json',dict(datasets=index,scope='All listed options from supported adapters. Reviewed official primary selections include full candidate ballots for their named contests only. Historic PDF rosters are separate from verified vote extraction; municipal PDF adapters cover reviewed mayor/council contests only.',unpublishedContests=[dict(id=c['id'],source=c['source'],year=c['year'],electionType=c['electionType']) for c in contests if not c['votesPublished']],sourceDiscrepancies=[dict(id=c['id'],name=c['name'],source=c['source'],year=c['year'],electionType=c['electionType']) for c in contests if c.get('optionTotalsReconcile') is False or c.get('countyTotalsReconcile') is False],pendingSources=pending))
+    atomic_json(ROOT/'reports/result-import-coverage.json',dict(datasets=index,scope='All listed options from supported adapters. Reviewed official document selections include full candidate ballots for their named contests only. Historic PDF rosters are separate from verified vote extraction; municipal PDF adapters cover reviewed mayor/council contests only.',unpublishedContests=[dict(id=c['id'],source=c['source'],year=c['year'],electionType=c['electionType']) for c in contests if not c['votesPublished']],sourceDiscrepancies=[dict(id=c['id'],name=c['name'],source=c['source'],year=c['year'],electionType=c['electionType']) for c in contests if c.get('optionTotalsReconcile') is False or c.get('countyTotalsReconcile') is False or c.get('sourcePercentDiscrepancies')],pendingSources=pending))
     print(f'Normalized {len(contests)} contests, {sum(len(c["options"]) for c in contests)} listed options across {len(groups)} election/stage datasets. {sum(not c["votesPublished"] for c in contests)} contests retain unpublished votes as null.')
     for r in index:print(r)
 
