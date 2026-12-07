@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Icon from './Icon.svelte';
+  import { Icon } from '@electionsutah/design-system';
   import CountUp from './CountUp.svelte';
   import { revealVoteBar } from './lib/vote-animation';
   const formatPercent = (value: number) => `${value.toFixed(2)}%`;
@@ -10,7 +10,7 @@
   import Combobox from './Combobox.svelte';
   import ResultPartyName from './ResultPartyName.svelte';
   import { resultOfficeHref } from './lib/result-links';
-  import { color, RESULT_COLORS, type Snapshot } from './lib/results';
+  import { color, RESULT_COLORS, resultSource, type Snapshot } from './lib/results';
   import { chamberLabel, districtResults, pathBounds, resultState, type LegislativeGeometry, type Chamber } from './lib/legislative-map';
   import { UTAH_BOUNDS, lngLatBounds, maskAround, multiPolygon } from './lib/legislative-geo';
   export let data: Snapshot;
@@ -200,7 +200,7 @@
       {#if selectedShape}<div class="district-detail-heading"><p class="labs-kicker">{chamberLabel(chamber)}</p><h3>{#if districtHref}<a class="result-office-link" href={districtHref}>District {selected}</a>{:else}District {selected}{/if}</h3></div>
         {#if contest && currentResult}<p class="district-total-scope">{countyResult ? `${countyName} votes in this district` : 'Full district results'}</p><p class="district-current-leader">{resultState(contest)} <small>District-wide</small></p><div class="vote-bar" aria-hidden="true" use:revealVoteBar={currentResult}>{#each currentResult.options as option}<span style={`width:${currentResult.total ? option.votes / currentResult.total * 100 : 0}%;background:${color(option)}`}></span>{/each}</div>
           {#each currentResult.options as option}<div class="candidate-result"><span class="party-dot" style={`background:${color(option)}`}></span><div><strong><ResultPersonName name={option.name} {contest} /></strong><small><ResultPartyName name={option.party} fallback="Unaffiliated / write-in" /></small></div><b>{#if currentResult.total}<CountUp value={option.votes / currentResult.total * 100} format={formatPercent} />{:else}—{/if}<small><CountUp value={option.votes} /> votes</small></b></div>{/each}
-          <p class="votes-total"><CountUp value={currentResult.total} /> votes reported</p><div class="district-detail-actions"><button onclick={() => explore(contest.id)}>Explore full race <Icon name="arrow_forward" /></button><a href={contest.source}>Official results <Icon name="arrow_outward" /></a></div>
+          <p class="votes-total"><CountUp value={currentResult.total} /> votes reported</p><div class="district-detail-actions"><button onclick={() => explore(contest.id)}>Explore full race <Icon name="arrow_forward" /></button><a href={resultSource(contest)} target="_blank" rel="noreferrer">Official results <Icon name="arrow_outward" /><span class="sr-only"> (opens in new tab)</span></a></div>
         {:else}<p class="district-empty">No 2026 result is published for this district. Senate seats have staggered elections; this may be a seat not on this year’s ballot. No incumbent-party result is inferred.</p>{/if}
       {:else}{#if county && !choices.some(row => results.has(row.number))}<p class="district-empty">No {chamberLabel(chamber)} results are published for this county.</p>{/if}
       {/if}

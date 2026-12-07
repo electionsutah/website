@@ -1,7 +1,7 @@
 <script lang="ts">
-  import Breadcrumbs from './Breadcrumbs.svelte';
-  import Icon from './Icon.svelte';
-  import SearchField from './SearchField.svelte';
+  import { Breadcrumbs } from '@electionsutah/design-system';
+  import { Icon } from '@electionsutah/design-system';
+  import { SearchField } from '@electionsutah/design-system';
   export let id = '';
   export let navigate: (href: string) => void;
 

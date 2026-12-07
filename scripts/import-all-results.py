@@ -19,6 +19,7 @@ from concurrent.futures import ThreadPoolExecutor
 from generate_state_backfill import read_workbook, clean_office, slug, display_name, PARTY_CODES, section_for
 from result_contract import validate_contest, atomic_json
 from reviewed_document_results import reviewed_document_sources
+from certified_2026_results import apply_certifications
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / '.firecrawl/normalized-results'
@@ -259,7 +260,7 @@ def municipal_pdf_sources(use_cache):
         for source_key,url in module.SOURCES.items():
             year=int(source_key[:4])
             if year%2==0 or not url.endswith('.pdf'):continue
-            stage=source_key.split('-',1)[1]
+            stage=source_key.rsplit('-',1)[1]
             path=module.CACHE/(url.rsplit('/',1)[1] if module_name=='earlier_votes' else source_key+'.pdf')
             if not use_cache or not path.exists():
                 with urlopen(Request(url,headers={'User-Agent':'ElectionsUtahData/1.0'}),timeout=60) as response:path.write_bytes(response.read())
@@ -282,7 +283,7 @@ def existing_sources():
         data=json.loads((ROOT/'public/data'/name).read_text())
         for c in data['contests']:
             # Prefer the detailed, current snapshot over older cached API publications.
-            output.append(validate_contest(dict(c,kind='retention' if c['category']=='Judicial retention' else 'candidate' if c['category']!='Local & measures' else 'unknown',year=year,electionDate=data['electionDate'],electionType='general',official=data['official'],asOf=data['asOf'])))
+            output.append(validate_contest(dict(c,kind='retention' if c['category']=='Judicial retention' else 'candidate' if c['category']!='Local & measures' else 'unknown',year=year,electionDate=data['electionDate'],electionType='general',official=c.get('official',data['official']),asOf=data['asOf'])))
     for c in json.loads((ROOT/'src/data/municipal-results.json').read_text()):
         opts=[dict(o,id=f'{c["id"]}-{i}',party=o.get('party',''),winner=o.get('winner')) for i,o in enumerate(c['options'])]
         output.append(validate_contest(dict(c,name=c['office'],category='Local & measures',county=county_id(c['placeId'].split('/')[0].replace('-',' ').title()),city=c['municipality'],total=c['totalCandidateVotes'],options=opts,counties=[],reporting=None,electionType=c.get('electionType','general'),asOf='',official=c['official'])))
@@ -364,6 +365,9 @@ def main():
         contests=deduplicate([*workbook_sources(args.use_cache),*api_sources(args.use_cache),*municipal_pdf_sources(args.use_cache),*existing_sources(),*reviewed])
     groups=defaultdict(list)
     for c in contests:groups[(c['year'],c['electionType'])].append(c)
+    for stage in ['general', 'primary']:
+        groups[2026,stage]=apply_certifications(groups[2026,stage],stage)
+    contests=[c for items in groups.values() for c in items]
     # Validate the full run before replacing any previously good output.
     for c in contests:validate_contest(c)
     index=[]

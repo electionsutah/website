@@ -6,7 +6,7 @@ const layout=JSON.parse(readFileSync('reports/source-images/1960-general-table-j
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const labels={source_not_imported:'Linked source not yet imported',source_used:'Linked source used in candidate records',partially_imported:'Source used; known gaps remain',covered_by_existing_pipeline:'Covered by existing importer',year_mismatch:'Document year needs review'};
 const counts=Object.fromEntries(Object.keys(labels).map(k=>[k,report.elections.filter(e=>e.status===k).length]));
-const action=ts.transpileModule(readFileSync('src/lib/anchored-popover.ts','utf8').replace('export function','function'),{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.None}}).outputText;
+const action=ts.transpileModule(readFileSync(new URL(import.meta.resolve('@electionsutah/design-system/anchored-popover')),'utf8').replace('export function','function'),{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.None}}).outputText;
 const shared=readFileSync('src/app.css','utf8').split('\n').filter(line=>line.startsWith('.evidence-popover')).join('\n').replaceAll('100dvh','600px');
 const thumbnail='data:image/png;base64,'+readFileSync('reports/source-images/1960-general-table-joined-preview.png').toString('base64');
 const link=(url,label)=>`<a href="${esc(url)}">${esc(label)}</a>`;

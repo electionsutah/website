@@ -1,7 +1,7 @@
 <script lang="ts">
   import { municipalResults } from './lib/municipal-results';
-  import { anchoredPopover } from './lib/anchored-popover';
-  import Icon from './Icon.svelte';
+  import { EvidencePopover } from '@electionsutah/design-system';
+  import { Icon } from '@electionsutah/design-system';
   export let placeId = '';
   export let personId = '';
   $: contests = municipalResults.filter(c => placeId ? c.placeId === placeId : personId ? c.options.some(o => o.personId === personId) : false);
@@ -39,12 +39,11 @@
             </tbody>
             <tfoot><tr><th scope="row">{contest.kind === 'measure' ? 'Reported response votes' : 'Known candidate votes'}</th><td class="numeric">{contest.options.every(o => o.votes === null) ? '—' : contest.totalCandidateVotes.toLocaleString('en-US')}</td></tr></tfoot>
           </table>
-          <div class="evidence-popover" id={popoverId} popover="auto" use:anchoredPopover={popoverId} aria-labelledby={`${popoverId}-title`}>
-            <header><strong id={`${popoverId}-title`}>{contest.year} · {contest.municipality} · {contest.office}</strong><button popovertarget={popoverId} popovertargetaction="hide" aria-label="Close result source"><Icon name="close" /></button></header>
+          <EvidencePopover id={popoverId} title={`${contest.year} · ${contest.municipality} · ${contest.office}`} closeLabel="Close result source">
             <p>Election date: {contest.electionDate}. {contest.seats ? `${contest.seats} seat${contest.seats === 1 ? '' : 's'}.` : 'Seat count not verified.'}</p>
             {#each contest.notes as note}<p>{note}</p>{/each}
             <a href={contest.source} target="_blank" rel="noreferrer">{contest.official ? 'Official county results' : 'Unofficial newspaper returns'} <Icon name="arrow_outward" /><span class="sr-only"> (opens in new tab)</span></a>
-          </div>
+          </EvidencePopover>
         </article>
       {/each}
     </div>

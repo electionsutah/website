@@ -1,6 +1,6 @@
 import { identityKey, type Filing } from './entities';
 import { resultPerson } from './result-people';
-import { count, percent, type Contest, type Snapshot } from './results';
+import { count, percent, resultSource, resultSourceIsOfficial, type Contest, type Snapshot } from './results';
 import { reviewedCandidacies } from './reviewed-candidacies';
 
 export type CandidacyHistory = { filing: Filing; records: Filing[]; reviewId?: string };
@@ -76,8 +76,8 @@ export function candidacyEvents(history: CandidacyHistory, result?: FilingResult
     events.push({ title: stage === 'primary' ? 'Primary' : stage === 'presidential-primary' ? 'Presidential primary' : 'General Election',
       electionType: stage,
       date: matchingResult?.contest.electionDate || matchingResult?.snapshot.electionDate || row.electionDate,
-      placeIds: [], source: matchingResult?.contest.source || row.source,
-      sourceLabel: matchingResult ? ((matchingResult.contest.official ?? matchingResult.snapshot.official) ? 'Official results' : 'Unofficial results') : 'Ballot source record', summary });
+      placeIds: [], source: matchingResult ? resultSource(matchingResult.contest) : row.source,
+      sourceLabel: matchingResult ? (resultSourceIsOfficial(matchingResult.contest, matchingResult.snapshot) ? 'Official results' : 'Unofficial results') : 'Ballot source record', summary });
   }
   const terminal = [...history.records].reverse().find(row => terminalStatus(row));
   if (terminal) events.push({ title: terminalStatus(terminal)!, date: terminal.statusDate, placeIds: [], source: terminal.source,

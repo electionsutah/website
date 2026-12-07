@@ -402,6 +402,36 @@ Legacy records marked only “Filed” can show an exact general-ballot match wi
 changing their original filing status. The current-results refresh also rebuilds
 these indexed outputs so the lab and filing cards use the same saved publication.
 
+The 2026 certified general and primary PDFs are reconciled in
+`src/data/2026-certified-results.json`. Its 73 numeric contests retain every
+published candidate/response total and county cell, source PDF hash, page and
+original spelling. `scripts/certified_2026_results.py` applies this evidence after
+deduplication and on the current API refresh. Stable publication/option IDs and
+source URLs remain intact; `uncertifiedPublication` preserves the original API
+fields. Only document-covered numeric contests receive state-certified status.
+The 89 explicit single-county winner summaries supply outcomes without changing
+the authority of their API vote counts. No additional winners are inferred.
+Source popovers distinguish certified totals from winner-only evidence. The 2026
+Official badges identify official state/county publications; original API status
+flags remain unchanged in the downloaded data. Results links prefer the relevant
+certification page and retain the original publication for uncovered local races.
+
+For source review, download the two certification PDFs to
+`.firecrawl/certified-2026/{general,primary}.pdf`, then run
+`uv run --with pdfplumber python scripts/extract-2026-certifications.py`.
+It writes a proposed extraction to the cache, never production data. Compare it
+with the reviewed ledger before accepting source changes. Regenerate the audit
+with `node scripts/report-2026-certifications.mjs`; see
+`reports/2026-certified-results-review.html` for per-contest evidence.
+
+`python3 scripts/import-voter-participation.py` now imports the certified 2026
+turnout table from that ledger. The prior 2024 dataset is retained at
+`src/data/history/2024-voter-participation.json`; `--year 2024` explicitly replays
+the older importer. Registration snapshots remain separate from election-day
+turnout denominators. The historical municipal adapter also recognizes the
+source-specific 1999 Holladay-Cottonwood incorporation-primary headings and
+retains its August 3 date under the primary stage.
+
 `reports/result-import-coverage.json` records imported datasets, unpublished
 votes, inconsistent source totals and source artifacts awaiting adapters. Coverage
 is limited to each source: the 2022 baseline has 13 multi-county contests;
@@ -685,3 +715,18 @@ redirected output stays plain. Set `NO_COLOR=1` to disable styling. Interactive
 runs show a short discovery summary rather than the machine-readable JSON line;
 non-interactive runs retain JSON on stdout. Old false-blocked HTTP 200 responses
 with retained HTML are reclassified locally using the current challenge detector.
+
+### Shared design tokens and evidence components
+
+`@electionsutah/design-system` owns the shared design tokens. CSS consumers use `var(...)`; SSR, avatar, party, and chart helpers use the shared palette re-export in `src/lib/design-tokens.ts`. Edit and regenerate tokens in the design-system repository. Use its `EvidencePopover` component for source and methodology overlays so positioning, titles, and close controls remain shared.
+
+`npm run check` rejects copied color literals, duplicate evidence shells, undefined design variables, and a stale generated palette. `npm run audit:design-system` also refreshes the HTML/JSON source inventory. Literal breakpoints, data geometry, and bespoke fluid display sizes are retained for review rather than blanket-replaced.
+
+
+## Shared UI package
+
+The website consumes `@electionsutah/design-system` 0.2.0 from the versioned archive in `vendor/`. Use Node 22.12 or newer. Shared theme, fonts, and component styles are imported once in `src/app.css`; `src/lib/design-tokens.ts` re-exports the shared palette.
+
+SiteHeader, IndexCard, result layout/candidate rows, directory controls, headers, breadcrumbs, icons, and evidence popovers now come from the package. PersonAvatar, Combobox ranking, and ResultCard remain thin adapters for website-specific data and behavior. Election records, identity resolution, URLs, result calculations, and certification remain here.
+
+To update, validate and pack the design-system repository, copy the new archive into `vendor/`, run `npm install ./vendor/electionsutah-design-system-<version>.tgz`, and commit the archive with the package and lockfile changes. Run `npm run check` and `npm run build`, then review the affected UI in a browser. `node scripts/sync-design-tokens.mjs --check` now verifies use of the shared palette rather than generating a local copy.

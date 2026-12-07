@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Import the certified 2024 turnout table, extracted from page 3 of the canvass.
+"""Import certified participation, defaulting to the reviewed 2026 canvass ledger.
+
+The prior 2024 dataset is retained in src/data/history/2024-voter-participation.json.
+Use --year 2024 to explicitly replay the older extraction below.
 
 First run:
   firecrawl scrape 'https://vote.utah.gov/wp-content/uploads/2025/02/2024-General-Election-Statewide-Canvass-2.pdf' -o .firecrawl/2024-canvass.md
@@ -40,10 +43,18 @@ def parse_table(markdown, expected):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--year', type=int, choices=[2024,2026], default=2026)
     parser.add_argument('--markdown', type=Path, default=ROOT / '.firecrawl/2024-canvass.md')
     args = parser.parse_args()
     expected = json.loads((ROOT / 'src/data/voter-registration.json').read_text())['counties'].keys()
-    data = parse_table(args.markdown.read_text(), expected)
+    if args.year==2026:
+        ledger=json.loads((ROOT/'src/data/2026-certified-results.json').read_text())
+        data=next(d['turnout'] for d in ledger['documents'] if d['stage']=='general')
+        assert data['counties'].keys()==expected
+        for field in ['activeRegistered','ballotsCast']:
+            assert sum(r[field] for r in data['counties'].values())==data['state'][field]
+    else:
+        data = parse_table(args.markdown.read_text(), expected)
     (ROOT / 'src/data/voter-participation.json').write_text(json.dumps(data, indent=1) + '\n')
     print(f"Saved certified participation for {len(data['counties'])} counties; county sums match statewide totals.")
 

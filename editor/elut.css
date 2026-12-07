@@ -203,3 +203,29 @@ body #nc-root .editor-image>button { min-height: var(--size-touch-target); paddi
 body #nc-root .evidence-popover header { display:flex; align-items:start; justify-content:space-between; gap:var(--space-3); padding:0; background:none; color:inherit; border:0; box-shadow:none; }
 body #nc-root .evidence-popover header button { min-width:var(--size-touch-target); min-height:var(--size-touch-target); color:var(--color-muted); background:none; font-size:var(--text-xl); }
 body #nc-root .evidence-popover header button:hover { color:var(--color-ink); background:var(--color-page); }
+
+/* Keep schema context, save actions and collection navigation in view. */
+body.schema-page { --schema-sticky-gap: var(--space-3); --schema-content-top: calc(var(--schema-header-height, 0px) + var(--schema-toolbar-height, 0px)); }
+.schema-toolbar { position: sticky; top: var(--schema-header-height, 0px); z-index: 220; padding-block: var(--schema-sticky-gap); background: var(--color-page); }
+body.schema-page .schema-toolbar .page-heading { margin-bottom: var(--space-3); }
+body.schema-page .schema-toolbar #status { margin-bottom: 0; }
+body.schema-page #collections { position: sticky; top: var(--schema-content-top); max-height: calc(100dvh - var(--schema-content-top) - var(--space-4)); overflow-y: auto; }
+body.schema-page .schema-pane-heading { position: sticky; top: var(--schema-content-top); z-index: 200; margin: calc(-1 * var(--space-6)) calc(-1 * var(--space-6)) var(--space-6); padding: var(--space-6); background: var(--color-paper); border-bottom: 1px solid var(--color-rule-strong); }
+@media(max-width:800px) {
+  body.schema-page #collections { display: flex; overflow-x: auto; padding: 0; z-index: 210; }
+  body.schema-page #collections button { flex: 0 0 auto; }
+  body.schema-page .schema-pane-heading { top: calc(var(--schema-content-top) + var(--schema-navigation-height, var(--size-touch-target))); margin: calc(-1 * var(--space-4)) calc(-1 * var(--space-4)) var(--space-4); padding: var(--space-4); }
+  body.schema-page .schema-pane-intro { flex: 1 1 auto; }
+}
+
+/* Decap renders its native controls inside the collection's cardTop. */
+body #nc-root [data-editor-card-top] { position: sticky; top: var(--editor-header-height, 0px); z-index: 100; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-4); background: var(--color-paper); border-bottom: 1px solid var(--color-rule-strong); overflow: visible; }
+body #nc-root [data-editor-card-top]>[class*='CollectionTopRow'] { flex: 1 1 auto; }
+body #nc-root [data-editor-card-top]>[class*='CollectionControlsContainer'] { width: auto; margin: 0; gap: var(--space-2); }
+body #nc-root [data-editor-card-top]>[class*='CollectionTopDescription'] { flex-basis: 100%; margin: 0; }
+
+/* Keep the collection heading level with Decap's fixed sidebar while scrolling. */
+@media(min-width:800px) {
+  body #nc-root { --editor-collection-top: calc(var(--editor-header-height, 0px) + var(--space-7)); }
+  body #nc-root [data-editor-card-top], body #nc-root [class*='SidebarContainer'] { top: var(--editor-collection-top); }
+}

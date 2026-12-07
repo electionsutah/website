@@ -1,6 +1,6 @@
 <script lang="ts">
   import { notification, dismissNotification } from './lib/notifications';
-  import Icon from './Icon.svelte';
+  import { Icon } from '@electionsutah/design-system';
 </script>
 
 <div class="notification-region">

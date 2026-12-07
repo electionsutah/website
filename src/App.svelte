@@ -1,6 +1,7 @@
 <script lang="ts">
+  import { SiteHeader } from '@electionsutah/design-system';
   import { tick } from 'svelte';
-  import Icon from './Icon.svelte';
+  import { Icon } from '@electionsutah/design-system';
   import Notifications from './Notifications.svelte';
   import Labs from './Labs.svelte';
   import candidateYamlUrl from './data/2026-candidates.yml?url';
@@ -10,7 +11,7 @@
   import DocsViews from './DocsViews.svelte';
   import SearchPalette from './SearchPalette.svelte';
   import { isSearchShortcut } from './lib/shortcuts';
-  import SearchField from './SearchField.svelte';
+  import { SearchField } from '@electionsutah/design-system';
   import { archiveYearRange, currentDatasetUpdated, offices as officeEntities, parties as partyEntities, people as peopleEntities, totals } from './lib/entities';
   import { formatCount, formatDate } from './lib/format';
   import { browseUrl, matchesQuery, queryTokens, rankByTitle, searchText } from './lib/search';
@@ -174,19 +175,11 @@
 
 <a class="skip-link" href="#top" inert={searchOpen}>Skip to content</a>
 
-<header class="site-header" inert={searchOpen}>
-  <a class="brand" href="/" onclick={(event) => open(event, '/')}>
-    <img class="brand-logo" src="/images/logo-editorial-nav.svg" alt="Elections Utah" width="374" height="238" />
-  </a>
-  <button class="menu" aria-label="Menu" aria-expanded={menuOpen} aria-controls="main-nav" bind:this={menuButton} onclick={() => menuOpen = !menuOpen}><Icon name={menuOpen ? 'close' : 'menu'} /></button>
-  <nav id="main-nav" class:open={menuOpen} aria-label="Main navigation">
-    {#each nav as item}
-      {@const current = routeSection !== '' && routeSection === item.href.split('/')[1]}
-      <a class:active={current} aria-current={current ? 'page' : undefined} href={item.href} onclick={(event) => open(event, item.href)}>{item.label}</a>
-    {/each}
-  </nav>
-  <div class="header-actions"><button class="site-search" aria-label="Search the site" aria-haspopup="dialog" aria-keyshortcuts="Meta+K Control+K" onclick={openSearch}><span><Icon name="search" /></span> Search</button><a class="donate" href="https://venmo.com/user/todrobbins" target="_blank" rel="noreferrer">Donate <span><Icon name="arrow_outward" /></span><span class="sr-only"> (opens in new tab)</span></a></div>
-</header>
+<SiteHeader brand="Elections Utah" logo="/images/logo-editorial-nav.svg"
+  items={nav.map(item => ({ ...item, current: routeSection !== '' && routeSection === item.href.split('/')[1] }))}
+  {navigate} bind:menuOpen bind:menuButton inert={searchOpen}>
+  <svelte:fragment slot="actions"><button class="site-search" aria-label="Search the site" aria-haspopup="dialog" aria-keyshortcuts="Meta+K Control+K" onclick={openSearch}><span><Icon name="search" /></span> Search</button><a class="donate" href="https://venmo.com/user/todrobbins" target="_blank" rel="noreferrer">Donate <span><Icon name="arrow_outward" /></span><span class="sr-only"> (opens in new tab)</span></a></svelte:fragment>
+</SiteHeader>
 
 {#if searchOpen}<SearchPalette {navigate} close={closeSearch} />{/if}
 

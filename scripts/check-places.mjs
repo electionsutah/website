@@ -5,8 +5,13 @@ import { svelte } from '@sveltejs/vite-plugin-svelte';
 
 const server = await createServer({ configFile: false, plugins: [svelte()], logLevel: 'error',
   cacheDir: '.firecrawl/check-places-vite', server: { middlewareMode: true, hmr: false, ws: false } });
+const previousWindow = globalThis.window;
+const previousHistory = globalThis.history;
+globalThis.window = { location: { pathname: '/places/', search: '', hash: '' } };
+globalThis.history = { state: null, replaceState() {} };
 try {
-  const { places } = await server.ssrLoadModule('/src/lib/entities.ts');
+  const { places, peopleById, cleanOfficeName } = await server.ssrLoadModule('/src/lib/entities.ts');
+  const { formatOfficeName } = await server.ssrLoadModule('/src/lib/office-names.ts');
   const newHarmony = places.find(place => place.id === 'washington/new-harmony');
   assert(newHarmony, 'Municipalities without imported filings must remain discoverable');
   assert.equal(newHarmony.parentId, 'washington');
@@ -48,9 +53,10 @@ try {
     assert(participation.counties[county], `Missing participation: ${place.id}`);
     const { body } = render(View, { props: { section: 'places', id: place.id, navigate() {} } });
     for (const candidate of researched.filter(row => row.city === place.name && row.county === place.county && row.section === 'Municipal Offices')) {
-      const filing = place.filings.find(row => row.year === candidate.year && row.name === candidate.name && row.officeName === candidate.office);
+      const filing = place.filings.find(row => row.year === candidate.year && row.name === candidate.name && row.officeName === formatOfficeName(cleanOfficeName(candidate.office)));
       assert(filing, `Researched filing missing from place: ${place.id} / ${candidate.name}`);
-      assert(body.includes(candidate.name), `Candidate missing from rendered place: ${place.id} / ${candidate.name}`);
+      const displayName = peopleById.get(filing.personId)?.name ?? candidate.name;
+      assert(body.includes(displayName), `Candidate missing from rendered place: ${place.id} / ${displayName}`);
       assert(body.includes(`href="/people/${filing.personId}/"`), `Candidate profile link missing: ${place.id} / ${candidate.name}`);
       verifiedCandidateLinks++;
     }
@@ -65,7 +71,7 @@ try {
     }
     assert(body.includes('place-profile-title'), `Missing facts panel: ${place.id}`);
     assert(body.includes('has-photo'), `Missing hero photo: ${place.id}`);
-    assert(body.includes('2024 general election turnout'), `Missing turnout: ${place.id}`);
+    assert(body.includes(`${participation.election} turnout`), `Missing turnout: ${place.id}`);
     assert(body.includes('Registration by party'), `Missing party breakdown: ${place.id}`);
     if (place.type !== 'County') {
       assert(body.includes('Countywide context, not city turnout.'), `Unlabeled county turnout: ${place.id}`);
@@ -80,9 +86,15 @@ try {
   try {
     delete profiles[key];
     const { body } = render(View, { props: { section: 'places', id: key, navigate() {} } });
-    assert(body.includes('place-profile-title') && body.includes('Registration by party') && body.includes('2024 general election turnout'));
+    assert(body.includes('place-profile-title') && body.includes('Registration by party') && body.includes(`${participation.election} turnout`));
   } finally { profiles[key] = profile; }
   await mkdir(new URL('../tmp/place-audit/', import.meta.url), { recursive: true });
   await writeFile(new URL('../tmp/place-audit/coverage.json', import.meta.url), JSON.stringify(report, null, 2) + '\n');
   console.log(`Verified ${verifiedCandidateLinks} researched candidate names and profile links on ${report.length} rendered place pages: facts, attributed hero photos, registration, and certified participation. ${report.filter(row => row.photo === 'county fallback').length} county photo fallbacks.`);
-} finally { await server.close(); }
+} finally {
+  if (previousWindow === undefined) delete globalThis.window;
+  else globalThis.window = previousWindow;
+  if (previousHistory === undefined) delete globalThis.history;
+  else globalThis.history = previousHistory;
+  await server.close();
+}

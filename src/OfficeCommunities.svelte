@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { OfficeProfile } from './lib/entity-profiles';
-  import { anchoredPopover } from './lib/anchored-popover';
-  import Icon from './Icon.svelte';
+  import { EvidencePopover } from '@electionsutah/design-system';
+  import { Icon } from '@electionsutah/design-system';
   import DescriptionText from './DescriptionText.svelte';
   export let profile: OfficeProfile;
   export let navigate: (href: string) => void;
@@ -25,15 +25,14 @@
       {/each}
     </div>
   {/if}
-  <div class="evidence-popover" id={popoverId} popover="auto" use:anchoredPopover={popoverId} aria-labelledby={`${popoverId}-title`}>
-    <header><strong id={`${popoverId}-title`}>Jurisdiction sources &amp; coverage</strong><button popovertarget={popoverId} popovertargetaction="hide" aria-label="Close jurisdiction sources"><Icon name="close" /></button></header>
+  <EvidencePopover id={popoverId} title="Jurisdiction sources & coverage" closeLabel="Close jurisdiction sources">
     <p><DescriptionText text={profile.note} {navigate} /></p>
     <p>Current boundaries may differ from those in historical elections. Municipal lists are a geographic guide, not a complete list of neighborhoods or settlements. Boundary intersections smaller than one hectare are omitted as possible map slivers. Confirm eligibility for a particular address with the election office.</p>
     {#each profile.sources as source}<a class="coverage-source" href={source.url} target="_blank" rel="noreferrer">{source.label}<span class="sr-only"> (opens in new tab)</span></a>{/each}
-  </div>
+  </EvidencePopover>
 </section>
 <style>
-  .office-communities{padding:var(--space-6) clamp(24px,7vw,108px);margin:0;border-bottom:1px solid var(--color-rule)}
+  .office-communities{padding:var(--space-6) var(--layout-page-gutter);margin:0;border-bottom:1px solid var(--color-rule)}
   .jurisdiction-heading{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--space-3);margin:0 0 var(--space-4)}
   p{max-width:80ch;margin:var(--space-3) 0;line-height:1.6}
   .community-scope{font-weight:700}

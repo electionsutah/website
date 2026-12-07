@@ -1,3 +1,4 @@
+import { designColors } from './design-tokens';
 import placeLinkEnrichment from '../data/place-link-enrichment.json';
 import placeProfileData from '../data/place-enrichment.json';
 import placeDirectory from '../data/place-directory.json';
@@ -315,34 +316,34 @@ const partyIdForName = (name: string) => historicalPartyIds[name] ?? slug(name);
 
 function partyDetails(rawParty: string, section: string) {
   if (section === 'State Judicial' || (nonpartisanSections.has(section) && !rawParty)) {
-    return { name: 'Nonpartisan', shortName: 'Nonpartisan', color: '#55786a' };
+    return { name: 'Nonpartisan', shortName: 'Nonpartisan', color: designColors['nonpartisan'] };
   }
   const details: Record<string, { name: string; shortName: string; color: string }> = {
-    Democratic: { name: 'Utah Democratic Party', shortName: 'Democratic', color: '#2675aa' },
-    Republican: { name: 'Utah Republican Party', shortName: 'Republican', color: '#bc443d' },
-    Forward: { name: 'Forward Party of Utah', shortName: 'Forward', color: '#79629d' },
-    'Utah Forward': { name: 'Forward Party of Utah', shortName: 'Forward', color: '#79629d' },
-    'Forward Party Utah': { name: 'Forward Party of Utah', shortName: 'Forward', color: '#79629d' },
-    'Forward Party of Utah': { name: 'Forward Party of Utah', shortName: 'Forward', color: '#79629d' },
-    Constitution: { name: 'Utah Constitution Party', shortName: 'Constitution', color: '#986634' },
-    'Constitution Party': { name: 'Utah Constitution Party', shortName: 'Constitution', color: '#986634' },
-    Green: { name: 'Green Party of Utah', shortName: 'Green', color: '#407d55' },
-    'Green Party of Utah': { name: 'Green Party of Utah', shortName: 'Green', color: '#407d55' },
-    Justice: { name: 'Justice Party', shortName: 'Justice', color: '#5f5e59' },
-    'Justice Party': { name: 'Justice Party', shortName: 'Justice', color: '#5f5e59' },
-    'Natural Law': { name: 'Natural Law Party', shortName: 'Natural Law', color: '#5f5e59' },
-    'Natural Law Party': { name: 'Natural Law Party', shortName: 'Natural Law', color: '#5f5e59' },
-    Libertarian: { name: 'Utah Libertarian Party', shortName: 'Libertarian', color: '#886e13' },
-    'Independent American': { name: 'Independent American Party', shortName: 'Independent American', color: '#567860' },
-    'Independent American Party': { name: 'Independent American Party', shortName: 'Independent American', color: '#567860' },
-    'United Utah': { name: 'United Utah Party', shortName: 'United Utah', color: '#547682' },
-    'United Utah Party': { name: 'United Utah Party', shortName: 'United Utah', color: '#547682' },
-    Unaffiliated: { name: 'Unaffiliated', shortName: 'Unaffiliated', color: '#68736f' },
-    Pinecone: { name: 'Pinecone', shortName: 'Pinecone', color: '#805a37' },
-    Sagebrush: { name: 'Sagebrush', shortName: 'Sagebrush', color: '#526c56' },
-    '': { name: 'Not reported', shortName: 'Not reported', color: '#5f5e59' }
+    Democratic: { name: 'Utah Democratic Party', shortName: 'Democratic', color: designColors['democratic'] },
+    Republican: { name: 'Utah Republican Party', shortName: 'Republican', color: designColors['republican'] },
+    Forward: { name: 'Forward Party of Utah', shortName: 'Forward', color: designColors['forward'] },
+    'Utah Forward': { name: 'Forward Party of Utah', shortName: 'Forward', color: designColors['forward'] },
+    'Forward Party Utah': { name: 'Forward Party of Utah', shortName: 'Forward', color: designColors['forward'] },
+    'Forward Party of Utah': { name: 'Forward Party of Utah', shortName: 'Forward', color: designColors['forward'] },
+    Constitution: { name: 'Utah Constitution Party', shortName: 'Constitution', color: designColors['constitution'] },
+    'Constitution Party': { name: 'Utah Constitution Party', shortName: 'Constitution', color: designColors['constitution'] },
+    Green: { name: 'Green Party of Utah', shortName: 'Green', color: designColors['party-green'] },
+    'Green Party of Utah': { name: 'Green Party of Utah', shortName: 'Green', color: designColors['party-green'] },
+    Justice: { name: 'Justice Party', shortName: 'Justice', color: designColors['muted'] },
+    'Justice Party': { name: 'Justice Party', shortName: 'Justice', color: designColors['muted'] },
+    'Natural Law': { name: 'Natural Law Party', shortName: 'Natural Law', color: designColors['muted'] },
+    'Natural Law Party': { name: 'Natural Law Party', shortName: 'Natural Law', color: designColors['muted'] },
+    Libertarian: { name: 'Utah Libertarian Party', shortName: 'Libertarian', color: designColors['libertarian'] },
+    'Independent American': { name: 'Independent American Party', shortName: 'Independent American', color: designColors['independent-american'] },
+    'Independent American Party': { name: 'Independent American Party', shortName: 'Independent American', color: designColors['independent-american'] },
+    'United Utah': { name: 'United Utah Party', shortName: 'United Utah', color: designColors['united-utah'] },
+    'United Utah Party': { name: 'United Utah Party', shortName: 'United Utah', color: designColors['united-utah'] },
+    Unaffiliated: { name: 'Unaffiliated', shortName: 'Unaffiliated', color: designColors['unaffiliated'] },
+    Pinecone: { name: 'Pinecone', shortName: 'Pinecone', color: designColors['pinecone'] },
+    Sagebrush: { name: 'Sagebrush', shortName: 'Sagebrush', color: designColors['sagebrush'] },
+    '': { name: 'Not reported', shortName: 'Not reported', color: designColors['muted'] }
   };
-  return details[rawParty] ?? { name: rawParty || 'Not reported', shortName: rawParty || 'Not reported', color: '#5f5e59' };
+  return details[rawParty] ?? { name: rawParty || 'Not reported', shortName: rawParty || 'Not reported', color: designColors['muted'] };
 }
 
 function placeIds(county: string, city: string) {
@@ -661,14 +662,14 @@ const partyLogos: Record<string, string> = {
   'United Utah Party': '/party-logos/united-utah-party.png'
 };
 const recognizedParties = [
-  { name: 'Utah Constitution Party', shortName: 'Constitution', color: '#986634', website: 'https://www.constitutionpartyofutah.com/' },
-  { name: 'Utah Democratic Party', shortName: 'Democratic', color: '#2675aa', website: 'https://www.utahdemocrats.org/' },
-  { name: 'Forward Party of Utah', shortName: 'Forward', color: '#79629d', website: 'https://www.utahforwardparty.org/' },
-  { name: 'Green Party of Utah', shortName: 'Green', color: '#407d55', website: 'https://greenpartyofutah.org/' },
-  { name: 'Independent American Party', shortName: 'Independent American', color: '#567860', website: 'https://iaput.org/' },
-  { name: 'Utah Libertarian Party', shortName: 'Libertarian', color: '#886e13', website: 'https://www.libertarianutah.org/' },
-  { name: 'Peoples’ Freedom Party', shortName: 'Peoples’ Freedom', color: '#906164', website: 'https://www.instagram.com/peoplesfreedompartyut/' },
-  { name: 'Utah Republican Party', shortName: 'Republican', color: '#bc443d', website: 'https://www.utgop.org/' }
+  { name: 'Utah Constitution Party', shortName: 'Constitution', color: designColors['constitution'], website: 'https://www.constitutionpartyofutah.com/' },
+  { name: 'Utah Democratic Party', shortName: 'Democratic', color: designColors['democratic'], website: 'https://www.utahdemocrats.org/' },
+  { name: 'Forward Party of Utah', shortName: 'Forward', color: designColors['forward'], website: 'https://www.utahforwardparty.org/' },
+  { name: 'Green Party of Utah', shortName: 'Green', color: designColors['party-green'], website: 'https://greenpartyofutah.org/' },
+  { name: 'Independent American Party', shortName: 'Independent American', color: designColors['independent-american'], website: 'https://iaput.org/' },
+  { name: 'Utah Libertarian Party', shortName: 'Libertarian', color: designColors['libertarian'], website: 'https://www.libertarianutah.org/' },
+  { name: 'Peoples’ Freedom Party', shortName: 'Peoples’ Freedom', color: designColors['peoples-freedom'], website: 'https://www.instagram.com/peoplesfreedompartyut/' },
+  { name: 'Utah Republican Party', shortName: 'Republican', color: designColors['republican'], website: 'https://www.utgop.org/' }
 ];
 for (const party of recognizedParties) {
   partyMap.set(partyIdForName(party.name), { id: partyIdForName(party.name), ...party, logo: partyLogos[party.name] ?? '', recognized: true, historical: false, filings: [], years: [] });

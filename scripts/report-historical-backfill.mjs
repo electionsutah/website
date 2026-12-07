@@ -6,7 +6,7 @@ const initial = JSON.parse(readFileSync(snapshot, 'utf8'));
 const current = JSON.parse(readFileSync('reports/historical-backfill-1994-2012.json', 'utf8'));
 const validation = existsSync('reports/historical-backfill-validation.json') ? JSON.parse(readFileSync('reports/historical-backfill-validation.json','utf8')) : null;
 const escape = x => String(x ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const action = ts.transpileModule(readFileSync('src/lib/anchored-popover.ts','utf8').replace('export function','function'),{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.None}}).outputText;
+const action = ts.transpileModule(readFileSync(new URL(import.meta.resolve('@electionsutah/design-system/anchored-popover')),'utf8').replace('export function','function'),{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.None}}).outputText;
 const shared = readFileSync('src/app.css','utf8').split('\n').filter(line=>line.startsWith('.evidence-popover')).join('\n').replaceAll('100dvh', '600px');
 const total = rows => rows.reduce((n,r)=>n+r.records,0);
 const link = (url,label) => `<a href="${escape(url)}">${escape(label)}</a>`;

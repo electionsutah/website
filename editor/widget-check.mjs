@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import vm from 'node:vm';
+import { editorPopoverScript } from './popover-script.mjs';
 
 // Exercise the browser widget without a DOM or repository writes.
 let widget;
@@ -164,3 +165,9 @@ find(vacantField(), n => n.tag === 'select' && n.props['aria-label'] === 'Portra
 for (const patch of queued) Object.assign(vacantImage.state, typeof patch === 'function' ? patch(vacantImage.state) : patch);
 assert.equal(find(vacantField(), n => n.tag === 'button' && n.children.includes('Choose image'))[0].props.disabled, false, 'Batched image-credit resets do not revert Override to Clear for a first portrait');
 console.log('PASS: choosing a first portrait survives React batched mode updates');
+
+// The shared package may expose ESM, but Decap loads this route with a classic defer script.
+const popoverWindow = {};
+vm.runInNewContext(await editorPopoverScript(), { window: popoverWindow });
+assert.equal(typeof popoverWindow.elutAnchoredPopover, 'function', 'The served action must register its browser global without ESM syntax or missing re-exports');
+console.log('PASS: shared popover action loads as a classic browser script');

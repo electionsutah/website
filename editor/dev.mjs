@@ -3,11 +3,12 @@ import { spawn } from 'node:child_process';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { createServer } from 'vite';
-import ts from 'typescript';
 import { prepare, root, workspace, syncRecord, validateRecord, json } from './workspace.mjs';
 import { collectionIndex } from './entry-index.mjs';
 import { inspectSchema, saveSchema } from './schema.mjs';
 import { elutThemeCss } from './elut-theme.mjs';
+import { decapCollectionLayout } from './decap-layout.mjs';
+import { editorPopoverScript } from './popover-script.mjs';
 import { researchSource, createResearchSync } from './research-sync.mjs';
 import { mediaFolder, publicFolder, mediaActions, imageFolders, handleMedia, persistUpload, publicImage } from './media.mjs';
 
@@ -72,17 +73,16 @@ try {
       if (!['127.0.0.1', 'localhost'].includes(host)) { response.writeHead(403).end(); return; }
       const path = new URL(request.url, origin).pathname;
       if (path === '/anchored-popover.js' && request.method === 'GET') {
-        const source = await readFile(join(root, 'src/lib/anchored-popover.ts'), 'utf8');
-        const script = ts.transpileModule(source, { compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.ES2022 } }).outputText
-          .replace('export function anchoredPopover', 'function anchoredPopover');
-        response.writeHead(200, { 'Content-Type': 'text/javascript', 'Cache-Control': 'no-store' }).end(`${script}\nwindow.elutAnchoredPopover = anchoredPopover;`); return;
+        response.writeHead(200, { 'Content-Type': 'text/javascript', 'Cache-Control': 'no-store' }).end(await editorPopoverScript()); return;
       }
       if (path === '/elut-theme.css' && request.method === 'GET') {
-        response.writeHead(200, { 'Content-Type': 'text/css', 'Cache-Control': 'no-store' }).end(await elutThemeCss()); return;
+        const css = await elutThemeCss();
+        response.writeHead(200, { 'Content-Type': 'text/css', 'Cache-Control': 'no-store' }).end(css); return;
       }
       if (path === '/schema-settings.json') {
         if (request.method === 'GET') {
-          response.writeHead(200, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }).end(json(await inspectSchema(site, state))); return;
+          const schema = json(await inspectSchema(site, state));
+          response.writeHead(200, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }).end(schema); return;
         }
         if (request.method === 'POST') {
           if (![origin, `http://localhost:${port}`].includes(request.headers.origin)) { response.writeHead(403).end(); return; }
@@ -109,7 +109,8 @@ try {
         if (mediaActions.has(message.action)) {
           const operation = queue.then(() => handleMedia(root, message.action, message.params));
           queue = operation.catch(() => {});
-          response.writeHead(200, { 'Content-Type': 'application/json' }).end(json(await operation)); return;
+          const result = json(await operation);
+          response.writeHead(200, { 'Content-Type': 'application/json' }).end(result); return;
         }
         const persist = message.action === 'persistEntry';
         if (!['info', 'entriesByFolder', 'entriesByFiles', 'getEntry', 'getDeployPreview', 'persistEntry'].includes(message.action)) throw new Error('This proof of concept only edits existing records');
@@ -154,7 +155,10 @@ try {
         response.end(json({ valid: true })); return;
       }
       if (request.method !== 'GET') { response.writeHead(405).end(); return; }
-      if (path === '/media-folders.json') { response.writeHead(200, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }).end(json(await imageFolders(root))); return; }
+      if (path === '/media-folders.json') {
+        const folders = json(await imageFolders(root));
+        response.writeHead(200, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }).end(folders); return;
+      }
       if (path === '/config.json') {
         const inspected = await inspectSchema(site, state);
         for (const collection of config.collections) collection.label = inspected.collections.find(row => row.kind === collection.name).label;
@@ -178,8 +182,11 @@ try {
       if (!asset) { response.writeHead(404).end('Not found'); return; }
       const type = asset.endsWith('.js') ? 'text/javascript' : asset.endsWith('.css') ? 'text/css' : asset.endsWith('.wasm') ? 'application/wasm' : asset.endsWith('.woff2') ? 'font/woff2' : asset.endsWith('.svg') ? 'image/svg+xml' : 'text/html';
       response.setHeader('Content-Type', type);
-      response.end(await readFile(asset));
+      const content = await readFile(asset);
+      response.end(path === '/vendor/decap-cms.js' ? decapCollectionLayout(content.toString('utf8')) : content);
     } catch (error) {
+      if (response.destroyed || response.writableEnded) return;
+      if (response.headersSent) { response.destroy(); return; }
       response.writeHead(400, { 'Content-Type': 'application/json' }).end(json({ error: String(error.message ?? error) }));
     }
   });

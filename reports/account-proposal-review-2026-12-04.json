@@ -1,0 +1,2680 @@
+{
+  "reviewedOn": "2026-12-04",
+  "scope": "All 47 frozen person-account exception proposals. Cached source endorsement only; no assertion of live account availability or activity. Historical group means earlier filing year, not inactive person.",
+  "originalBatches": [
+    {
+      "path": "reports/people-enrichment-exceptions/exception-batch-01.json",
+      "sha256": "5dc061c3414ad9ecde92a94bdb9000d1468660ed371971177b3d416001acb6c5",
+      "contentHash": "d9ddd7a43f12573b1aa6d20904e2f16e22a779166eda318f160a61d63330b221"
+    },
+    {
+      "path": "reports/people-enrichment-exceptions/exception-batch-02.json",
+      "sha256": "35cce204ee6749f73b48232af26b546822e4fde7f3deff9d0281113d92f95921",
+      "contentHash": "cc062bddcfe8e340a712ffd2f0df9569ed581f8c361d21961c52e8850817d8d4"
+    },
+    {
+      "path": "reports/people-enrichment-exceptions/exception-batch-03.json",
+      "sha256": "5e727edfc02e3553ff68f570c73032af0f6465e2c7f2217c649d284e48ec1e60",
+      "contentHash": "8a5d667622f304b1fccb50a3c1f6b20811dc6efa91029410b253540e0fd7f8f9"
+    }
+  ],
+  "counts": {
+    "recommend_for_approval": 31,
+    "hold": 14,
+    "exclude": 2
+  },
+  "networkRequests": 0,
+  "productionChanges": 0,
+  "proposals": [
+    {
+      "personId": "sara-snow",
+      "name": "Sara Snow",
+      "platform": "facebook",
+      "url": "https://facebook.com/SaraForUtah",
+      "entityId": "sara-snow",
+      "sourceUrl": "https://saraforutah.com/",
+      "anchorText": "Facebook Social Link",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": false,
+        "matchedOfficeTerms": [
+          []
+        ],
+        "excerpt": "Sara For Utah Sara For Utah WHO ARE YOU VOTING FOR Sara For Utah WHO ARE YOU VOTING FOR More Sara For Utah WHO ARE YOU VOTING FOR Sara For Utah WHO ARE YOU VOTING FOR Help Me Fight for Utah\u2019s Future CLICK HERE TO DONATE I'm Sara Snow and I'm running for Utah HD29 I believe most Utahns are not interested in partisan fights or politics. They want res"
+      },
+      "fetchedAt": "2026-11-10T19:40:39.280453+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "89e3d2dc526f",
+      "triageId": "f6f4eb5ddab0",
+      "category": "current_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Review source context, redirects and account ownership.",
+      "latestFilingYear": 2026,
+      "historical": false,
+      "entityUrl": "https://www.electionsutah.org/people/sara-snow/",
+      "offices": [
+        "State House District 29"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-01",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary campaign page names Sara Snow and Utah HD29; matching account links appear on that page.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/0ebca75ced59c74644ffa42d33c6c84cc4841104160ed26d717afbad66a0eb25.json",
+        "body": ".firecrawl/enrichment/cache/f9461f13f935271c2fc6576a832096c5bece325391e32f71b57ef5a5278beaa4.html",
+        "sha256": "f9461f13f935271c2fc6576a832096c5bece325391e32f71b57ef5a5278beaa4",
+        "finalUrl": "https://saraforutah.com/",
+        "fetchedAt": "2026-11-10T19:40:39.280453+00:00",
+        "matchingAnchors": [
+          "https://www.facebook.com/SaraForUtah"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "I'm Sara Snow and I'm running for Utah HD29 I believe most Utahns are not interested in partisan fights"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "sara-snow",
+      "name": "Sara Snow",
+      "platform": "instagram",
+      "url": "https://instagram.com/saraforutah",
+      "entityId": "sara-snow",
+      "sourceUrl": "https://saraforutah.com/",
+      "anchorText": "Instagram Social Link",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": false,
+        "matchedOfficeTerms": [
+          []
+        ],
+        "excerpt": "Sara For Utah Sara For Utah WHO ARE YOU VOTING FOR Sara For Utah WHO ARE YOU VOTING FOR More Sara For Utah WHO ARE YOU VOTING FOR Sara For Utah WHO ARE YOU VOTING FOR Help Me Fight for Utah\u2019s Future CLICK HERE TO DONATE I'm Sara Snow and I'm running for Utah HD29 I believe most Utahns are not interested in partisan fights or politics. They want res"
+      },
+      "fetchedAt": "2026-11-10T19:40:39.280453+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "78d3abb8532d",
+      "triageId": "46eef04d7752",
+      "category": "current_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Review source context, redirects and account ownership.",
+      "latestFilingYear": 2026,
+      "historical": false,
+      "entityUrl": "https://www.electionsutah.org/people/sara-snow/",
+      "offices": [
+        "State House District 29"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-01",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary campaign page names Sara Snow and Utah HD29; matching account links appear on that page.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/0ebca75ced59c74644ffa42d33c6c84cc4841104160ed26d717afbad66a0eb25.json",
+        "body": ".firecrawl/enrichment/cache/f9461f13f935271c2fc6576a832096c5bece325391e32f71b57ef5a5278beaa4.html",
+        "sha256": "f9461f13f935271c2fc6576a832096c5bece325391e32f71b57ef5a5278beaa4",
+        "finalUrl": "https://saraforutah.com/",
+        "fetchedAt": "2026-11-10T19:40:39.280453+00:00",
+        "matchingAnchors": [
+          "https://www.instagram.com/saraforutah/"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "I'm Sara Snow and I'm running for Utah HD29 I believe most Utahns are not interested in partisan fights"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "sara-snow",
+      "name": "Sara Snow",
+      "platform": "x",
+      "url": "https://x.com/saraforutah",
+      "entityId": "sara-snow",
+      "sourceUrl": "https://saraforutah.com/",
+      "anchorText": "X",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": false,
+        "matchedOfficeTerms": [
+          []
+        ],
+        "excerpt": "Sara For Utah Sara For Utah WHO ARE YOU VOTING FOR Sara For Utah WHO ARE YOU VOTING FOR More Sara For Utah WHO ARE YOU VOTING FOR Sara For Utah WHO ARE YOU VOTING FOR Help Me Fight for Utah\u2019s Future CLICK HERE TO DONATE I'm Sara Snow and I'm running for Utah HD29 I believe most Utahns are not interested in partisan fights or politics. They want res"
+      },
+      "fetchedAt": "2026-11-10T19:40:39.280453+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "be4afb0c4a97",
+      "triageId": "6234822177a7",
+      "category": "current_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Review source context, redirects and account ownership.",
+      "latestFilingYear": 2026,
+      "historical": false,
+      "entityUrl": "https://www.electionsutah.org/people/sara-snow/",
+      "offices": [
+        "State House District 29"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-01",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary campaign page names Sara Snow and Utah HD29; matching account links appear on that page.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/0ebca75ced59c74644ffa42d33c6c84cc4841104160ed26d717afbad66a0eb25.json",
+        "body": ".firecrawl/enrichment/cache/f9461f13f935271c2fc6576a832096c5bece325391e32f71b57ef5a5278beaa4.html",
+        "sha256": "f9461f13f935271c2fc6576a832096c5bece325391e32f71b57ef5a5278beaa4",
+        "finalUrl": "https://saraforutah.com/",
+        "fetchedAt": "2026-11-10T19:40:39.280453+00:00",
+        "matchingAnchors": [
+          "https://www.x.com/saraforutah"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "I'm Sara Snow and I'm running for Utah HD29 I believe most Utahns are not interested in partisan fights"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "stephen-l-whyte",
+      "name": "Stephen L. Whyte",
+      "platform": "facebook",
+      "url": "https://facebook.com/profile.php?id=100074002696040",
+      "entityId": "stephen-l-whyte",
+      "sourceUrl": "https://votestephenwhyte.com/",
+      "anchorText": "Facebook",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": false,
+        "matchedOfficeTerms": [
+          []
+        ],
+        "excerpt": " Stephen Whyte 0 Skip to Content About Working For You Issues Team Work Newsletter Media Volunteer Contact DONATE Open Menu Close Menu About Working For You Issues Team Work Newsletter Media Volunteer Contact DONATE Open Menu Close Menu About Working For You Issues Team Work Newsletter Media Volunteer Contact DONATE A CONSERVATIVE, PRINCIPLED LEADE"
+      },
+      "fetchedAt": "2026-11-10T19:40:44.834596+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "4f5583c7f660",
+      "triageId": "3d6d58152c49",
+      "category": "current_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Review source context, redirects and account ownership.",
+      "latestFilingYear": 2026,
+      "historical": false,
+      "entityUrl": "https://www.electionsutah.org/people/stephen-l-whyte/",
+      "offices": [
+        "State House District 63"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-01",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "hold",
+      "reviewReason": "Page names Stephen Whyte and calls him a representative, but the reviewed homepage lacks district context. Corroborate HD63 before approval.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/a0c643611efb82b08b1f36e3c3cd4946920435274ec3221610028bffd89576f7.json",
+        "body": ".firecrawl/enrichment/cache/67dce04f990435978fd93df36bbc9c60391ab0de7993d58c37e520c22fcf03e6.html",
+        "sha256": "67dce04f990435978fd93df36bbc9c60391ab0de7993d58c37e520c22fcf03e6",
+        "finalUrl": "https://votestephenwhyte.com/",
+        "fetchedAt": "2026-11-10T19:40:44.834596+00:00",
+        "matchingAnchors": [
+          "https://www.facebook.com/profile.php?id=100074002696040"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          " I\u2019m Running My Priorities As your representative, my priorities are to: Defend the divinely inspired Constitution Listen to your concerns Understand the issue"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "stephen-l-whyte",
+      "name": "Stephen L. Whyte",
+      "platform": "instagram",
+      "url": "https://instagram.com/stephenlwhyte",
+      "entityId": "stephen-l-whyte",
+      "sourceUrl": "https://votestephenwhyte.com/",
+      "anchorText": "Instagram",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": false,
+        "matchedOfficeTerms": [
+          []
+        ],
+        "excerpt": " Stephen Whyte 0 Skip to Content About Working For You Issues Team Work Newsletter Media Volunteer Contact DONATE Open Menu Close Menu About Working For You Issues Team Work Newsletter Media Volunteer Contact DONATE Open Menu Close Menu About Working For You Issues Team Work Newsletter Media Volunteer Contact DONATE A CONSERVATIVE, PRINCIPLED LEADE"
+      },
+      "fetchedAt": "2026-11-10T19:40:44.834596+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "2bcb7efe4eb8",
+      "triageId": "5a4081e1cd7b",
+      "category": "current_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Review source context, redirects and account ownership.",
+      "latestFilingYear": 2026,
+      "historical": false,
+      "entityUrl": "https://www.electionsutah.org/people/stephen-l-whyte/",
+      "offices": [
+        "State House District 63"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-01",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "hold",
+      "reviewReason": "Page names Stephen Whyte and calls him a representative, but the reviewed homepage lacks district context. Corroborate HD63 before approval.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/a0c643611efb82b08b1f36e3c3cd4946920435274ec3221610028bffd89576f7.json",
+        "body": ".firecrawl/enrichment/cache/67dce04f990435978fd93df36bbc9c60391ab0de7993d58c37e520c22fcf03e6.html",
+        "sha256": "67dce04f990435978fd93df36bbc9c60391ab0de7993d58c37e520c22fcf03e6",
+        "finalUrl": "https://votestephenwhyte.com/",
+        "fetchedAt": "2026-11-10T19:40:44.834596+00:00",
+        "matchingAnchors": [
+          "https://www.instagram.com/stephenlwhyte/"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          " I\u2019m Running My Priorities As your representative, my priorities are to: Defend the divinely inspired Constitution Listen to your concerns Understand the issue"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "stephen-l-whyte",
+      "name": "Stephen L. Whyte",
+      "platform": "youtube",
+      "url": "https://youtube.com/@repwhyte796",
+      "entityId": "stephen-l-whyte",
+      "sourceUrl": "https://votestephenwhyte.com/",
+      "anchorText": "YouTube",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": false,
+        "matchedOfficeTerms": [
+          []
+        ],
+        "excerpt": " Stephen Whyte 0 Skip to Content About Working For You Issues Team Work Newsletter Media Volunteer Contact DONATE Open Menu Close Menu About Working For You Issues Team Work Newsletter Media Volunteer Contact DONATE Open Menu Close Menu About Working For You Issues Team Work Newsletter Media Volunteer Contact DONATE A CONSERVATIVE, PRINCIPLED LEADE"
+      },
+      "fetchedAt": "2026-11-10T19:40:44.834596+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "a24d68e3e173",
+      "triageId": "a6e35d9073ca",
+      "category": "current_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Review source context, redirects and account ownership.",
+      "latestFilingYear": 2026,
+      "historical": false,
+      "entityUrl": "https://www.electionsutah.org/people/stephen-l-whyte/",
+      "offices": [
+        "State House District 63"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-01",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "hold",
+      "reviewReason": "Page names Stephen Whyte and calls him a representative, but the reviewed homepage lacks district context. Corroborate HD63 before approval.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/a0c643611efb82b08b1f36e3c3cd4946920435274ec3221610028bffd89576f7.json",
+        "body": ".firecrawl/enrichment/cache/67dce04f990435978fd93df36bbc9c60391ab0de7993d58c37e520c22fcf03e6.html",
+        "sha256": "67dce04f990435978fd93df36bbc9c60391ab0de7993d58c37e520c22fcf03e6",
+        "finalUrl": "https://votestephenwhyte.com/",
+        "fetchedAt": "2026-11-10T19:40:44.834596+00:00",
+        "matchingAnchors": [
+          "https://www.youtube.com/@repwhyte796"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          " I\u2019m Running My Priorities As your representative, my priorities are to: Defend the divinely inspired Constitution Listen to your concerns Understand the issue"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "stephen-l-whyte",
+      "name": "Stephen L. Whyte",
+      "platform": "x",
+      "url": "https://x.com/RepWhyte",
+      "entityId": "stephen-l-whyte",
+      "sourceUrl": "https://votestephenwhyte.com/",
+      "anchorText": "X",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": false,
+        "matchedOfficeTerms": [
+          []
+        ],
+        "excerpt": " Stephen Whyte 0 Skip to Content About Working For You Issues Team Work Newsletter Media Volunteer Contact DONATE Open Menu Close Menu About Working For You Issues Team Work Newsletter Media Volunteer Contact DONATE Open Menu Close Menu About Working For You Issues Team Work Newsletter Media Volunteer Contact DONATE A CONSERVATIVE, PRINCIPLED LEADE"
+      },
+      "fetchedAt": "2026-11-10T19:40:44.834596+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "59892a11dc0e",
+      "triageId": "ccd4ba3fb8d0",
+      "category": "current_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Review source context, redirects and account ownership.",
+      "latestFilingYear": 2026,
+      "historical": false,
+      "entityUrl": "https://www.electionsutah.org/people/stephen-l-whyte/",
+      "offices": [
+        "State House District 63"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-01",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "hold",
+      "reviewReason": "Page names Stephen Whyte and calls him a representative, but the reviewed homepage lacks district context. Corroborate HD63 before approval.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/a0c643611efb82b08b1f36e3c3cd4946920435274ec3221610028bffd89576f7.json",
+        "body": ".firecrawl/enrichment/cache/67dce04f990435978fd93df36bbc9c60391ab0de7993d58c37e520c22fcf03e6.html",
+        "sha256": "67dce04f990435978fd93df36bbc9c60391ab0de7993d58c37e520c22fcf03e6",
+        "finalUrl": "https://votestephenwhyte.com/",
+        "fetchedAt": "2026-11-10T19:40:44.834596+00:00",
+        "matchingAnchors": [
+          "https://x.com/RepWhyte"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          " I\u2019m Running My Priorities As your representative, my priorities are to: Defend the divinely inspired Constitution Listen to your concerns Understand the issue"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "stephen-otterstrom",
+      "name": "Stephen Otterstrom",
+      "platform": "instagram",
+      "url": "https://instagram.com/stephenforslc",
+      "entityId": "stephen-otterstrom",
+      "sourceUrl": "https://www.stephenforslc.com/",
+      "anchorText": "Instagram",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": false,
+        "matchedOfficeTerms": [
+          [],
+          []
+        ],
+        "excerpt": " Stephen Otterstrom for SLC Sign In My Account Espa\u00f1ol Platform Endorsements Voting Information Contact Donate Back P\u00e1gina Principal Plataforma Legislaci\u00f3n propuesta Endosos Contacto Back Legislation My Platform Sign In My Account Espa\u00f1ol P\u00e1gina Principal Plataforma Legislaci\u00f3n propuesta Endosos Contacto Platform Legislation My Platform Endorsement"
+      },
+      "fetchedAt": "2026-11-10T19:40:45.083359+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "7cb4e453e65d",
+      "triageId": "e2661feb69b5",
+      "category": "current_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Review source context, redirects and account ownership.",
+      "latestFilingYear": 2026,
+      "historical": false,
+      "entityUrl": "https://www.electionsutah.org/people/stephen-otterstrom/",
+      "offices": [
+        "State House District 21",
+        "STATE HOUSE DISTRICT 21 (DEM)"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-01",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "hold",
+      "reviewReason": "Page names Stephen Otterstrom and SLC but the reviewed homepage does not establish House District 21. Corroborate office and identity before approval.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/566ef2669363fb3769d9619f3a2db94c049df0b22ef448f06168a1eff1e857d4.json",
+        "body": ".firecrawl/enrichment/cache/682427b6b224063afe5ab2544ba51710150a2cd5d8d6928ef21a6745b93aa478.html",
+        "sha256": "682427b6b224063afe5ab2544ba51710150a2cd5d8d6928ef21a6745b93aa478",
+        "finalUrl": "https://www.stephenforslc.com/",
+        "fetchedAt": "2026-11-10T19:40:45.083359+00:00",
+        "matchingAnchors": [
+          "http://instagram.com/stephenforslc"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "vote-by-mail Support independent redistricting Repeal anti-first amendment bills Oppose state preemption Please contact me with any questions or ideas En"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "stephen-otterstrom",
+      "name": "Stephen Otterstrom",
+      "platform": "facebook",
+      "url": "https://facebook.com/stephenforslc",
+      "entityId": "stephen-otterstrom",
+      "sourceUrl": "https://www.stephenforslc.com/",
+      "anchorText": "Facebook",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": false,
+        "matchedOfficeTerms": [
+          [],
+          []
+        ],
+        "excerpt": " Stephen Otterstrom for SLC Sign In My Account Espa\u00f1ol Platform Endorsements Voting Information Contact Donate Back P\u00e1gina Principal Plataforma Legislaci\u00f3n propuesta Endosos Contacto Back Legislation My Platform Sign In My Account Espa\u00f1ol P\u00e1gina Principal Plataforma Legislaci\u00f3n propuesta Endosos Contacto Platform Legislation My Platform Endorsement"
+      },
+      "fetchedAt": "2026-11-10T19:40:45.083359+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "b63faec003af",
+      "triageId": "37e8cfe6825e",
+      "category": "current_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Review source context, redirects and account ownership.",
+      "latestFilingYear": 2026,
+      "historical": false,
+      "entityUrl": "https://www.electionsutah.org/people/stephen-otterstrom/",
+      "offices": [
+        "State House District 21",
+        "STATE HOUSE DISTRICT 21 (DEM)"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-01",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "hold",
+      "reviewReason": "Page names Stephen Otterstrom and SLC but the reviewed homepage does not establish House District 21. Corroborate office and identity before approval.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/566ef2669363fb3769d9619f3a2db94c049df0b22ef448f06168a1eff1e857d4.json",
+        "body": ".firecrawl/enrichment/cache/682427b6b224063afe5ab2544ba51710150a2cd5d8d6928ef21a6745b93aa478.html",
+        "sha256": "682427b6b224063afe5ab2544ba51710150a2cd5d8d6928ef21a6745b93aa478",
+        "finalUrl": "https://www.stephenforslc.com/",
+        "fetchedAt": "2026-11-10T19:40:45.083359+00:00",
+        "matchingAnchors": [
+          "http://facebook.com/stephenforslc"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "vote-by-mail Support independent redistricting Repeal anti-first amendment bills Oppose state preemption Please contact me with any questions or ideas En"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "travis-hysell",
+      "name": "Travis Hysell",
+      "platform": "youtube",
+      "url": "https://youtube.com/@travishysell1069",
+      "entityId": "travis-hysell",
+      "sourceUrl": "https://www.votehysell.com/",
+      "anchorText": "TikTok",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "55",
+            "house"
+          ]
+        ],
+        "excerpt": " Travis Hysell \u2013 HOUSE DISTRICT 55 Skip to content Travis Hysell HOUSE DISTRICT 55 Menu About Me Access to Quality Health Care Affordable Housing & Cost of Living Common Decency in Politics Frontpage Good Jobs for Working Families Strong Public Schools Building a better Utah TOGETHER Construction Worker \u2022 Volunteer \u2022 Dad I\u2019m running because every U"
+      },
+      "fetchedAt": "2026-11-10T19:40:47.332073+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "c49e8ca06496",
+      "triageId": "fd88ea84ba7c",
+      "category": "current_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Review source context, redirects and account ownership. Anchor is mislabeled TikTok; destination is YouTube.",
+      "latestFilingYear": 2026,
+      "historical": false,
+      "entityUrl": "https://www.electionsutah.org/people/travis-hysell/",
+      "offices": [
+        "State House District 55"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-01",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "hold",
+      "reviewReason": "Campaign page identity and House District 55 match, but the anchor says TikTok while the destination is YouTube. Independently corroborate destination ownership.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/5408f2acde7f70d170fca562e133766a5b199274a561fa84b851363ef20d5f5b.json",
+        "body": ".firecrawl/enrichment/cache/102784d38bb89371c7edaa1c79377f15d9b0876a5abd70ce01f5e6d2e6cfc09d.html",
+        "sha256": "102784d38bb89371c7edaa1c79377f15d9b0876a5abd70ce01f5e6d2e6cfc09d",
+        "finalUrl": "https://www.votehysell.com/",
+        "fetchedAt": "2026-11-10T19:40:47.332073+00:00",
+        "matchingAnchors": [
+          "https://www.youtube.com/@travishysell1069"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "Travis Hysell \u2013 HOUSE DISTRICT 55 Skip to content Travis Hysell HOUSE DISTRICT 55 Menu About Me Access to Quality Health Care Affordable Hou",
+          ", and the dignity of knowing their representative is working for them. MEET TRAVIS VOLUNTEER / DONATE MEET TRAVIS About Me I wasn\u2019t born into politics. I grew ",
+          "he entire hive. That\u2019s the kind of representative I want to be. MY PrIORITIES Affordable Housing & Cost of Living Access to Quality Health Care Strong Public S"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "walt-brooks",
+      "name": "Walt Brooks",
+      "platform": "facebook",
+      "url": "https://facebook.com/Walt-Brooks-for-State-Rep-75-1677413619164925",
+      "entityId": "walt-brooks",
+      "sourceUrl": "https://waltbrooks.com/",
+      "anchorText": "",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": false,
+        "matchedOfficeTerms": [
+          []
+        ],
+        "excerpt": " Walt Brooks for State Representative Home About Walt News Previous Newsletters On the Issues Photo Gallery Contact Thank you for the opportunity to serve as your representative. Over the past five terms, I'm proud that we've been able to pass legislation protecting the unborn, reducing regulations, securing 2nd Amendment rights, increasing transpa"
+      },
+      "fetchedAt": "2026-11-10T19:40:48.727568+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "eaec44ff5911",
+      "triageId": "21f116dacfc3",
+      "category": "current_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Review source context, redirects and account ownership.",
+      "latestFilingYear": 2026,
+      "historical": false,
+      "entityUrl": "https://www.electionsutah.org/people/walt-brooks/",
+      "offices": [
+        "State House District 75"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-01",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary page names Walt Brooks, describes his service as a state representative and publishes his legislative contact; linked account names State Rep 75.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/5b98218dce02b1d68ffc5efdea3eaa3452b9f15da8e6dba2b6ab75a948c7327c.json",
+        "body": ".firecrawl/enrichment/cache/ea9198a44394d17a3f83461e1624e382e7264ae6b3491e65906e2476241953ee.html",
+        "sha256": "ea9198a44394d17a3f83461e1624e382e7264ae6b3491e65906e2476241953ee",
+        "finalUrl": "https://waltbrooks.com/",
+        "fetchedAt": "2026-11-10T19:40:48.727568+00:00",
+        "matchingAnchors": [
+          "https://www.facebook.com/Walt-Brooks-for-State-Rep-75-1677413619164925/"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "Walt Brooks for State Representative Home About Walt News Previous Newsletters On the Issues Photo Gallery Contact Thank you for the opportunity t",
+          "o serve as your representative. Over the past five terms, I'm proud that we've been able to pass legislation protecting the unborn, reducing"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "gay-lynn-bennion",
+      "name": "Gay Lynn Bennion",
+      "platform": "instagram",
+      "url": "https://instagram.com/electgaylynnhd41",
+      "entityId": "gay-lynn-bennion",
+      "sourceUrl": "https://www.gaylynnbennion.co/",
+      "anchorText": "Instagram",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "cottonwood",
+            "heights",
+            "mayor"
+          ]
+        ],
+        "excerpt": " Gay Lynn Bennion for Cottonwood Heights | Vote for Responsible Leadership Today 0 Skip to Content About Endorsements Contact Issues Donate Open Menu Close Menu About Endorsements Contact Issues Donate Open Menu Close Menu About Endorsements Contact Issues Donate Hi, it\u2019s Gay Lynn. For the past five years, I\u2019ve proudly represented Cottonwood Height"
+      },
+      "fetchedAt": "2026-11-10T19:40:50.170393+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "a39ed61fa44d",
+      "triageId": "64ec2fcc6b33",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2025,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/gay-lynn-bennion/",
+      "offices": [
+        "Cottonwood Heights Mayor"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary page names Gay Lynn Bennion, her five years in the legislature and Cottonwood Heights mayoral campaign. HD41 handles are retained as distinct historical campaign accounts.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/ce3ab3d84e7c084754c59547296b9438cb18584554e74d1b9ecb08cf1d7c9d37.json",
+        "body": ".firecrawl/enrichment/cache/2c174c4befee0e5498145ce32c7916a02174e5c233321f0ccc404a48ee411390.html",
+        "sha256": "2c174c4befee0e5498145ce32c7916a02174e5c233321f0ccc404a48ee411390",
+        "finalUrl": "https://www.gaylynnbennion.co/",
+        "fetchedAt": "2026-11-10T19:40:50.170393+00:00",
+        "matchingAnchors": [
+          "https://www.instagram.com/electgaylynnhd41/?hl=en"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "ights! As your legislative elected representative, I have focused on our community needs and learned first-hand from our state legislature and our residents\u2019 p",
+          "ttonwood Heights. I am running for Mayor of Cottonwood Heights! Let\u2019s bring stronger representation of common values , greater transparency , and a so",
+          "mmunity. While the work of a state representative is both important and rewarding, I believe the needs of Cottonwood Heights call for a mayor with experience, "
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "gay-lynn-bennion",
+      "name": "Gay Lynn Bennion",
+      "platform": "facebook",
+      "url": "https://facebook.com/GayLynnHD41",
+      "entityId": "gay-lynn-bennion",
+      "sourceUrl": "https://www.gaylynnbennion.co/",
+      "anchorText": "Facebook",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "cottonwood",
+            "heights",
+            "mayor"
+          ]
+        ],
+        "excerpt": " Gay Lynn Bennion for Cottonwood Heights | Vote for Responsible Leadership Today 0 Skip to Content About Endorsements Contact Issues Donate Open Menu Close Menu About Endorsements Contact Issues Donate Open Menu Close Menu About Endorsements Contact Issues Donate Hi, it\u2019s Gay Lynn. For the past five years, I\u2019ve proudly represented Cottonwood Height"
+      },
+      "fetchedAt": "2026-11-10T19:40:50.170393+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "f406fec23a0e",
+      "triageId": "fdbb6f324254",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2025,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/gay-lynn-bennion/",
+      "offices": [
+        "Cottonwood Heights Mayor"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary page names Gay Lynn Bennion, her five years in the legislature and Cottonwood Heights mayoral campaign. HD41 handles are retained as distinct historical campaign accounts.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/ce3ab3d84e7c084754c59547296b9438cb18584554e74d1b9ecb08cf1d7c9d37.json",
+        "body": ".firecrawl/enrichment/cache/2c174c4befee0e5498145ce32c7916a02174e5c233321f0ccc404a48ee411390.html",
+        "sha256": "2c174c4befee0e5498145ce32c7916a02174e5c233321f0ccc404a48ee411390",
+        "finalUrl": "https://www.gaylynnbennion.co/",
+        "fetchedAt": "2026-11-10T19:40:50.170393+00:00",
+        "matchingAnchors": [
+          "https://www.facebook.com/GayLynnHD41/"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "ights! As your legislative elected representative, I have focused on our community needs and learned first-hand from our state legislature and our residents\u2019 p",
+          "ttonwood Heights. I am running for Mayor of Cottonwood Heights! Let\u2019s bring stronger representation of common values , greater transparency , and a so",
+          "mmunity. While the work of a state representative is both important and rewarding, I believe the needs of Cottonwood Heights call for a mayor with experience, "
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "brad-r-wilson",
+      "name": "Brad R. Wilson",
+      "platform": "facebook",
+      "url": "https://facebook.com/electbradwilson",
+      "entityId": "brad-r-wilson",
+      "sourceUrl": "https://electbradwilson.com/",
+      "anchorText": "JSON-LD sameAs Brad Wilson for U.S. Senate",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "senate"
+          ]
+        ],
+        "excerpt": " Brad Wilson for U.S. Senate Home Meet Brad Brad\u2019s Values News Events Endorsements Volunteer Home Meet Brad Brad\u2019s Values News Events Endorsements Volunteer Donate Volunteer Facebook X Instagram YouTube Tested. Trusted. Utah Conservative. \u201cOur nation is at a crossroads. Our freedoms are under attack and we need a conservative fighter with the guts "
+      },
+      "fetchedAt": "2026-11-10T19:40:51.950019+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "e5fb01a4b8be",
+      "triageId": "749ad5e22952",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2024,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/brad-r-wilson/",
+      "offices": [
+        "U.S. Senate"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary campaign page names Brad Wilson for U.S. Senate; navigation and sameAs links support distinct campaign handles. No inference that the two X handles are interchangeable.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/2ac472e770fb62aab7e75accdffe1e92af0ae5cd01a913c490f1b23621b0aa2c.json",
+        "body": ".firecrawl/enrichment/cache/9752ca80a2444cb65456559fe9f3b00be024a6f85a5bb7fc38af76b553827bd8.html",
+        "sha256": "9752ca80a2444cb65456559fe9f3b00be024a6f85a5bb7fc38af76b553827bd8",
+        "finalUrl": "https://electbradwilson.com/",
+        "fetchedAt": "2026-11-10T19:40:51.950019+00:00",
+        "matchingAnchors": [
+          "https://www.facebook.com/electbradwilson/"
+        ],
+        "matchingSameAs": [
+          "https://www.facebook.com/electbradwilson/"
+        ],
+        "context": [
+          "Brad Wilson for U.S. Senate Home Meet Brad Brad\u2019s Values News Events Endorsements Volunteer Home Meet Brad Brad\u2019s Values News Events Endo",
+          "mber from the Brad Wilson FOR U.S. SENATE. Msg frequency varies. Msg & data rates may apply. Text HELP to 95908 for support or e-mail [email protected]",
+          "ormer Speaker of the Utah House of Representatives. He is running for the U.S. Senate in 2024. Wilson is a strong conservative with a proven record of results."
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "brad-r-wilson",
+      "name": "Brad R. Wilson",
+      "platform": "x",
+      "url": "https://x.com/bradwilsonut",
+      "entityId": "brad-r-wilson",
+      "sourceUrl": "https://electbradwilson.com/",
+      "anchorText": "X",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "senate"
+          ]
+        ],
+        "excerpt": " Brad Wilson for U.S. Senate Home Meet Brad Brad\u2019s Values News Events Endorsements Volunteer Home Meet Brad Brad\u2019s Values News Events Endorsements Volunteer Donate Volunteer Facebook X Instagram YouTube Tested. Trusted. Utah Conservative. \u201cOur nation is at a crossroads. Our freedoms are under attack and we need a conservative fighter with the guts "
+      },
+      "fetchedAt": "2026-11-10T19:40:51.950019+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "8f8abd7d60d2",
+      "triageId": "7ca4a2fcf6c8",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2024,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/brad-r-wilson/",
+      "offices": [
+        "U.S. Senate"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary campaign page names Brad Wilson for U.S. Senate; navigation and sameAs links support distinct campaign handles. No inference that the two X handles are interchangeable.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/2ac472e770fb62aab7e75accdffe1e92af0ae5cd01a913c490f1b23621b0aa2c.json",
+        "body": ".firecrawl/enrichment/cache/9752ca80a2444cb65456559fe9f3b00be024a6f85a5bb7fc38af76b553827bd8.html",
+        "sha256": "9752ca80a2444cb65456559fe9f3b00be024a6f85a5bb7fc38af76b553827bd8",
+        "finalUrl": "https://electbradwilson.com/",
+        "fetchedAt": "2026-11-10T19:40:51.950019+00:00",
+        "matchingAnchors": [
+          "https://twitter.com/bradwilsonut"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "Brad Wilson for U.S. Senate Home Meet Brad Brad\u2019s Values News Events Endorsements Volunteer Home Meet Brad Brad\u2019s Values News Events Endo",
+          "mber from the Brad Wilson FOR U.S. SENATE. Msg frequency varies. Msg & data rates may apply. Text HELP to 95908 for support or e-mail [email protected]",
+          "ormer Speaker of the Utah House of Representatives. He is running for the U.S. Senate in 2024. Wilson is a strong conservative with a proven record of results."
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "brad-r-wilson",
+      "name": "Brad R. Wilson",
+      "platform": "instagram",
+      "url": "https://instagram.com/bradwilsonut",
+      "entityId": "brad-r-wilson",
+      "sourceUrl": "https://electbradwilson.com/",
+      "anchorText": "Instagram",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "senate"
+          ]
+        ],
+        "excerpt": " Brad Wilson for U.S. Senate Home Meet Brad Brad\u2019s Values News Events Endorsements Volunteer Home Meet Brad Brad\u2019s Values News Events Endorsements Volunteer Donate Volunteer Facebook X Instagram YouTube Tested. Trusted. Utah Conservative. \u201cOur nation is at a crossroads. Our freedoms are under attack and we need a conservative fighter with the guts "
+      },
+      "fetchedAt": "2026-11-10T19:40:51.950019+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "3094f72ba38f",
+      "triageId": "94cefdb7a6b1",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2024,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/brad-r-wilson/",
+      "offices": [
+        "U.S. Senate"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary campaign page names Brad Wilson for U.S. Senate; navigation and sameAs links support distinct campaign handles. No inference that the two X handles are interchangeable.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/2ac472e770fb62aab7e75accdffe1e92af0ae5cd01a913c490f1b23621b0aa2c.json",
+        "body": ".firecrawl/enrichment/cache/9752ca80a2444cb65456559fe9f3b00be024a6f85a5bb7fc38af76b553827bd8.html",
+        "sha256": "9752ca80a2444cb65456559fe9f3b00be024a6f85a5bb7fc38af76b553827bd8",
+        "finalUrl": "https://electbradwilson.com/",
+        "fetchedAt": "2026-11-10T19:40:51.950019+00:00",
+        "matchingAnchors": [
+          "https://www.instagram.com/bradwilsonut/"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "Brad Wilson for U.S. Senate Home Meet Brad Brad\u2019s Values News Events Endorsements Volunteer Home Meet Brad Brad\u2019s Values News Events Endo",
+          "mber from the Brad Wilson FOR U.S. SENATE. Msg frequency varies. Msg & data rates may apply. Text HELP to 95908 for support or e-mail [email protected]",
+          "ormer Speaker of the Utah House of Representatives. He is running for the U.S. Senate in 2024. Wilson is a strong conservative with a proven record of results."
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "brad-r-wilson",
+      "name": "Brad R. Wilson",
+      "platform": "youtube",
+      "url": "https://youtube.com/@ElectBradWilsonUT",
+      "entityId": "brad-r-wilson",
+      "sourceUrl": "https://electbradwilson.com/",
+      "anchorText": "YouTube",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "senate"
+          ]
+        ],
+        "excerpt": " Brad Wilson for U.S. Senate Home Meet Brad Brad\u2019s Values News Events Endorsements Volunteer Home Meet Brad Brad\u2019s Values News Events Endorsements Volunteer Donate Volunteer Facebook X Instagram YouTube Tested. Trusted. Utah Conservative. \u201cOur nation is at a crossroads. Our freedoms are under attack and we need a conservative fighter with the guts "
+      },
+      "fetchedAt": "2026-11-10T19:40:51.950019+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "8a7500e38f9d",
+      "triageId": "1470f4902310",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2024,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/brad-r-wilson/",
+      "offices": [
+        "U.S. Senate"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary campaign page names Brad Wilson for U.S. Senate; navigation and sameAs links support distinct campaign handles. No inference that the two X handles are interchangeable.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/2ac472e770fb62aab7e75accdffe1e92af0ae5cd01a913c490f1b23621b0aa2c.json",
+        "body": ".firecrawl/enrichment/cache/9752ca80a2444cb65456559fe9f3b00be024a6f85a5bb7fc38af76b553827bd8.html",
+        "sha256": "9752ca80a2444cb65456559fe9f3b00be024a6f85a5bb7fc38af76b553827bd8",
+        "finalUrl": "https://electbradwilson.com/",
+        "fetchedAt": "2026-11-10T19:40:51.950019+00:00",
+        "matchingAnchors": [
+          "https://www.youtube.com/@ElectBradWilsonUT"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "Brad Wilson for U.S. Senate Home Meet Brad Brad\u2019s Values News Events Endorsements Volunteer Home Meet Brad Brad\u2019s Values News Events Endo",
+          "mber from the Brad Wilson FOR U.S. SENATE. Msg frequency varies. Msg & data rates may apply. Text HELP to 95908 for support or e-mail [email protected]",
+          "ormer Speaker of the Utah House of Representatives. He is running for the U.S. Senate in 2024. Wilson is a strong conservative with a proven record of results."
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "brad-r-wilson",
+      "name": "Brad R. Wilson",
+      "platform": "x",
+      "url": "https://x.com/electbradwilson",
+      "entityId": "brad-r-wilson",
+      "sourceUrl": "https://electbradwilson.com/",
+      "anchorText": "JSON-LD sameAs Brad Wilson for U.S. Senate",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "senate"
+          ]
+        ],
+        "excerpt": " Brad Wilson for U.S. Senate Home Meet Brad Brad\u2019s Values News Events Endorsements Volunteer Home Meet Brad Brad\u2019s Values News Events Endorsements Volunteer Donate Volunteer Facebook X Instagram YouTube Tested. Trusted. Utah Conservative. \u201cOur nation is at a crossroads. Our freedoms are under attack and we need a conservative fighter with the guts "
+      },
+      "fetchedAt": "2026-11-10T19:40:51.950019+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "e43392aff43f",
+      "triageId": "dce487fcfeb3",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2024,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/brad-r-wilson/",
+      "offices": [
+        "U.S. Senate"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary campaign page names Brad Wilson for U.S. Senate; navigation and sameAs links support distinct campaign handles. No inference that the two X handles are interchangeable.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/2ac472e770fb62aab7e75accdffe1e92af0ae5cd01a913c490f1b23621b0aa2c.json",
+        "body": ".firecrawl/enrichment/cache/9752ca80a2444cb65456559fe9f3b00be024a6f85a5bb7fc38af76b553827bd8.html",
+        "sha256": "9752ca80a2444cb65456559fe9f3b00be024a6f85a5bb7fc38af76b553827bd8",
+        "finalUrl": "https://electbradwilson.com/",
+        "fetchedAt": "2026-11-10T19:40:51.950019+00:00",
+        "matchingAnchors": [],
+        "matchingSameAs": [
+          "https://x.com/electbradwilson"
+        ],
+        "context": [
+          "Brad Wilson for U.S. Senate Home Meet Brad Brad\u2019s Values News Events Endorsements Volunteer Home Meet Brad Brad\u2019s Values News Events Endo",
+          "mber from the Brad Wilson FOR U.S. SENATE. Msg frequency varies. Msg & data rates may apply. Text HELP to 95908 for support or e-mail [email protected]",
+          "ormer Speaker of the Utah House of Representatives. He is running for the U.S. Senate in 2024. Wilson is a strong conservative with a proven record of results."
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "david-c-atkin",
+      "name": "David C. Atkin",
+      "platform": "x",
+      "url": "https://x.com/utahhouse21",
+      "entityId": "david-c-atkin",
+      "sourceUrl": "https://davidcatkin.com/",
+      "anchorText": "X",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "21",
+            "house"
+          ]
+        ],
+        "excerpt": "I Offer Hope for the Future of Utah - David C Atkin Utah House 21 (801)953-0932 Home Blog Contact Us Privacy Policy More Home Blog Contact Us Privacy Policy (801)953-0932 Home Blog Contact Us Privacy Policy ALL MUST VOTE IT'S CRITICAL FOR A CHANGE! ALL MUST VOTE IT'S CRITICAL FOR A CHANGE! ALL MUST VOTE IT'S CRITICAL FOR A CHANGE! ALL MUST VOTE IT'"
+      },
+      "fetchedAt": "2026-11-10T19:40:56.205930+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "e05796608cdc",
+      "triageId": "32c858da5a23",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2024,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/david-c-atkin/",
+      "offices": [
+        "State House District 21"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary page identifies David C Atkin and Utah House 21, matching the recorded candidacy.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/5cb5c8df3768aab1945f8d12b00c9725e0f05f40eb12cc81dc41921a5328f76f.json",
+        "body": ".firecrawl/enrichment/cache/99f019ec83757663d9b4017325ea461b495ec46de7508cf01eea7339d40d1741.html",
+        "sha256": "99f019ec83757663d9b4017325ea461b495ec46de7508cf01eea7339d40d1741",
+        "finalUrl": "https://davidcatkin.com/",
+        "fetchedAt": "2026-11-10T19:40:56.205930+00:00",
+        "matchingAnchors": [
+          "https://www.x.com/utahhouse21"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "d you to stand with me. You need a representative that will support your ideas, and fight for the needs of the community to earn your respect. A man who truly "
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "john-curtis",
+      "name": "John Curtis",
+      "platform": "facebook",
+      "url": "https://facebook.com/JohnCurtisCampaign",
+      "entityId": "john-curtis",
+      "sourceUrl": "https://www.johncurtis.org/",
+      "anchorText": "",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "senate"
+          ]
+        ],
+        "excerpt": " John Curtis Skip to content Donate Home Issues News Events Endorse John Donate Republican John Curtis Gets Things Done for Utah Sign Up for Updates First Name (Required) Last Name (Required) Phone Email (Required) Text Opt-in By checking this box and providing your mobile number, you agree to receive SMS messages from the John Curtis campaign for "
+      },
+      "fetchedAt": "2026-11-10T19:40:58.384098+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "78c09a001257",
+      "triageId": "ea6cd697480b",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2024,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/john-curtis/",
+      "offices": [
+        "U.S. Senate"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary campaign page identifies John Curtis and his U.S. Senate campaign, matching the recorded candidacy.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/1d3757303af58d43f35884b758985c8c4b085c0ec919324856b394583cbc678f.json",
+        "body": ".firecrawl/enrichment/cache/815a7673ca5522742ce2a08cd1869ce4fdc22bcf60713266e999aaa9e95131c8.html",
+        "sha256": "815a7673ca5522742ce2a08cd1869ce4fdc22bcf60713266e999aaa9e95131c8",
+        "finalUrl": "https://www.johncurtis.org/",
+        "fetchedAt": "2026-11-10T19:40:58.384098+00:00",
+        "matchingAnchors": [
+          "https://www.facebook.com/JohnCurtisCampaign/"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "om the John Curtis campaign for US Senate. Message frequency varies. Msg&Data rates may apply. Reply STOP to unsubscribe. Text STOP to opt-o",
+          "things done for Utahns to the U.S. Senate. He believes that Utah families deserve to be heard and will continue to work hard every day to ma",
+          "om the John Curtis campaign for US Senate. Message frequency varies. Msg&Data rates may apply. Reply STOP to unsubscribe. Text STOP to opt-o"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "john-curtis",
+      "name": "John Curtis",
+      "platform": "x",
+      "url": "https://x.com/CurtisUT",
+      "entityId": "john-curtis",
+      "sourceUrl": "https://www.johncurtis.org/",
+      "anchorText": "",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "senate"
+          ]
+        ],
+        "excerpt": " John Curtis Skip to content Donate Home Issues News Events Endorse John Donate Republican John Curtis Gets Things Done for Utah Sign Up for Updates First Name (Required) Last Name (Required) Phone Email (Required) Text Opt-in By checking this box and providing your mobile number, you agree to receive SMS messages from the John Curtis campaign for "
+      },
+      "fetchedAt": "2026-11-10T19:40:58.384098+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "091210cf9cad",
+      "triageId": "27a34d27ef19",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2024,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/john-curtis/",
+      "offices": [
+        "U.S. Senate"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary campaign page identifies John Curtis and his U.S. Senate campaign, matching the recorded candidacy.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/1d3757303af58d43f35884b758985c8c4b085c0ec919324856b394583cbc678f.json",
+        "body": ".firecrawl/enrichment/cache/815a7673ca5522742ce2a08cd1869ce4fdc22bcf60713266e999aaa9e95131c8.html",
+        "sha256": "815a7673ca5522742ce2a08cd1869ce4fdc22bcf60713266e999aaa9e95131c8",
+        "finalUrl": "https://www.johncurtis.org/",
+        "fetchedAt": "2026-11-10T19:40:58.384098+00:00",
+        "matchingAnchors": [
+          "https://twitter.com/CurtisUT"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "om the John Curtis campaign for US Senate. Message frequency varies. Msg&Data rates may apply. Reply STOP to unsubscribe. Text STOP to opt-o",
+          "things done for Utahns to the U.S. Senate. He believes that Utah families deserve to be heard and will continue to work hard every day to ma",
+          "om the John Curtis campaign for US Senate. Message frequency varies. Msg&Data rates may apply. Reply STOP to unsubscribe. Text STOP to opt-o"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "john-curtis",
+      "name": "John Curtis",
+      "platform": "instagram",
+      "url": "https://instagram.com/curtisut",
+      "entityId": "john-curtis",
+      "sourceUrl": "https://www.johncurtis.org/",
+      "anchorText": "",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "senate"
+          ]
+        ],
+        "excerpt": " John Curtis Skip to content Donate Home Issues News Events Endorse John Donate Republican John Curtis Gets Things Done for Utah Sign Up for Updates First Name (Required) Last Name (Required) Phone Email (Required) Text Opt-in By checking this box and providing your mobile number, you agree to receive SMS messages from the John Curtis campaign for "
+      },
+      "fetchedAt": "2026-11-10T19:40:58.384098+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "37bbf9ed3107",
+      "triageId": "043123c97fcd",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2024,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/john-curtis/",
+      "offices": [
+        "U.S. Senate"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary campaign page identifies John Curtis and his U.S. Senate campaign, matching the recorded candidacy.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/1d3757303af58d43f35884b758985c8c4b085c0ec919324856b394583cbc678f.json",
+        "body": ".firecrawl/enrichment/cache/815a7673ca5522742ce2a08cd1869ce4fdc22bcf60713266e999aaa9e95131c8.html",
+        "sha256": "815a7673ca5522742ce2a08cd1869ce4fdc22bcf60713266e999aaa9e95131c8",
+        "finalUrl": "https://www.johncurtis.org/",
+        "fetchedAt": "2026-11-10T19:40:58.384098+00:00",
+        "matchingAnchors": [
+          "https://www.instagram.com/curtisut/"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "om the John Curtis campaign for US Senate. Message frequency varies. Msg&Data rates may apply. Reply STOP to unsubscribe. Text STOP to opt-o",
+          "things done for Utahns to the U.S. Senate. He believes that Utah families deserve to be heard and will continue to work hard every day to ma",
+          "om the John Curtis campaign for US Senate. Message frequency varies. Msg&Data rates may apply. Reply STOP to unsubscribe. Text STOP to opt-o"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "john-curtis",
+      "name": "John Curtis",
+      "platform": "youtube",
+      "url": "https://youtube.com/channel/UCk_P28leCyEhBj3YTyohE4Q",
+      "entityId": "john-curtis",
+      "sourceUrl": "https://www.johncurtis.org/",
+      "anchorText": "",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "senate"
+          ]
+        ],
+        "excerpt": " John Curtis Skip to content Donate Home Issues News Events Endorse John Donate Republican John Curtis Gets Things Done for Utah Sign Up for Updates First Name (Required) Last Name (Required) Phone Email (Required) Text Opt-in By checking this box and providing your mobile number, you agree to receive SMS messages from the John Curtis campaign for "
+      },
+      "fetchedAt": "2026-11-10T19:40:58.384098+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "3da5dcf52c36",
+      "triageId": "50d956821703",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2024,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/john-curtis/",
+      "offices": [
+        "U.S. Senate"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary campaign page identifies John Curtis and his U.S. Senate campaign, matching the recorded candidacy.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/1d3757303af58d43f35884b758985c8c4b085c0ec919324856b394583cbc678f.json",
+        "body": ".firecrawl/enrichment/cache/815a7673ca5522742ce2a08cd1869ce4fdc22bcf60713266e999aaa9e95131c8.html",
+        "sha256": "815a7673ca5522742ce2a08cd1869ce4fdc22bcf60713266e999aaa9e95131c8",
+        "finalUrl": "https://www.johncurtis.org/",
+        "fetchedAt": "2026-11-10T19:40:58.384098+00:00",
+        "matchingAnchors": [
+          "https://www.youtube.com/channel/UCk_P28leCyEhBj3YTyohE4Q"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "om the John Curtis campaign for US Senate. Message frequency varies. Msg&Data rates may apply. Reply STOP to unsubscribe. Text STOP to opt-o",
+          "things done for Utahns to the U.S. Senate. He believes that Utah families deserve to be heard and will continue to work hard every day to ma",
+          "om the John Curtis campaign for US Senate. Message frequency varies. Msg&Data rates may apply. Reply STOP to unsubscribe. Text STOP to opt-o"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "jordan-daniel-teuscher",
+      "name": "Jordan Daniel Teuscher",
+      "platform": "facebook",
+      "url": "https://facebook.com/1008033952552086",
+      "entityId": "jordan-daniel-teuscher",
+      "sourceUrl": "https://jordanteuscher.com/",
+      "anchorText": "Representative Jordan Teuscher 2 months ago",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "44",
+            "house"
+          ]
+        ],
+        "excerpt": " Jordan Teuscher | Utah House District 44 Skip to content Toggle Navigation HOME ABOUT JORDAN ABOUT JORDAN VIDEOS PRINCIPLES ACCOMPLISHMENTS LEGISLATIVE ACCOMPLISHMENTS ENDORSEMENTS 2026 LEGISLATIVE ACCOMPLISHMENTS 2025 LEGISLATIVE ACCOMPLISHMENTS 2024 LEGISLATIVE ACCOMPLISHMENTS 2023 LEGISLATIVE ACCOMPLISHMENTS 2022 LEGISLATIVE ACCOMPLISHMENTS 202"
+      },
+      "fetchedAt": "2026-11-10T19:40:58.971935+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "b877a32e8d8d",
+      "triageId": "34f4a083bc55",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2024,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/jordan-daniel-teuscher/",
+      "offices": [
+        "State House District 44"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "exclude",
+      "reviewReason": "Numeric Facebook link occurs in an embedded feed, not the explicit social-account controls; one anchor names Luke Searle. Treat as a feed item, not an owned account.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/cb11cd060b97c653e461bbe6829b72d9abfccacb42d6f6e911fe67cfe050822f.json",
+        "body": ".firecrawl/enrichment/cache/eeb4300bb80082aab4a631a1a05637b3b75a7b563f6915b5f5e051fa9daa2e24.html",
+        "sha256": "eeb4300bb80082aab4a631a1a05637b3b75a7b563f6915b5f5e051fa9daa2e24",
+        "finalUrl": "https://jordanteuscher.com/",
+        "fetchedAt": "2026-11-10T19:40:58.971935+00:00",
+        "matchingAnchors": [
+          "https://facebook.com/1008033952552086"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "Jordan Teuscher | Utah House District 44 Skip to content Toggle Navigation HOME ABOUT JORD",
+          "Jordan Teuscher 1 day ago For the past six years, I've had the extraordinary privilege of ",
+          "Jordan Teuscher 1 week ago \ud83c\uddfa\ud83c\uddf8 It's Election Day! As we head into the final day of this ele"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "jordan-daniel-teuscher",
+      "name": "Jordan Daniel Teuscher",
+      "platform": "facebook",
+      "url": "https://facebook.com/4831417890276559",
+      "entityId": "jordan-daniel-teuscher",
+      "sourceUrl": "https://jordanteuscher.com/",
+      "anchorText": "Luke Searle",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "44",
+            "house"
+          ]
+        ],
+        "excerpt": " Jordan Teuscher | Utah House District 44 Skip to content Toggle Navigation HOME ABOUT JORDAN ABOUT JORDAN VIDEOS PRINCIPLES ACCOMPLISHMENTS LEGISLATIVE ACCOMPLISHMENTS ENDORSEMENTS 2026 LEGISLATIVE ACCOMPLISHMENTS 2025 LEGISLATIVE ACCOMPLISHMENTS 2024 LEGISLATIVE ACCOMPLISHMENTS 2023 LEGISLATIVE ACCOMPLISHMENTS 2022 LEGISLATIVE ACCOMPLISHMENTS 202"
+      },
+      "fetchedAt": "2026-11-10T19:40:58.971935+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "d1ec56925a5e",
+      "triageId": "a70d10ab35a7",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2024,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/jordan-daniel-teuscher/",
+      "offices": [
+        "State House District 44"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "exclude",
+      "reviewReason": "Numeric Facebook link occurs in an embedded feed, not the explicit social-account controls; one anchor names Luke Searle. Treat as a feed item, not an owned account.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/cb11cd060b97c653e461bbe6829b72d9abfccacb42d6f6e911fe67cfe050822f.json",
+        "body": ".firecrawl/enrichment/cache/eeb4300bb80082aab4a631a1a05637b3b75a7b563f6915b5f5e051fa9daa2e24.html",
+        "sha256": "eeb4300bb80082aab4a631a1a05637b3b75a7b563f6915b5f5e051fa9daa2e24",
+        "finalUrl": "https://jordanteuscher.com/",
+        "fetchedAt": "2026-11-10T19:40:58.971935+00:00",
+        "matchingAnchors": [
+          "https://facebook.com/4831417890276559"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "Jordan Teuscher | Utah House District 44 Skip to content Toggle Navigation HOME ABOUT JORD",
+          "Jordan Teuscher 1 day ago For the past six years, I've had the extraordinary privilege of ",
+          "Jordan Teuscher 1 week ago \ud83c\uddfa\ud83c\uddf8 It's Election Day! As we head into the final day of this ele"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "jordan-daniel-teuscher",
+      "name": "Jordan Daniel Teuscher",
+      "platform": "facebook",
+      "url": "https://facebook.com/jordanforutah",
+      "entityId": "jordan-daniel-teuscher",
+      "sourceUrl": "https://jordanteuscher.com/",
+      "anchorText": "facebook Facebook",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "44",
+            "house"
+          ]
+        ],
+        "excerpt": " Jordan Teuscher | Utah House District 44 Skip to content Toggle Navigation HOME ABOUT JORDAN ABOUT JORDAN VIDEOS PRINCIPLES ACCOMPLISHMENTS LEGISLATIVE ACCOMPLISHMENTS ENDORSEMENTS 2026 LEGISLATIVE ACCOMPLISHMENTS 2025 LEGISLATIVE ACCOMPLISHMENTS 2024 LEGISLATIVE ACCOMPLISHMENTS 2023 LEGISLATIVE ACCOMPLISHMENTS 2022 LEGISLATIVE ACCOMPLISHMENTS 202"
+      },
+      "fetchedAt": "2026-11-10T19:40:58.971935+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "5c01fdc87a4b",
+      "triageId": "58bc9ec5488f",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2024,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/jordan-daniel-teuscher/",
+      "offices": [
+        "State House District 44"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary page identifies Jordan Teuscher and Utah House District 44. Only explicit account links are recommended; embedded feed items are excluded.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/cb11cd060b97c653e461bbe6829b72d9abfccacb42d6f6e911fe67cfe050822f.json",
+        "body": ".firecrawl/enrichment/cache/eeb4300bb80082aab4a631a1a05637b3b75a7b563f6915b5f5e051fa9daa2e24.html",
+        "sha256": "eeb4300bb80082aab4a631a1a05637b3b75a7b563f6915b5f5e051fa9daa2e24",
+        "finalUrl": "https://jordanteuscher.com/",
+        "fetchedAt": "2026-11-10T19:40:58.971935+00:00",
+        "matchingAnchors": [
+          "https://www.facebook.com/jordanforutah"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "Jordan Teuscher | Utah House District 44 Skip to content Toggle Navigation HOME ABOUT JORD",
+          "Jordan Teuscher 1 day ago For the past six years, I've had the extraordinary privilege of ",
+          "Jordan Teuscher 1 week ago \ud83c\uddfa\ud83c\uddf8 It's Election Day! As we head into the final day of this ele"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "jordan-daniel-teuscher",
+      "name": "Jordan Daniel Teuscher",
+      "platform": "x",
+      "url": "https://x.com/jordanteuscher",
+      "entityId": "jordan-daniel-teuscher",
+      "sourceUrl": "https://jordanteuscher.com/",
+      "anchorText": "twitter X",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "44",
+            "house"
+          ]
+        ],
+        "excerpt": " Jordan Teuscher | Utah House District 44 Skip to content Toggle Navigation HOME ABOUT JORDAN ABOUT JORDAN VIDEOS PRINCIPLES ACCOMPLISHMENTS LEGISLATIVE ACCOMPLISHMENTS ENDORSEMENTS 2026 LEGISLATIVE ACCOMPLISHMENTS 2025 LEGISLATIVE ACCOMPLISHMENTS 2024 LEGISLATIVE ACCOMPLISHMENTS 2023 LEGISLATIVE ACCOMPLISHMENTS 2022 LEGISLATIVE ACCOMPLISHMENTS 202"
+      },
+      "fetchedAt": "2026-11-10T19:40:58.971935+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "cf6d0de49c5b",
+      "triageId": "1c0d3cd6598e",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2024,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/jordan-daniel-teuscher/",
+      "offices": [
+        "State House District 44"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary page identifies Jordan Teuscher and Utah House District 44. Only explicit account links are recommended; embedded feed items are excluded.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/cb11cd060b97c653e461bbe6829b72d9abfccacb42d6f6e911fe67cfe050822f.json",
+        "body": ".firecrawl/enrichment/cache/eeb4300bb80082aab4a631a1a05637b3b75a7b563f6915b5f5e051fa9daa2e24.html",
+        "sha256": "eeb4300bb80082aab4a631a1a05637b3b75a7b563f6915b5f5e051fa9daa2e24",
+        "finalUrl": "https://jordanteuscher.com/",
+        "fetchedAt": "2026-11-10T19:40:58.971935+00:00",
+        "matchingAnchors": [
+          "https://twitter.com/jordanteuscher"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "Jordan Teuscher | Utah House District 44 Skip to content Toggle Navigation HOME ABOUT JORD",
+          "Jordan Teuscher 1 day ago For the past six years, I've had the extraordinary privilege of ",
+          "Jordan Teuscher 1 week ago \ud83c\uddfa\ud83c\uddf8 It's Election Day! As we head into the final day of this ele"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "jordan-daniel-teuscher",
+      "name": "Jordan Daniel Teuscher",
+      "platform": "instagram",
+      "url": "https://instagram.com/jordanteuscher",
+      "entityId": "jordan-daniel-teuscher",
+      "sourceUrl": "https://jordanteuscher.com/",
+      "anchorText": "instagram Instagram",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "44",
+            "house"
+          ]
+        ],
+        "excerpt": " Jordan Teuscher | Utah House District 44 Skip to content Toggle Navigation HOME ABOUT JORDAN ABOUT JORDAN VIDEOS PRINCIPLES ACCOMPLISHMENTS LEGISLATIVE ACCOMPLISHMENTS ENDORSEMENTS 2026 LEGISLATIVE ACCOMPLISHMENTS 2025 LEGISLATIVE ACCOMPLISHMENTS 2024 LEGISLATIVE ACCOMPLISHMENTS 2023 LEGISLATIVE ACCOMPLISHMENTS 2022 LEGISLATIVE ACCOMPLISHMENTS 202"
+      },
+      "fetchedAt": "2026-11-10T19:40:58.971935+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "5799cb31ae0d",
+      "triageId": "244637abe8c8",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2024,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/jordan-daniel-teuscher/",
+      "offices": [
+        "State House District 44"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary page identifies Jordan Teuscher and Utah House District 44. Only explicit account links are recommended; embedded feed items are excluded.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/cb11cd060b97c653e461bbe6829b72d9abfccacb42d6f6e911fe67cfe050822f.json",
+        "body": ".firecrawl/enrichment/cache/eeb4300bb80082aab4a631a1a05637b3b75a7b563f6915b5f5e051fa9daa2e24.html",
+        "sha256": "eeb4300bb80082aab4a631a1a05637b3b75a7b563f6915b5f5e051fa9daa2e24",
+        "finalUrl": "https://jordanteuscher.com/",
+        "fetchedAt": "2026-11-10T19:40:58.971935+00:00",
+        "matchingAnchors": [
+          "https://www.instagram.com/jordanteuscher"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "Jordan Teuscher | Utah House District 44 Skip to content Toggle Navigation HOME ABOUT JORD",
+          "Jordan Teuscher 1 day ago For the past six years, I've had the extraordinary privilege of ",
+          "Jordan Teuscher 1 week ago \ud83c\uddfa\ud83c\uddf8 It's Election Day! As we head into the final day of this ele"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "kyle-w-erb",
+      "name": "Kyle W. Erb",
+      "platform": "linkedin",
+      "url": "https://linkedin.com/in/kyleerb",
+      "entityId": "kyle-w-erb",
+      "sourceUrl": "https://kyleerb.com/",
+      "anchorText": "LinkedIn",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": false,
+        "matchedOfficeTerms": [
+          []
+        ],
+        "excerpt": " Kyle Erb - Systems and operations leadership Skip to content Kyle Erb Professional Personal Passions Now Salt Lake County, Utah Kyle Erb Systems and operations leadership for multi-location teams. I help people and tools work the same direction: clear process, practical tooling, and teams that know what good looks like. This site is a simple home "
+      },
+      "fetchedAt": "2026-11-10T19:41:02.576227+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "8eadb4085838",
+      "triageId": "721cb3e78aa3",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2024,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/kyle-w-erb/",
+      "offices": [
+        "State Senate District 10"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "hold",
+      "reviewReason": "Current professional page identifies Kyle Erb in Salt Lake County, without Senate District 10 or a political biography. Historical identity continuity remains unproven.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/6b394efe9e547c6d066be8712ab6597f8c62881788be78bf3f01a77bdc72151e.json",
+        "body": ".firecrawl/enrichment/cache/29033f09192968017746f27fbc2a2a1c3c9939c68f362fc48869e5f3136c3c52.html",
+        "sha256": "29033f09192968017746f27fbc2a2a1c3c9939c68f362fc48869e5f3136c3c52",
+        "finalUrl": "https://kyleerb.com/",
+        "fetchedAt": "2026-11-10T19:41:02.576227+00:00",
+        "matchingAnchors": [
+          "https://www.linkedin.com/in/kyleerb"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "Belo Horizonte. The work grew into district and zone leadership. Places like Varginha and Sete Lagoas still sit in memory as texture, not a checklist. In"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "miles-pomeroy",
+      "name": "Miles Pomeroy",
+      "platform": "instagram",
+      "url": "https://instagram.com/moderatemiles",
+      "entityId": "miles-pomeroy",
+      "sourceUrl": "https://moderatemiles.com/",
+      "anchorText": "",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [],
+          [
+            "treasurer"
+          ]
+        ],
+        "excerpt": " Miles Pomeroy for State Treasurer Home Platform Donate DONATE MODERATE MILES POMEROY STATE TREASURER UTAH FORWARD PARTY Meet Miles Pomeroy 14 year Herriman resident Father of 3 Married to a Marriage Therapist Software Engineer Utah Forward Party Candidate Meet the Forward Party We aim to find pragmatic, collaborative solutions focused on data, not"
+      },
+      "fetchedAt": "2026-11-10T19:41:06.569824+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "521c8fb52e0e",
+      "triageId": "bd52c85aec39",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2024,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/miles-pomeroy/",
+      "offices": [
+        "State House District 49",
+        "State Treasurer"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary page names Miles Pomeroy for State Treasurer and Utah Forward Party, matching an existing recorded office.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/a9604517135f22d06fa40dfc1281259e999b7406cb1542b1474b05e29d6a6a8a.json",
+        "body": ".firecrawl/enrichment/cache/2fc66745473fc0e7723024eef8b822ba82d34676707aa35c15528b45c42f4c61.html",
+        "sha256": "2fc66745473fc0e7723024eef8b822ba82d34676707aa35c15528b45c42f4c61",
+        "finalUrl": "https://moderatemiles.com/",
+        "fetchedAt": "2026-11-10T19:41:06.569824+00:00",
+        "matchingAnchors": [
+          "https://www.instagram.com/moderatemiles/"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "Miles Pomeroy for State Treasurer Home Platform Donate DONATE MODERATE MILES POMEROY STATE TREASURER UTAH FORWARD PARTY Meet Miles Pomeroy 14 y",
+          "slature to choose an Independent Redistricting Commission created map. Campaign Finance Cap donations and spending. Pilot Democracy Dollars. Voters shoul",
+          "mselves unhoused. My Priorities as Treasurer If elected, I will serve in the Office of the Treasurer with integrity. I will build on the legacy of past Tr"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "miles-pomeroy",
+      "name": "Miles Pomeroy",
+      "platform": "x",
+      "url": "https://x.com/moderate_miles",
+      "entityId": "miles-pomeroy",
+      "sourceUrl": "https://moderatemiles.com/",
+      "anchorText": "",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [],
+          [
+            "treasurer"
+          ]
+        ],
+        "excerpt": " Miles Pomeroy for State Treasurer Home Platform Donate DONATE MODERATE MILES POMEROY STATE TREASURER UTAH FORWARD PARTY Meet Miles Pomeroy 14 year Herriman resident Father of 3 Married to a Marriage Therapist Software Engineer Utah Forward Party Candidate Meet the Forward Party We aim to find pragmatic, collaborative solutions focused on data, not"
+      },
+      "fetchedAt": "2026-11-10T19:41:06.569824+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "4dc603fbfe54",
+      "triageId": "d0093d4a66d2",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2024,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/miles-pomeroy/",
+      "offices": [
+        "State House District 49",
+        "State Treasurer"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary page names Miles Pomeroy for State Treasurer and Utah Forward Party, matching an existing recorded office.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/a9604517135f22d06fa40dfc1281259e999b7406cb1542b1474b05e29d6a6a8a.json",
+        "body": ".firecrawl/enrichment/cache/2fc66745473fc0e7723024eef8b822ba82d34676707aa35c15528b45c42f4c61.html",
+        "sha256": "2fc66745473fc0e7723024eef8b822ba82d34676707aa35c15528b45c42f4c61",
+        "finalUrl": "https://moderatemiles.com/",
+        "fetchedAt": "2026-11-10T19:41:06.569824+00:00",
+        "matchingAnchors": [
+          "https://twitter.com/moderate_miles"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "Miles Pomeroy for State Treasurer Home Platform Donate DONATE MODERATE MILES POMEROY STATE TREASURER UTAH FORWARD PARTY Meet Miles Pomeroy 14 y",
+          "slature to choose an Independent Redistricting Commission created map. Campaign Finance Cap donations and spending. Pilot Democracy Dollars. Voters shoul",
+          "mselves unhoused. My Priorities as Treasurer If elected, I will serve in the Office of the Treasurer with integrity. I will build on the legacy of past Tr"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "oran-stainbrook",
+      "name": "Oran Stainbrook",
+      "platform": "facebook",
+      "url": "https://facebook.com/oranforutah",
+      "entityId": "oran-stainbrook",
+      "sourceUrl": "https://oranforutah.com/",
+      "anchorText": "",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "26",
+            "senate"
+          ]
+        ],
+        "excerpt": " Home - Oran for Utah Home Platform My Story Podcast Register to Vote Utah deserves true public servants. Support the only Independent running in District 26! Donate Carbon Emery Grand San Juan Utah Wasatch Meet Oran Stainbrook Born and raised in Utah, I have a Bachelor\u2019s degree in Architecture and am currently enrolled in a Master\u2019s program for Pu"
+      },
+      "fetchedAt": "2026-11-10T19:41:08.222651+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "f8ae3615a026",
+      "triageId": "2b9768b31923",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2024,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/oran-stainbrook/",
+      "offices": [
+        "State Senate District 26"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary page names Oran Stainbrook and District 26 State Senate 2024, matching the recorded candidacy.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/28107a7a02cf933835e11e24ed5ce7702233db5ca8b26bc17de318a492441f56.json",
+        "body": ".firecrawl/enrichment/cache/c7edd294dae9436367fb4914c1837f4422505555e7f0b90b5bcf223e6c765702.html",
+        "sha256": "c7edd294dae9436367fb4914c1837f4422505555e7f0b90b5bcf223e6c765702",
+        "finalUrl": "https://oranforutah.com/",
+        "fetchedAt": "2026-11-10T19:41:08.222651+00:00",
+        "matchingAnchors": [
+          "https://www.facebook.com/oranforutah"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "rt the only Independent running in District 26! Donate Carbon Emery Grand San Juan Utah Wasatch Meet Oran Stainbrook Born and raised in Utah, I have a Ba",
+          "niquely qualified to represent our district\u2019s diverse constituency of voters in the Utah State Senate. Contact me at [email protected] . My Story Platfor",
+          " together.\u201d Kerry S. Oran for Utah District 26 State Senate 2024 Learn More Home Platform My Story Podcast Register to Vote \u00a9 Copyright 2024 Oran for Uta"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "oran-stainbrook",
+      "name": "Oran Stainbrook",
+      "platform": "instagram",
+      "url": "https://instagram.com/oranstainbrook",
+      "entityId": "oran-stainbrook",
+      "sourceUrl": "https://oranforutah.com/",
+      "anchorText": "",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "26",
+            "senate"
+          ]
+        ],
+        "excerpt": " Home - Oran for Utah Home Platform My Story Podcast Register to Vote Utah deserves true public servants. Support the only Independent running in District 26! Donate Carbon Emery Grand San Juan Utah Wasatch Meet Oran Stainbrook Born and raised in Utah, I have a Bachelor\u2019s degree in Architecture and am currently enrolled in a Master\u2019s program for Pu"
+      },
+      "fetchedAt": "2026-11-10T19:41:08.222651+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "181f01afd1bf",
+      "triageId": "447cbba25451",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2024,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/oran-stainbrook/",
+      "offices": [
+        "State Senate District 26"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary page names Oran Stainbrook and District 26 State Senate 2024, matching the recorded candidacy.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/28107a7a02cf933835e11e24ed5ce7702233db5ca8b26bc17de318a492441f56.json",
+        "body": ".firecrawl/enrichment/cache/c7edd294dae9436367fb4914c1837f4422505555e7f0b90b5bcf223e6c765702.html",
+        "sha256": "c7edd294dae9436367fb4914c1837f4422505555e7f0b90b5bcf223e6c765702",
+        "finalUrl": "https://oranforutah.com/",
+        "fetchedAt": "2026-11-10T19:41:08.222651+00:00",
+        "matchingAnchors": [
+          "https://www.instagram.com/oranstainbrook/"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "rt the only Independent running in District 26! Donate Carbon Emery Grand San Juan Utah Wasatch Meet Oran Stainbrook Born and raised in Utah, I have a Ba",
+          "niquely qualified to represent our district\u2019s diverse constituency of voters in the Utah State Senate. Contact me at [email protected] . My Story Platfor",
+          " together.\u201d Kerry S. Oran for Utah District 26 State Senate 2024 Learn More Home Platform My Story Podcast Register to Vote \u00a9 Copyright 2024 Oran for Uta"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "daniel-craig-friend",
+      "name": "Daniel Craig Friend",
+      "platform": "facebook",
+      "url": "https://facebook.com/friendforutah",
+      "entityId": "daniel-craig-friend",
+      "sourceUrl": "https://friendforutah.com/",
+      "anchorText": "Follow on Facebook Follow",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "62",
+            "house"
+          ]
+        ],
+        "excerpt": " Vote Friend For Utah | House District 62 Meet Daniel Issues Endorsements In the News Register to Vote Contact Get Involved Search for: 9 Get Involved \uf1ea Dan in the News \uf4ad Get in Touch \uf4fc Meet Daniel \uf080 Issues \uf1ea Daniel in the News \uf0ea Blog & Podcast \uf2b5 Get Involved \uf4ad Get in Touch \uf4b9 Make a Donation \uf772 Register to Vote DONATE FRIEND FOR UTAH BETTER SCHOOLS "
+      },
+      "fetchedAt": "2026-11-10T19:41:21.726226+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "9f0d710e6d58",
+      "triageId": "6386a8ef315e",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2022,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/daniel-craig-friend/",
+      "offices": [
+        "State House District 62"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary campaign page identifies Daniel Friend and Utah House District 62, matching the recorded candidacy.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/91b07a360716e1aed866a051cd227dda0263c5031c4dbe0a29d10b33f628f07c.json",
+        "body": ".firecrawl/enrichment/cache/f500656ba83aa36491764f048d7a803d29c42faa8a62e1c90f027de8a2ef70df.html",
+        "sha256": "f500656ba83aa36491764f048d7a803d29c42faa8a62e1c90f027de8a2ef70df",
+        "finalUrl": "https://friendforutah.com/",
+        "fetchedAt": "2026-11-10T19:41:21.726226+00:00",
+        "matchingAnchors": [
+          "https://www.facebook.com/friendforutah"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "Vote Friend For Utah | House District 62 Meet Daniel Issues Endorsements In the News Register to Vote Contact Get Involved Search for: 9 Get Involv",
+          "y I\u2019m is running for Utah House of Representatives in District 62. REGISTER TO VOTE UTAH\u2019S IMPORTANT ISSUES And New Ideas for Solving Them! Better Schools Educ",
+          "t nine of which have been in House District 62. District 62 is where we bought our first home and started our family. We now have two daughters: Sophie, "
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "daniel-craig-friend",
+      "name": "Daniel Craig Friend",
+      "platform": "x",
+      "url": "https://x.com/friendforutah",
+      "entityId": "daniel-craig-friend",
+      "sourceUrl": "https://friendforutah.com/",
+      "anchorText": "Follow on Twitter Follow",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "62",
+            "house"
+          ]
+        ],
+        "excerpt": " Vote Friend For Utah | House District 62 Meet Daniel Issues Endorsements In the News Register to Vote Contact Get Involved Search for: 9 Get Involved \uf1ea Dan in the News \uf4ad Get in Touch \uf4fc Meet Daniel \uf080 Issues \uf1ea Daniel in the News \uf0ea Blog & Podcast \uf2b5 Get Involved \uf4ad Get in Touch \uf4b9 Make a Donation \uf772 Register to Vote DONATE FRIEND FOR UTAH BETTER SCHOOLS "
+      },
+      "fetchedAt": "2026-11-10T19:41:21.726226+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "3f26e38336a9",
+      "triageId": "e85fcefa6bbf",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2022,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/daniel-craig-friend/",
+      "offices": [
+        "State House District 62"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary campaign page identifies Daniel Friend and Utah House District 62, matching the recorded candidacy.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/91b07a360716e1aed866a051cd227dda0263c5031c4dbe0a29d10b33f628f07c.json",
+        "body": ".firecrawl/enrichment/cache/f500656ba83aa36491764f048d7a803d29c42faa8a62e1c90f027de8a2ef70df.html",
+        "sha256": "f500656ba83aa36491764f048d7a803d29c42faa8a62e1c90f027de8a2ef70df",
+        "finalUrl": "https://friendforutah.com/",
+        "fetchedAt": "2026-11-10T19:41:21.726226+00:00",
+        "matchingAnchors": [
+          "https://twitter.com/friendforutah"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "Vote Friend For Utah | House District 62 Meet Daniel Issues Endorsements In the News Register to Vote Contact Get Involved Search for: 9 Get Involv",
+          "y I\u2019m is running for Utah House of Representatives in District 62. REGISTER TO VOTE UTAH\u2019S IMPORTANT ISSUES And New Ideas for Solving Them! Better Schools Educ",
+          "t nine of which have been in House District 62. District 62 is where we bought our first home and started our family. We now have two daughters: Sophie, "
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "daniel-craig-friend",
+      "name": "Daniel Craig Friend",
+      "platform": "tiktok",
+      "url": "https://tiktok.com/@friendforutah",
+      "entityId": "daniel-craig-friend",
+      "sourceUrl": "https://friendforutah.com/",
+      "anchorText": "Follow on TikTok Follow",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "62",
+            "house"
+          ]
+        ],
+        "excerpt": " Vote Friend For Utah | House District 62 Meet Daniel Issues Endorsements In the News Register to Vote Contact Get Involved Search for: 9 Get Involved \uf1ea Dan in the News \uf4ad Get in Touch \uf4fc Meet Daniel \uf080 Issues \uf1ea Daniel in the News \uf0ea Blog & Podcast \uf2b5 Get Involved \uf4ad Get in Touch \uf4b9 Make a Donation \uf772 Register to Vote DONATE FRIEND FOR UTAH BETTER SCHOOLS "
+      },
+      "fetchedAt": "2026-11-10T19:41:21.726226+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "743e911021cc",
+      "triageId": "2253013b62c4",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2022,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/daniel-craig-friend/",
+      "offices": [
+        "State House District 62"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary campaign page identifies Daniel Friend and Utah House District 62, matching the recorded candidacy.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/91b07a360716e1aed866a051cd227dda0263c5031c4dbe0a29d10b33f628f07c.json",
+        "body": ".firecrawl/enrichment/cache/f500656ba83aa36491764f048d7a803d29c42faa8a62e1c90f027de8a2ef70df.html",
+        "sha256": "f500656ba83aa36491764f048d7a803d29c42faa8a62e1c90f027de8a2ef70df",
+        "finalUrl": "https://friendforutah.com/",
+        "fetchedAt": "2026-11-10T19:41:21.726226+00:00",
+        "matchingAnchors": [
+          "https://www.tiktok.com/@friendforutah"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "Vote Friend For Utah | House District 62 Meet Daniel Issues Endorsements In the News Register to Vote Contact Get Involved Search for: 9 Get Involv",
+          "y I\u2019m is running for Utah House of Representatives in District 62. REGISTER TO VOTE UTAH\u2019S IMPORTANT ISSUES And New Ideas for Solving Them! Better Schools Educ",
+          "t nine of which have been in House District 62. District 62 is where we bought our first home and started our family. We now have two daughters: Sophie, "
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "daniel-craig-friend",
+      "name": "Daniel Craig Friend",
+      "platform": "instagram",
+      "url": "https://instagram.com/friendforutah",
+      "entityId": "daniel-craig-friend",
+      "sourceUrl": "https://friendforutah.com/",
+      "anchorText": "Follow on Instagram Follow",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "62",
+            "house"
+          ]
+        ],
+        "excerpt": " Vote Friend For Utah | House District 62 Meet Daniel Issues Endorsements In the News Register to Vote Contact Get Involved Search for: 9 Get Involved \uf1ea Dan in the News \uf4ad Get in Touch \uf4fc Meet Daniel \uf080 Issues \uf1ea Daniel in the News \uf0ea Blog & Podcast \uf2b5 Get Involved \uf4ad Get in Touch \uf4b9 Make a Donation \uf772 Register to Vote DONATE FRIEND FOR UTAH BETTER SCHOOLS "
+      },
+      "fetchedAt": "2026-11-10T19:41:21.726226+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "15c274ba3515",
+      "triageId": "3ef017400b72",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2022,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/daniel-craig-friend/",
+      "offices": [
+        "State House District 62"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary campaign page identifies Daniel Friend and Utah House District 62, matching the recorded candidacy.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/91b07a360716e1aed866a051cd227dda0263c5031c4dbe0a29d10b33f628f07c.json",
+        "body": ".firecrawl/enrichment/cache/f500656ba83aa36491764f048d7a803d29c42faa8a62e1c90f027de8a2ef70df.html",
+        "sha256": "f500656ba83aa36491764f048d7a803d29c42faa8a62e1c90f027de8a2ef70df",
+        "finalUrl": "https://friendforutah.com/",
+        "fetchedAt": "2026-11-10T19:41:21.726226+00:00",
+        "matchingAnchors": [
+          "https://www.instagram.com/friendforutah/"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "Vote Friend For Utah | House District 62 Meet Daniel Issues Endorsements In the News Register to Vote Contact Get Involved Search for: 9 Get Involv",
+          "y I\u2019m is running for Utah House of Representatives in District 62. REGISTER TO VOTE UTAH\u2019S IMPORTANT ISSUES And New Ideas for Solving Them! Better Schools Educ",
+          "t nine of which have been in House District 62. District 62 is where we bought our first home and started our family. We now have two daughters: Sophie, "
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "daniel-craig-friend",
+      "name": "Daniel Craig Friend",
+      "platform": "youtube",
+      "url": "https://youtube.com/channel/UCqazMmmAQk3XI8-nnWc0epg",
+      "entityId": "daniel-craig-friend",
+      "sourceUrl": "https://friendforutah.com/",
+      "anchorText": "Follow on Youtube Follow",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "62",
+            "house"
+          ]
+        ],
+        "excerpt": " Vote Friend For Utah | House District 62 Meet Daniel Issues Endorsements In the News Register to Vote Contact Get Involved Search for: 9 Get Involved \uf1ea Dan in the News \uf4ad Get in Touch \uf4fc Meet Daniel \uf080 Issues \uf1ea Daniel in the News \uf0ea Blog & Podcast \uf2b5 Get Involved \uf4ad Get in Touch \uf4b9 Make a Donation \uf772 Register to Vote DONATE FRIEND FOR UTAH BETTER SCHOOLS "
+      },
+      "fetchedAt": "2026-11-10T19:41:21.726226+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "ca333e938caf",
+      "triageId": "188bc6030860",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2022,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/daniel-craig-friend/",
+      "offices": [
+        "State House District 62"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary campaign page identifies Daniel Friend and Utah House District 62, matching the recorded candidacy.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/91b07a360716e1aed866a051cd227dda0263c5031c4dbe0a29d10b33f628f07c.json",
+        "body": ".firecrawl/enrichment/cache/f500656ba83aa36491764f048d7a803d29c42faa8a62e1c90f027de8a2ef70df.html",
+        "sha256": "f500656ba83aa36491764f048d7a803d29c42faa8a62e1c90f027de8a2ef70df",
+        "finalUrl": "https://friendforutah.com/",
+        "fetchedAt": "2026-11-10T19:41:21.726226+00:00",
+        "matchingAnchors": [
+          "https://www.youtube.com/channel/UCqazMmmAQk3XI8-nnWc0epg"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "Vote Friend For Utah | House District 62 Meet Daniel Issues Endorsements In the News Register to Vote Contact Get Involved Search for: 9 Get Involv",
+          "y I\u2019m is running for Utah House of Representatives in District 62. REGISTER TO VOTE UTAH\u2019S IMPORTANT ISSUES And New Ideas for Solving Them! Better Schools Educ",
+          "t nine of which have been in House District 62. District 62 is where we bought our first home and started our family. We now have two daughters: Sophie, "
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "karen-mayne",
+      "name": "Karen Mayne",
+      "platform": "x",
+      "url": "https://x.com/KarenMayneUT12",
+      "entityId": "karen-mayne",
+      "sourceUrl": "https://karenmaynecom.wordpress.com/",
+      "anchorText": "Twitter",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "12",
+            "senate"
+          ]
+        ],
+        "excerpt": " Karen Mayne \u2013 Utah State Senator District 12 Skip to content Home Blog About Newsletter Karen is Your Voice of Reason For the past two years, Karen has served as a member of Senate leadership. Serving on the powerful Executive Appropriations Committee funding prioritized programs, balancing the budget, and reduced state government. During the 2010"
+      },
+      "fetchedAt": "2026-11-10T19:41:26.606700+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "c89bd7a84e8a",
+      "triageId": "a8d05cefefde",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2022,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/karen-mayne/",
+      "offices": [
+        "State Senate District 12"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary campaign page names Karen Mayne and Utah State Senator District 12, matching the historical candidacy. Retain as historical source endorsement; no claim of current office or activity.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/554394ac48519f74048aadbd5c7340015331612d8e95a452857e8d0f1fe5eed9.json",
+        "body": ".firecrawl/enrichment/cache/0a7400046c6745a262e0f35cd7f4ad2564fc77debb0539c1e6adb28f36c41484.html",
+        "sha256": "0a7400046c6745a262e0f35cd7f4ad2564fc77debb0539c1e6adb28f36c41484",
+        "finalUrl": "https://karenmaynecom.wordpress.com/",
+        "fetchedAt": "2026-11-10T19:41:26.606700+00:00",
+        "matchingAnchors": [
+          "http://twitter.com/KarenMayneUT12",
+          "https://twitter.com/KarenMayneUT12?ref_src=twsrc%5Etfw"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "Karen Mayne \u2013 Utah State Senator District 12 Skip to content Home Blog About Newsletter Karen is Your Voice of Reason For the past two years, Karen has",
+          " served as a member of Senate leadership. Serving on the powerful Executive Appropriations Committee funding prioritized programs, balancin",
+          " be that successful. Karen was the Senate sponsor of nine House bills (five of which were sponsored by Republicans) \u2013 all of which passed the Senate an"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "karen-mayne",
+      "name": "Karen Mayne",
+      "platform": "facebook",
+      "url": "https://facebook.com/karen.mayne",
+      "entityId": "karen-mayne",
+      "sourceUrl": "https://karenmaynecom.wordpress.com/",
+      "anchorText": "Facebook",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "12",
+            "senate"
+          ]
+        ],
+        "excerpt": " Karen Mayne \u2013 Utah State Senator District 12 Skip to content Home Blog About Newsletter Karen is Your Voice of Reason For the past two years, Karen has served as a member of Senate leadership. Serving on the powerful Executive Appropriations Committee funding prioritized programs, balancing the budget, and reduced state government. During the 2010"
+      },
+      "fetchedAt": "2026-11-10T19:41:26.606700+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "debf8e341557",
+      "triageId": "b40c94cd488f",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2022,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/karen-mayne/",
+      "offices": [
+        "State Senate District 12"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary campaign page names Karen Mayne and Utah State Senator District 12, matching the historical candidacy. Retain as historical source endorsement; no claim of current office or activity.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/554394ac48519f74048aadbd5c7340015331612d8e95a452857e8d0f1fe5eed9.json",
+        "body": ".firecrawl/enrichment/cache/0a7400046c6745a262e0f35cd7f4ad2564fc77debb0539c1e6adb28f36c41484.html",
+        "sha256": "0a7400046c6745a262e0f35cd7f4ad2564fc77debb0539c1e6adb28f36c41484",
+        "finalUrl": "https://karenmaynecom.wordpress.com/",
+        "fetchedAt": "2026-11-10T19:41:26.606700+00:00",
+        "matchingAnchors": [
+          "https://www.facebook.com/karen.mayne"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "Karen Mayne \u2013 Utah State Senator District 12 Skip to content Home Blog About Newsletter Karen is Your Voice of Reason For the past two years, Karen has",
+          " served as a member of Senate leadership. Serving on the powerful Executive Appropriations Committee funding prioritized programs, balancin",
+          " be that successful. Karen was the Senate sponsor of nine House bills (five of which were sponsored by Republicans) \u2013 all of which passed the Senate an"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "karen-mayne",
+      "name": "Karen Mayne",
+      "platform": "instagram",
+      "url": "https://instagram.com/karen.mayne",
+      "entityId": "karen-mayne",
+      "sourceUrl": "https://karenmaynecom.wordpress.com/",
+      "anchorText": "Instagram",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": true,
+        "matchedOfficeTerms": [
+          [
+            "12",
+            "senate"
+          ]
+        ],
+        "excerpt": " Karen Mayne \u2013 Utah State Senator District 12 Skip to content Home Blog About Newsletter Karen is Your Voice of Reason For the past two years, Karen has served as a member of Senate leadership. Serving on the powerful Executive Appropriations Committee funding prioritized programs, balancing the budget, and reduced state government. During the 2010"
+      },
+      "fetchedAt": "2026-11-10T19:41:26.606700+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "154ede685bdc",
+      "triageId": "715205bd6432",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2022,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/karen-mayne/",
+      "offices": [
+        "State Senate District 12"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-02",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "recommend_for_approval",
+      "reviewReason": "Primary campaign page names Karen Mayne and Utah State Senator District 12, matching the historical candidacy. Retain as historical source endorsement; no claim of current office or activity.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/554394ac48519f74048aadbd5c7340015331612d8e95a452857e8d0f1fe5eed9.json",
+        "body": ".firecrawl/enrichment/cache/0a7400046c6745a262e0f35cd7f4ad2564fc77debb0539c1e6adb28f36c41484.html",
+        "sha256": "0a7400046c6745a262e0f35cd7f4ad2564fc77debb0539c1e6adb28f36c41484",
+        "finalUrl": "https://karenmaynecom.wordpress.com/",
+        "fetchedAt": "2026-11-10T19:41:26.606700+00:00",
+        "matchingAnchors": [
+          "https://www.instagram.com/karen.mayne/"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "Karen Mayne \u2013 Utah State Senator District 12 Skip to content Home Blog About Newsletter Karen is Your Voice of Reason For the past two years, Karen has",
+          " served as a member of Senate leadership. Serving on the powerful Executive Appropriations Committee funding prioritized programs, balancin",
+          " be that successful. Karen was the Senate sponsor of nine House bills (five of which were sponsored by Republicans) \u2013 all of which passed the Senate an"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "cheryl-nunn",
+      "name": "Cheryl Nunn",
+      "platform": "linkedin",
+      "url": "https://linkedin.com/in/cherylnunn",
+      "entityId": "cheryl-nunn",
+      "sourceUrl": "https://www.cherylnunn.com/",
+      "anchorText": "JSON-LD sameAs Cheryl Nunn, MBAe\u2122",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": false,
+        "matchedOfficeTerms": [
+          []
+        ],
+        "excerpt": " Home - Cheryl Nunn, MBAe\u2122 Skip to content Home New? Start Here Services Insights About Request a Consultation Request a Consultation Main Menu About Beneficios de elegir un masaje er\u00f3tico en Barcelona para combatir el estr\u00e9s Biography Biz Insights Campaign Finance Reform Cheryl Nunn on News & Social Media Claves para una buena relaci\u00f3n con una esc"
+      },
+      "fetchedAt": "2026-11-10T19:41:28.720982+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "c9ad7814c583",
+      "triageId": "5e291ed02935",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2020,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/cheryl-nunn/",
+      "offices": [
+        "State House District 16"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-03",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "hold",
+      "reviewReason": "Cached page mixes political material with unrelated spam. Its six social links require an archived clean campaign page or independent primary corroboration.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/cb8b05fc143f9bfa90675daadf436aa64143a4104a2131bef2fe61dcc7a8b020.json",
+        "body": ".firecrawl/enrichment/cache/1e9a904750e6af35c6beae5d7daa0dbb4de824c58c91445fec984e01573fcec5.html",
+        "sha256": "1e9a904750e6af35c6beae5d7daa0dbb4de824c58c91445fec984e01573fcec5",
+        "finalUrl": "https://www.cherylnunn.com/",
+        "fetchedAt": "2026-11-10T19:41:28.720982+00:00",
+        "matchingAnchors": [
+          "https://www.linkedin.com/in/cherylnunn/"
+        ],
+        "matchingSameAs": [
+          "https://www.linkedin.com/in/cherylnunn"
+        ],
+        "context": [
+          "Home - Cheryl Nunn, MBAe\u2122 Skip to content Home New? Start Here Services Insights About Request a Consultation Request a Consultation Main Menu About Beneficios de elegir un masaje er\u00f3tico en Barcelona para combatir el estr\u00e9s Biography Biz Insights Campaign Finance Reform Cheryl Nunn on News & Social Media Claves para una buena relaci\u00f3n con una escort Cuentas de streaming: c\u00f3mo gestionarlas mejor sin complicarte Driving Results Through Implementat"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "cheryl-nunn",
+      "name": "Cheryl Nunn",
+      "platform": "x",
+      "url": "https://x.com/CherylNunn",
+      "entityId": "cheryl-nunn",
+      "sourceUrl": "https://www.cherylnunn.com/",
+      "anchorText": "X",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": false,
+        "matchedOfficeTerms": [
+          []
+        ],
+        "excerpt": " Home - Cheryl Nunn, MBAe\u2122 Skip to content Home New? Start Here Services Insights About Request a Consultation Request a Consultation Main Menu About Beneficios de elegir un masaje er\u00f3tico en Barcelona para combatir el estr\u00e9s Biography Biz Insights Campaign Finance Reform Cheryl Nunn on News & Social Media Claves para una buena relaci\u00f3n con una esc"
+      },
+      "fetchedAt": "2026-11-10T19:41:28.720982+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "3a386f4a9731",
+      "triageId": "3be5f7ece8ea",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2020,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/cheryl-nunn/",
+      "offices": [
+        "State House District 16"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-03",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "hold",
+      "reviewReason": "Cached page mixes political material with unrelated spam. Its six social links require an archived clean campaign page or independent primary corroboration.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/cb8b05fc143f9bfa90675daadf436aa64143a4104a2131bef2fe61dcc7a8b020.json",
+        "body": ".firecrawl/enrichment/cache/1e9a904750e6af35c6beae5d7daa0dbb4de824c58c91445fec984e01573fcec5.html",
+        "sha256": "1e9a904750e6af35c6beae5d7daa0dbb4de824c58c91445fec984e01573fcec5",
+        "finalUrl": "https://www.cherylnunn.com/",
+        "fetchedAt": "2026-11-10T19:41:28.720982+00:00",
+        "matchingAnchors": [
+          "https://x.com/CherylNunn"
+        ],
+        "matchingSameAs": [
+          "https://twitter.com/cherylnunn"
+        ],
+        "context": [
+          "Home - Cheryl Nunn, MBAe\u2122 Skip to content Home New? Start Here Services Insights About Request a Consultation Request a Consultation Main Menu About Beneficios de elegir un masaje er\u00f3tico en Barcelona para combatir el estr\u00e9s Biography Biz Insights Campaign Finance Reform Cheryl Nunn on News & Social Media Claves para una buena relaci\u00f3n con una escort Cuentas de streaming: c\u00f3mo gestionarlas mejor sin complicarte Driving Results Through Implementat"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "cheryl-nunn",
+      "name": "Cheryl Nunn",
+      "platform": "facebook",
+      "url": "https://facebook.com/cheryl.nunn1",
+      "entityId": "cheryl-nunn",
+      "sourceUrl": "https://www.cherylnunn.com/",
+      "anchorText": "Facebook",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": false,
+        "matchedOfficeTerms": [
+          []
+        ],
+        "excerpt": " Home - Cheryl Nunn, MBAe\u2122 Skip to content Home New? Start Here Services Insights About Request a Consultation Request a Consultation Main Menu About Beneficios de elegir un masaje er\u00f3tico en Barcelona para combatir el estr\u00e9s Biography Biz Insights Campaign Finance Reform Cheryl Nunn on News & Social Media Claves para una buena relaci\u00f3n con una esc"
+      },
+      "fetchedAt": "2026-11-10T19:41:28.720982+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "7b9cc2712262",
+      "triageId": "5167aba78ad2",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2020,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/cheryl-nunn/",
+      "offices": [
+        "State House District 16"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-03",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "hold",
+      "reviewReason": "Cached page mixes political material with unrelated spam. Its six social links require an archived clean campaign page or independent primary corroboration.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/cb8b05fc143f9bfa90675daadf436aa64143a4104a2131bef2fe61dcc7a8b020.json",
+        "body": ".firecrawl/enrichment/cache/1e9a904750e6af35c6beae5d7daa0dbb4de824c58c91445fec984e01573fcec5.html",
+        "sha256": "1e9a904750e6af35c6beae5d7daa0dbb4de824c58c91445fec984e01573fcec5",
+        "finalUrl": "https://www.cherylnunn.com/",
+        "fetchedAt": "2026-11-10T19:41:28.720982+00:00",
+        "matchingAnchors": [
+          "https://www.facebook.com/cheryl.nunn1/"
+        ],
+        "matchingSameAs": [],
+        "context": [
+          "Home - Cheryl Nunn, MBAe\u2122 Skip to content Home New? Start Here Services Insights About Request a Consultation Request a Consultation Main Menu About Beneficios de elegir un masaje er\u00f3tico en Barcelona para combatir el estr\u00e9s Biography Biz Insights Campaign Finance Reform Cheryl Nunn on News & Social Media Claves para una buena relaci\u00f3n con una escort Cuentas de streaming: c\u00f3mo gestionarlas mejor sin complicarte Driving Results Through Implementat"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "cheryl-nunn",
+      "name": "Cheryl Nunn",
+      "platform": "facebook",
+      "url": "https://facebook.com/CherylNunn16",
+      "entityId": "cheryl-nunn",
+      "sourceUrl": "https://www.cherylnunn.com/",
+      "anchorText": "JSON-LD sameAs Cheryl Nunn, MBAe\u2122",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": false,
+        "matchedOfficeTerms": [
+          []
+        ],
+        "excerpt": " Home - Cheryl Nunn, MBAe\u2122 Skip to content Home New? Start Here Services Insights About Request a Consultation Request a Consultation Main Menu About Beneficios de elegir un masaje er\u00f3tico en Barcelona para combatir el estr\u00e9s Biography Biz Insights Campaign Finance Reform Cheryl Nunn on News & Social Media Claves para una buena relaci\u00f3n con una esc"
+      },
+      "fetchedAt": "2026-11-10T19:41:28.720982+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "4b2aaaefab66",
+      "triageId": "e4b57c2019ca",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2020,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/cheryl-nunn/",
+      "offices": [
+        "State House District 16"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-03",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "hold",
+      "reviewReason": "Cached page mixes political material with unrelated spam. Its six social links require an archived clean campaign page or independent primary corroboration.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/cb8b05fc143f9bfa90675daadf436aa64143a4104a2131bef2fe61dcc7a8b020.json",
+        "body": ".firecrawl/enrichment/cache/1e9a904750e6af35c6beae5d7daa0dbb4de824c58c91445fec984e01573fcec5.html",
+        "sha256": "1e9a904750e6af35c6beae5d7daa0dbb4de824c58c91445fec984e01573fcec5",
+        "finalUrl": "https://www.cherylnunn.com/",
+        "fetchedAt": "2026-11-10T19:41:28.720982+00:00",
+        "matchingAnchors": [],
+        "matchingSameAs": [
+          "https://www.facebook.com/CherylNunn16/"
+        ],
+        "context": [
+          "Home - Cheryl Nunn, MBAe\u2122 Skip to content Home New? Start Here Services Insights About Request a Consultation Request a Consultation Main Menu About Beneficios de elegir un masaje er\u00f3tico en Barcelona para combatir el estr\u00e9s Biography Biz Insights Campaign Finance Reform Cheryl Nunn on News & Social Media Claves para una buena relaci\u00f3n con una escort Cuentas de streaming: c\u00f3mo gestionarlas mejor sin complicarte Driving Results Through Implementat"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "cheryl-nunn",
+      "name": "Cheryl Nunn",
+      "platform": "instagram",
+      "url": "https://instagram.com/cheryl_nunn",
+      "entityId": "cheryl-nunn",
+      "sourceUrl": "https://www.cherylnunn.com/",
+      "anchorText": "JSON-LD sameAs Cheryl Nunn, MBAe\u2122",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": false,
+        "matchedOfficeTerms": [
+          []
+        ],
+        "excerpt": " Home - Cheryl Nunn, MBAe\u2122 Skip to content Home New? Start Here Services Insights About Request a Consultation Request a Consultation Main Menu About Beneficios de elegir un masaje er\u00f3tico en Barcelona para combatir el estr\u00e9s Biography Biz Insights Campaign Finance Reform Cheryl Nunn on News & Social Media Claves para una buena relaci\u00f3n con una esc"
+      },
+      "fetchedAt": "2026-11-10T19:41:28.720982+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "e9edb632c46f",
+      "triageId": "3af002d259d3",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2020,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/cheryl-nunn/",
+      "offices": [
+        "State House District 16"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-03",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "hold",
+      "reviewReason": "Cached page mixes political material with unrelated spam. Its six social links require an archived clean campaign page or independent primary corroboration.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/cb8b05fc143f9bfa90675daadf436aa64143a4104a2131bef2fe61dcc7a8b020.json",
+        "body": ".firecrawl/enrichment/cache/1e9a904750e6af35c6beae5d7daa0dbb4de824c58c91445fec984e01573fcec5.html",
+        "sha256": "1e9a904750e6af35c6beae5d7daa0dbb4de824c58c91445fec984e01573fcec5",
+        "finalUrl": "https://www.cherylnunn.com/",
+        "fetchedAt": "2026-11-10T19:41:28.720982+00:00",
+        "matchingAnchors": [],
+        "matchingSameAs": [
+          "https://www.instagram.com/cheryl_nunn/"
+        ],
+        "context": [
+          "Home - Cheryl Nunn, MBAe\u2122 Skip to content Home New? Start Here Services Insights About Request a Consultation Request a Consultation Main Menu About Beneficios de elegir un masaje er\u00f3tico en Barcelona para combatir el estr\u00e9s Biography Biz Insights Campaign Finance Reform Cheryl Nunn on News & Social Media Claves para una buena relaci\u00f3n con una escort Cuentas de streaming: c\u00f3mo gestionarlas mejor sin complicarte Driving Results Through Implementat"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    },
+    {
+      "personId": "cheryl-nunn",
+      "name": "Cheryl Nunn",
+      "platform": "youtube",
+      "url": "https://youtube.com/c/CherylNunn_0",
+      "entityId": "cheryl-nunn",
+      "sourceUrl": "https://www.cherylnunn.com/",
+      "anchorText": "JSON-LD sameAs Cheryl Nunn, MBAe\u2122",
+      "identityEvidence": {
+        "nameMatched": true,
+        "officeContextMatched": false,
+        "matchedOfficeTerms": [
+          []
+        ],
+        "excerpt": " Home - Cheryl Nunn, MBAe\u2122 Skip to content Home New? Start Here Services Insights About Request a Consultation Request a Consultation Main Menu About Beneficios de elegir un masaje er\u00f3tico en Barcelona para combatir el estr\u00e9s Biography Biz Insights Campaign Finance Reform Cheryl Nunn on News & Social Media Claves para una buena relaci\u00f3n con una esc"
+      },
+      "fetchedAt": "2026-11-10T19:41:28.720982+00:00",
+      "evidenceDate": null,
+      "disposition": "ambiguous",
+      "reason": "Historical identity, page context, institutional ownership, redirect or account label needs review",
+      "primaryIdentityMatched": false,
+      "reviewId": "2245d4264a97",
+      "triageId": "08a801382783",
+      "category": "historical_person_review",
+      "triageReason": "Primary page contains the person\u2019s name. Earlier filing-year record; verify continuity and current-versus-archival context.",
+      "latestFilingYear": 2020,
+      "historical": true,
+      "entityUrl": "https://www.electionsutah.org/people/cheryl-nunn/",
+      "offices": [
+        "State House District 16"
+      ],
+      "status": "pending_review",
+      "originalBatch": "exception-batch-03",
+      "reviewedOn": "2026-12-04",
+      "recommendation": "hold",
+      "reviewReason": "Cached page mixes political material with unrelated spam. Its six social links require an archived clean campaign page or independent primary corroboration.",
+      "cachedEvidence": {
+        "metadata": ".firecrawl/enrichment/cache/cb8b05fc143f9bfa90675daadf436aa64143a4104a2131bef2fe61dcc7a8b020.json",
+        "body": ".firecrawl/enrichment/cache/1e9a904750e6af35c6beae5d7daa0dbb4de824c58c91445fec984e01573fcec5.html",
+        "sha256": "1e9a904750e6af35c6beae5d7daa0dbb4de824c58c91445fec984e01573fcec5",
+        "finalUrl": "https://www.cherylnunn.com/",
+        "fetchedAt": "2026-11-10T19:41:28.720982+00:00",
+        "matchingAnchors": [],
+        "matchingSameAs": [
+          "https://www.youtube.com/c/CherylNunn_0"
+        ],
+        "context": [
+          "Home - Cheryl Nunn, MBAe\u2122 Skip to content Home New? Start Here Services Insights About Request a Consultation Request a Consultation Main Menu About Beneficios de elegir un masaje er\u00f3tico en Barcelona para combatir el estr\u00e9s Biography Biz Insights Campaign Finance Reform Cheryl Nunn on News & Social Media Claves para una buena relaci\u00f3n con una escort Cuentas de streaming: c\u00f3mo gestionarlas mejor sin complicarte Driving Results Through Implementat"
+        ]
+      },
+      "approvalStatus": "not_approved",
+      "applied": false
+    }
+  ],
+  "recommendedManifest": {
+    "path": "reports/account-proposals-recommended-2026-12-04.json",
+    "contentHash": "482de109ca6a8e718763430fc84c39d3d150a703e240a9220128738039fffcc1"
+  }
+}

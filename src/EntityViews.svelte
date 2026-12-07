@@ -1,21 +1,22 @@
 <script lang="ts">
+  import { IndexCard } from '@electionsutah/design-system';
   import { tick } from 'svelte';
-  import Breadcrumbs from './Breadcrumbs.svelte';
+  import { Breadcrumbs } from '@electionsutah/design-system';
   import MunicipalResults from './MunicipalResults.svelte';
   import CandidacyHistoryList from './CandidacyHistoryList.svelte';
   import { candidacyHistory } from './lib/candidacy-history';
   import DescriptionText from './DescriptionText.svelte';
-  import Icon from './Icon.svelte';
+  import { Icon } from '@electionsutah/design-system';
   import EntityLinks from './EntityLinks.svelte';
   import OfficeCommunities from './OfficeCommunities.svelte';
   import { officeProfile, partyProfile } from './lib/entity-profiles';
   import { placeEntityLinks, resolveEntityLinks, type EntityLink } from './lib/entity-links';
-  import { anchoredPopover } from './lib/anchored-popover';
+  import { EvidencePopover } from '@electionsutah/design-system';
   import { sentenceExcerpt } from './lib/sentence-excerpt';
-  import IndexControls from './IndexControls.svelte';
-  import IndexHeader from './IndexHeader.svelte';
+  import { IndexControls } from '@electionsutah/design-system';
+  import { IndexHeader } from '@electionsutah/design-system';
   import indexHeaderImages from './data/index-header-images.json';
-  import SortHeader from './SortHeader.svelte';
+  import { SortHeader } from '@electionsutah/design-system';
   import placeProfiles from './data/place-enrichment.json';
   import placeElectionNotes from './data/place-election-notes.json';
   import { placeImageFor, hasOwnPlaceImage } from './lib/place-images';
@@ -436,13 +437,13 @@
           </section>
         </div>
       </header>
-      {#if personProfile}
+      {#if personProfile && (personProfile.biography.trim() || personProfile.priorities.some(priority => priority.trim()) || personProfile.resources.length)}
         <section class="record-section person-profile" aria-labelledby="person-profile-title">
           <div class="record-heading"><p class="eyebrow compact">Profile information</p><h2 id="person-profile-title">About {person.name}</h2></div>
-          <p class="person-biography"><DescriptionText text={personProfile.biography} self={hrefFor(section, id)} {navigate} /></p>
+          {#if personProfile.biography.trim()}<p class="person-biography"><DescriptionText text={personProfile.biography} self={hrefFor(section, id)} {navigate} /></p>{/if}
           {#if personProfile.priorities.length}<h3>Published campaign priorities</h3>
           <ul>{#each personProfile.priorities as priority}<li>{priority}</li>{/each}</ul>{/if}
-          <div class="office-resources" role="group" aria-label={`${person.name} campaign resources`}>{#each personProfile.resources as resource}<a href={resource.url} target="_blank" rel="noreferrer"><strong>{resource.label}</strong><span>{resource.description}</span><b><Icon name="arrow_outward" /><span class="sr-only"> (opens in new tab)</span></b></a>{/each}</div>
+          {#if personProfile.resources.length}<div class="office-resources" role="group" aria-label={`${person.name} campaign resources`}>{#each personProfile.resources as resource}<a href={resource.url} target="_blank" rel="noreferrer"><strong>{resource.label}</strong><span>{resource.description}</span><b><Icon name="arrow_outward" /><span class="sr-only"> (opens in new tab)</span></b></a>{/each}</div>{/if}
           {#if personProfile.sourceUrl}<p class="profile-source">Source: <a href={personProfile.sourceUrl} target="_blank" rel="noreferrer">profile information<span class="sr-only"> (opens in new tab)</span></a>{#if personProfile.lastVerified}, verified <time datetime={personProfile.lastVerified}>{formatDate(personProfile.lastVerified)}</time>{/if}.</p>{/if}
         </section>
       {/if}
@@ -473,10 +474,9 @@
       <Breadcrumbs parent={{ label: 'Parties', href: '/parties/' }} current={party.name} {navigate} />
       <header class="detail-hero party-hero">{#if party.logo}<div class="party-logo" class:inverse-logo={party.id === 'utah-republican-party'}><img src={party.logo} alt={`${party.name} ${party.localCaucus ? 'symbol' : 'logo'}`} /></div>{:else}<div class="party-mark" aria-hidden="true"><Icon name="flag" /></div>{/if}<div class="party-hero-detail"><p class="eyebrow">{partyLabel(party)}</p><div class="entity-heading-row"><h1>{party.name}</h1><EntityLinks links={party.links ?? []} entityName={party.name} /></div>{#if selectedPartyProfile}<p class="detail-summary"><DescriptionText text={selectedPartyProfile.description} self={hrefFor(section, id)} {navigate} /></p>{#if selectedPartyProfile.sources.length}<div class="profile-source">
             <button class="party-sources-toggle" popovertarget={partySourcesPopoverId}>About this affiliation &amp; sources</button>
-            <div class="evidence-popover" id={partySourcesPopoverId} popover="auto" use:anchoredPopover={partySourcesPopoverId} aria-labelledby={`${partySourcesPopoverId}-title`}>
-              <header><strong id={`${partySourcesPopoverId}-title`}>Sources · {party.name}</strong><button popovertarget={partySourcesPopoverId} popovertargetaction="hide" aria-label="Close party sources"><Icon name="close" /></button></header>
+            <EvidencePopover id={partySourcesPopoverId} title={`Sources · ${party.name}`} closeLabel="Close party sources">
               <ul class="evidence-source-list">{#each selectedPartyProfile.sources as source}<li><a href={source.url} target="_blank" rel="noreferrer">{source.label === 'Source' ? new URL(source.url).hostname.replace(/^www\./, '') : source.label}<span class="sr-only"> (opens in new tab)</span></a></li>{/each}</ul>
-            </div>
+            </EvidencePopover>
           </div>{/if}{/if}<p class="detail-summary"><DescriptionText text={party.filings.length ? `${party.filings.length} candidate filings across ${party.years.join(', ')}.` : 'No candidates from this party appear in the archived filing datasets.'} self={hrefFor(section, id)} {navigate} /></p>
         {#if party.id === 'united-utah-party'}
           <p class="detail-summary"><strong>Historical note:</strong> On April 26, 2025, members approved the merger of the United Utah Party (UUP) with the Utah Forward Party to form the <a href={hrefFor('parties', 'forward-party-of-utah')} onclick={(event) => open(event, hrefFor('parties', 'forward-party-of-utah'))}>Forward Party of Utah</a>.</p>
@@ -538,7 +538,7 @@
                 {/if}
                 {#if placeParticipation}
                   <article>
-                    <small>2024 turnout</small>
+                    <small>{voterParticipation.electionDate.slice(0, 4)} turnout</small>
                     <strong>{placeParticipation.turnoutPercent.toFixed(2)}%</strong>
                     <p>{place.county} County · general election</p>
                   </article>
@@ -558,8 +558,7 @@
                   </div>
                   <div class="place-election-details">
                     <button class="place-election-toggle" popovertarget={placePopoverId}>Election details &amp; sources</button>
-                    <div class="evidence-popover place-election-popover" id={placePopoverId} popover="auto" use:anchoredPopover={placePopoverId} aria-labelledby={`${placePopoverId}-title`}>
-                      <header><strong id={`${placePopoverId}-title`}>Election details &amp; sources · {place.name}</strong><button popovertarget={placePopoverId} popovertargetaction="hide" aria-label="Close election details"><Icon name="close" /></button></header>
+                    <EvidencePopover id={placePopoverId} title={`Election details & sources · ${place.name}`} closeLabel="Close election details" className="place-election-popover">
                       <div class="place-source-content">
                         {#each (placeElectionNotes as Record<string, {date: string; title: string; summary: string; source: string}[]>)[place.id] ?? [] as note}
                           <p><strong>{note.title}</strong> · {note.date}<br />{note.summary}</p>
@@ -571,7 +570,8 @@
                           <details class="voter-parties"><summary>Registration by party</summary><dl>{#each Object.entries(placeVoters.parties).sort((a, b) => b[1] - a[1]) as [party, count]}<div><dt>{party}</dt><dd>{formatCount(count)}</dd></div>{/each}</dl></details>
                         {/if}
                         {#if placeParticipation}
-                          <p>2024 general election turnout: {formatCount(placeParticipation.ballotsCast)} ballots cast / {formatCount(placeParticipation.activeRegistered)} active registered voters. Certified November 25, 2024.{place.type !== 'County' ? ' Countywide context, not city turnout.' : ''}</p>
+                          <p>{voterParticipation.election} turnout: {formatCount(placeParticipation.ballotsCast)} ballots cast / {formatCount(placeParticipation.activeRegistered)} active registered voters. Certified {voterParticipation.certifiedOn}.{place.type !== 'County' ? ' Countywide context, not city turnout.' : ''}</p>
+                          {#if voterParticipation.notes}{#each voterParticipation.notes as note}<p>{note}</p>{/each}{/if}
                           <a href={voterParticipation.sourceUrl} target="_blank" rel="noreferrer">Certified canvass <Icon name="arrow_outward" /><span class="sr-only"> (opens in new tab)</span></a>
                         {/if}
                         {#if placeProfile?.population != null}
@@ -579,7 +579,7 @@
                         {/if}
                         {#if placeProfile?.inceptionDate}<p>Founded / established: <a href={placeProfile.wikidataUrl} target="_blank" rel="noreferrer">Wikidata <Icon name="arrow_outward" /><span class="sr-only"> (opens in new tab)</span></a></p>{/if}
                       </div>
-                    </div>
+                    </EvidencePopover>
                   </div>
                 </article>
               </div>
@@ -620,7 +620,8 @@
     />
     {#if section === 'people'}<p class="index-note">Default order: newest election year, then surname. People are counted once in this list, including running mates. A filing is one archived candidacy or ticket record; one person can appear in several filings.</p>{/if}
     {#if view === 'list'}
-      <div class="entity-table-wrap" bind:this={resultsList}>
+      <!-- svelte-ignore a11y_no_noninteractive_tabindex (Scrollable table regions need keyboard focus for horizontal scrolling.) -->
+      <div class="entity-table-wrap" bind:this={resultsList} tabindex="0" role="region" aria-label={tableCaption}>
         <table class="entity-table">
           <caption class="sr-only">{tableCaption}</caption>
           <thead><tr>{#each tableColumns as column (column.key)}<SortHeader key={column.key} label={column.label} {sort} numeric={column.key === 'filings'} onSort={updateSort} />{/each}</tr></thead>
@@ -654,41 +655,39 @@
           {@const cardParty = section === 'people' && card.displayFiling ? partiesById.get(card.displayFiling.partyId) : undefined}
           {@const tileImage = section === 'places' ? placeImageFor(placesById.get(card.id)) : undefined}
           {@const photoPopoverId = `place-photo-${card.id.replaceAll('/', '-')}`}
-          <article class="entity-card index-tile" class:place-tile={section === 'places'} class:person-tile={section === 'people'} class:has-photo={!!tileImage} style={card.accent ? `--card-accent:${card.accent}` : ''} style:--place-photo={tileImage ? `url("${tileImage.src}")` : undefined}>
-            <a class="card-record-link" href={hrefFor(section, card.id)} onclick={(event) => open(event, hrefFor(section, card.id))}>
+          <IndexCard title={card.title} href={hrefFor(section, card.id)} {navigate}
+            variant={section === 'places' ? 'place' : section === 'people' ? 'person' : 'default'}
+            accent={card.accent || 'var(--color-blue)'} photo={tileImage?.src}
+            eyebrow={section !== 'people' && section !== 'places' && !omitColumns.includes('party') ? card.eyebrow : ''}
+            description={section === 'places' ? (card.meta.startsWith('City · ') ? card.meta.slice(7) : '') : section === 'people' ? card.columns[0] : card.meta}
+            count={section === 'people' || filtering ? filingCount(card) : card.count}
+            hasUtilities={section === 'places' || resolveEntityLinks(links).length > 0}
+            status={section !== 'places' && showStatus ? card.statuses.join(' · ') : ''}>
+            <svelte:fragment slot="media">
               {#if section === 'places'}
-                {#if tileImage}
-                  <span class="place-card-photo" aria-hidden="true"></span>
-                {:else}
-                  <span class="place-card-photo place-card-placeholder" aria-hidden="true"><Icon name="location_on" /></span>
-                {/if}
-                <div class="place-card-content">
-                  {#if card.logo}<span class="card-logo emblem-logo"><img src={card.logo} alt={`${card.title} logo`} /></span>{/if}
-                  <h2>{card.title}</h2>
-                  {#if card.meta.startsWith('City · ')}<p>{card.meta.slice(7)}</p>{/if}
-                  <div class="card-footer"><span>{filtering ? filingCount(card) : card.count}</span><b>View record <Icon name="arrow_forward" /></b></div>
-                </div>
-              {:else}
-              <div class="index-card-content">
-              {#if card.logo}<span class="card-logo" class:inverse-logo={card.id === 'utah-republican-party'}><img src={card.logo} alt={`${card.title} logo`} /></span>{:else}{#if section === 'people'}<PersonAvatar personId={card.id} className="card-avatar" />{:else if section === 'offices' || section === 'parties'}<span class="card-avatar icon-avatar" aria-hidden="true"><Icon name={section === 'parties' ? 'flag' : 'workspace_premium'} /></span>{:else}<span class="card-avatar" aria-hidden="true">{card.initials || card.title.charAt(0)}</span>{/if}{/if}
-              {#if section !== 'people' && !omitColumns.includes('party')}<small>{card.eyebrow}</small>{/if}
-              <h2>{card.title}</h2>{#if section === 'people' && !omitColumns.includes('party')}<small class="card-party">{#if cardParty?.logo}<span class="filing-party-logo" class:inverse-logo={cardParty.id === 'utah-republican-party'} style:--party-color={cardParty.color}><img src={cardParty.logo} alt="" loading="lazy" decoding="async" /></span>{/if}<span>{card.columns[1]}</span></small>{/if}<p>{section === 'people' ? card.columns[0] : card.meta}</p>{#if showStatus}<p class="candidate-status"><span class="status-badge">Status</span> {card.statuses.join(' · ')}</p>{/if}<div class="card-footer"><span>{section === 'people' || filtering ? filingCount(card) : card.count}</span><b>View record <Icon name="arrow_forward" /></b></div>
-              </div>
-              {/if}
-            </a>
+                {#if card.logo}<span class="card-logo emblem-logo"><img src={card.logo} alt={`${card.title} logo`} /></span>{/if}
+              {:else if card.logo}<span class="card-logo" class:inverse-logo={card.id === 'utah-republican-party'}><img src={card.logo} alt={`${card.title} logo`} /></span>
+              {:else if section === 'people'}<PersonAvatar personId={card.id} className="card-avatar" />
+              {:else if section === 'offices' || section === 'parties'}<span class="card-avatar icon-avatar" aria-hidden="true"><Icon name={section === 'parties' ? 'flag' : 'workspace_premium'} /></span>
+              {:else}<span class="card-avatar" aria-hidden="true">{card.initials || card.title.charAt(0)}</span>{/if}
+            </svelte:fragment>
+            <svelte:fragment slot="affiliation">
+            {#if section === 'people' && !omitColumns.includes('party')}
+              <small class="card-party">{#if cardParty?.logo}<span class="filing-party-logo" class:inverse-logo={cardParty.id === 'utah-republican-party'} style:--party-color={cardParty.color}><img src={cardParty.logo} alt="" loading="lazy" decoding="async" /></span>{/if}<span>{card.columns[1]}</span></small>
+            {/if}
+            </svelte:fragment>
+              <svelte:fragment slot="utilities">
             {#if section === 'places' || resolveEntityLinks(links).length}
-              <div class="place-card-utilities index-card-utilities">
                 {#if tileImage}
                   <button class="place-election-toggle" popovertarget={photoPopoverId}>Photo credit<span class="sr-only"> for {card.title}</span></button>
-                  <div class="evidence-popover" id={photoPopoverId} popover="auto" use:anchoredPopover={photoPopoverId} aria-labelledby={`${photoPopoverId}-title`}>
-                    <header><strong id={`${photoPopoverId}-title`}>Photo credit · {card.title}</strong><button popovertarget={photoPopoverId} popovertargetaction="hide" aria-label="Close photo credit"><Icon name="close" /></button></header>
+                  <EvidencePopover id={photoPopoverId} title={`Photo credit · ${card.title}`} closeLabel="Close photo credit">
                     <PhotoCredit image={tileImage} label={hasOwnPlaceImage(card.id) ? 'Photo' : `${placesById.get(card.id)?.county} County photo`} className="" />
-                  </div>
+                  </EvidencePopover>
                 {/if}
                 <EntityLinks {links} entityName={card.title} />
-              </div>
             {/if}
-          </article>
+              </svelte:fragment>
+          </IndexCard>
         {:else}
           <p class="no-records">No matching {labels[section].plural.toLowerCase()}.</p>
         {/each}

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Icon from './Icon.svelte';
+  import { Icon } from '@electionsutah/design-system';
   import CountUp from './CountUp.svelte';
   import { onMount } from 'svelte';
   import ResultCard from './ResultCard.svelte';
@@ -10,7 +10,7 @@
   import ResultPersonName from './ResultPersonName.svelte';
   import ResultPartyName from './ResultPartyName.svelte';
   import { resultPerson, retainedJudgeName, personHref, contestTitle } from './lib/result-people';
-  import { count, color, RESULT_COLORS, margin, percent, leader, hasSingleLeader, seatsOf, updated, type Snapshot, type Contest } from './lib/results';
+  import { count, color, RESULT_COLORS, margin, percent, leader, hasSingleLeader, seatsOf, updated, hasOfficialResults, snapshotSource, type Snapshot, type Contest } from './lib/results';
   import { tidySnapshot } from './lib/result-names';
   import { raceSlugs } from './lib/contest-slugs';
   import './labs.css';
@@ -118,7 +118,7 @@
   {#if loading && !data}<p class="labs-message" role="status">Loading the official results snapshot…</p>{/if}
   {#if error}<div class="labs-message" role="alert"><p>{error}</p><button onclick={load}>Try again</button><a href="https://electionresults.utah.gov/results/public/Utah">Official results <Icon name="arrow_outward" /></a></div>{/if}
   {#if data}
-    <div class="results-status"><div><strong class="status-badge" class:official={data.official}><span class="status-dot"></span>{data.official ? 'Official results' : 'Unofficial results'}</strong><span>State updated {updated(data.asOf)}</span></div></div>
+    <div class="results-status"><div><strong class="status-badge" class:official={hasOfficialResults(data)}><span class="status-dot"></span>{hasOfficialResults(data) ? 'Official results' : 'Unofficial results'}</strong><span>State updated {updated(data.asOf)}</span></div></div>
     <p class="snapshot-note">Saved snapshot · Retrieved {updated(data.fetchedAt)}. Results do not update automatically. Votes may still be counted.</p>
     <section class="congress-section" id="congress" aria-labelledby="congress-title">
       <div class="labs-section-heading"><div><p class="labs-kicker">The race for Congress</p><h2 id="congress-title">Four districts. Every vote.</h2></div><p>County maps show who leads in each part of a district.<br />Hover or select a county to explore.</p></div>
@@ -146,6 +146,6 @@
       {#if pages > 1}<div class="results-pagination"><button disabled={page === 1} onclick={() => page--}><Icon name="arrow_back" /> Previous</button><span>Page {page} of {pages}</span><button disabled={page === pages} onclick={() => page++}>Next <Icon name="arrow_forward" /></button></div>{/if}
     </section>
     <section id="race-detail" class="race-detail" aria-labelledby="detail-title"><div class="explorer-intro"><p class="labs-kicker">Look a little closer</p><h2 id="detail-title" tabindex="-1">Every county<br />has a story.</h2><p>Select a race at the results desk, then explore its county vote totals.</p><Combobox id="results-contest-select" label="Choose a contest" rankLabelMatches value={selected?.id || ''} options={contestOptions} placeholder="Search contests…" itemLabel="contest" itemsLabel="contests" hint="Type a race, district, county, or candidate name." emptyMessage="No matching contests. Try another race or candidate name." clearable={false} onSelect={(value) => selectedId = value} /><div class="explorer-note"><strong>Reading the map</strong><p>Each county takes the color of its leading candidate or ballot response. Select a county to see every candidate’s votes and share. Gray means no results for this contest, or a tie.</p><p>“Reporting” means a county or precinct has submitted results. It does not mean every ballot has been counted.</p></div></div><div>{#if selected}{#key selected.id}<ResultCard contest={selected} {countyNames} detailed history={historyData} {historyLoading} />{/key}{/if}</div></section>
-    <section class="about-results" id="about-results"><p class="labs-kicker">Transparent by design</p><h2>Public data. Clear context.</h2><div><p>Results come from the <a href={data.source}>Utah Lieutenant Governor’s official results site</a>. This independent Elections Utah Labs page includes all {count(data.contests.filter(row => !row.county).length)} state-published contests and {count(data.contests.filter(row => row.county).length)} additional local contests from the county feeds.</p><p>This is a saved snapshot, not a live feed. State and county publications may have different update times. Percentages use each contest’s reported vote total. No race calls or turnout estimates are added. Download the JSON for source timestamps and links.</p></div><p class="boundary-credit">County geometry: <a href="https://github.com/plotly/datasets/blob/master/geojson-counties-fips.json">Plotly county GeoJSON (U.S. Census boundaries)</a>. Maps present county aggregates and do not depict the 2026 electoral district boundaries.</p></section>
+    <section class="about-results" id="about-results"><p class="labs-kicker">Transparent by design</p><h2>Public data. Clear context.</h2><div><p>Results come from the <a href={snapshotSource(data)} target="_blank" rel="noreferrer">Utah Lieutenant Governor’s official results publication <Icon name="arrow_outward" /><span class="sr-only"> (opens in new tab)</span></a>. This independent Elections Utah Labs page includes all {count(data.contests.filter(row => !row.county).length)} state-published contests and {count(data.contests.filter(row => row.county).length)} additional local contests from the county feeds.</p><p>The state canvass certifies the numeric contests it covers and separately lists single-county winners. Other local vote totals come from official county publications; their original reporting status is preserved in the download. This is a saved snapshot, not a live feed. State and county publications may have different update times. Percentages use each contest’s reported vote total. Winner labels follow published source records; no additional race calls or turnout estimates are added. Download the JSON for source timestamps and links.</p></div><p class="boundary-credit">County geometry: <a href="https://github.com/plotly/datasets/blob/master/geojson-counties-fips.json">Plotly county GeoJSON (U.S. Census boundaries)</a>. Maps present county aggregates and do not depict the 2026 electoral district boundaries.</p></section>
   {/if}
 </div>

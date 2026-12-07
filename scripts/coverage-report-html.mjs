@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import ts from 'typescript';
 
 // Inline the site's shared positioning action so the saved report also works offline.
-const anchoredPopoverScript = ts.transpileModule(readFileSync(new URL('../src/lib/anchored-popover.ts', import.meta.url), 'utf8').replace('export function', 'function'), { compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.None } }).outputText;
+const anchoredPopoverScript = ts.transpileModule(readFileSync(new URL(import.meta.resolve('@electionsutah/design-system/anchored-popover')), 'utf8').replace('export function', 'function'), { compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.None } }).outputText;
 const sharedPopoverStyles = readFileSync(new URL('../src/app.css', import.meta.url), 'utf8').split('\n').filter(line => line.startsWith('.evidence-popover')).join('\n').replace('max-height:calc(100dvh - var(--space-6))', 'max-height:500px');
 const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const table = (headers, rows, id = '') => `<div class="table-scroll"><table ${id ? `id="${id}"` : ''}><thead><tr>${headers.map(h => `<th scope="col"><button type="button">${escape(h)}</button></th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr>${row.map(cell => `<td>${cell}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;

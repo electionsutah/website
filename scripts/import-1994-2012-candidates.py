@@ -154,6 +154,10 @@ def state_records(key, path):
 
 def municipal_records(key, text):
     output = []
+    # The incorporation primary names the proposed municipality without "City".
+    # Keep this source-specific: modern Cottonwood Heights is a different place.
+    if key == '1999-incorporation-primary':
+        text = re.sub(r'^HOLLADAY COTTONWOOD [1245]\s*$', 'HOLLADAY CITY', text, flags=re.M)
     # Some 1999 PDF tables put name, total and percentage on separate lines.
     text = re.sub(r'([^\n]+)\n\s*([\d,]+)\n\s*(\d*\.\d+%)', r'\1    \2    \3', text)
     text = re.sub(r'(COUNCIL|AT-)\s*\n\s*(MEMBER|#\d|LARGE)', r'\1 \2', text)

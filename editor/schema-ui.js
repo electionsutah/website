@@ -4,6 +4,15 @@
   save.id = 'save'; save.type = 'button'; save.disabled = true; save.textContent = 'Save schema';
   const target = document.getElementById('collection');
   const navigation = document.getElementById('collections');
+  // Measure wrapping headers rather than assuming a fixed desktop height.
+  const stickySizes = new ResizeObserver(entries => {
+    for (const { target, borderBoxSize, contentRect } of entries) {
+      const height = borderBoxSize?.[0]?.blockSize ?? contentRect.height;
+      const property = target.matches('.schema-header') ? '--schema-header-height' : target.id === 'collections' ? '--schema-navigation-height' : '--schema-toolbar-height';
+      document.documentElement.style.setProperty(property, `${height}px`);
+    }
+  });
+  for (const node of document.querySelectorAll('.schema-header, .schema-toolbar, #collections')) stickySizes.observe(node);
   let model, baseline, selected, dirty = false;
   const element = (tag, text, attrs = {}) => {
     const node = document.createElement(tag);
@@ -31,11 +40,11 @@
     title.prepend(collectionIcon(collection.kind));
     const paneHeading = element('div', null, { class: 'schema-pane-heading' });
     const paneIntro = element('div', null, { class: 'schema-pane-intro' });
-    paneIntro.append(title, element('p', collection.editableScope, { class: 'muted' }));
+    paneIntro.append(title);
     const paneActions = element('div', null, { class: 'schema-pane-actions' });
     paneActions.append(save);
     paneHeading.append(paneIntro, paneActions);
-    target.append(paneHeading);
+    target.append(paneHeading, element('p', collection.editableScope, { class: 'muted' }));
     const label = element('label', 'Collection label');
     const input = element('input', null, { type: 'text', maxlength: '100', required: '', value: collection.label });
     input.oninput = () => { collection.label = input.value; markDirty(); };

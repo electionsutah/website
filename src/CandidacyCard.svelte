@@ -1,8 +1,8 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import FilingOfficeHeader from './FilingOfficeHeader.svelte';
-  import Icon from './Icon.svelte';
-  import { anchoredPopover } from './lib/anchored-popover';
+  import { Icon } from '@electionsutah/design-system';
+  import { EvidencePopover } from '@electionsutah/design-system';
   import type { CandidacyHistory, FilingResult } from './lib/candidacy-history';
   import FilingResults from './FilingResults.svelte';
   import CandidacyTimeline from './CandidacyTimeline.svelte';
@@ -42,11 +42,10 @@
     <CandidacyTimeline {history} {result} {otherResults} {navigate} />
     {#if history.reviewId && history.records.length > 1}
       <button class="candidacy-sources" popovertarget={sourcesId}>{history.records.length} source records <Icon name="info" /></button>
-      <div class="evidence-popover" id={sourcesId} popover="auto" use:anchoredPopover={sourcesId} aria-labelledby={`${sourcesId}-title`}>
-        <header><strong id={`${sourcesId}-title`}>Sources for this candidacy</strong><button popovertarget={sourcesId} popovertargetaction="hide" aria-label="Close candidacy sources"><Icon name="close" /></button></header>
+      <EvidencePopover id={sourcesId} title="Sources for this candidacy" closeLabel="Close candidacy sources">
         <p>These records describe the same candidacy. County feeds are reporting sources; they do not establish residence or separate races. Original source records are retained.</p>
         <ul class="evidence-source-list">{#each history.records as row}<li><a href={row.source} target="_blank" rel="noreferrer">{row.officeName}{row.county ? ` · ${row.county} reporting feed` : ''}<span class="sr-only"> (opens in new tab)</span></a><br /><small>{row.sourceStatus}</small></li>{/each}</ul>
-      </div>
+      </EvidencePopover>
     {/if}
   </div>
   {#if resultFilings.length}

@@ -1,13 +1,14 @@
 <script lang="ts">
+  import { IndexCard } from '@electionsutah/design-system';
   import DescriptionText from './DescriptionText.svelte';
-  import Breadcrumbs from './Breadcrumbs.svelte';
-  import Icon from './Icon.svelte';
+  import { Breadcrumbs } from '@electionsutah/design-system';
+  import { Icon } from '@electionsutah/design-system';
   import EntityLinks from './EntityLinks.svelte';
-  import IndexControls from './IndexControls.svelte';
-  import IndexHeader from './IndexHeader.svelte';
+  import { IndexControls } from '@electionsutah/design-system';
+  import { IndexHeader } from '@electionsutah/design-system';
   import indexHeaderImages from './data/index-header-images.json';
   import EntityViews from './EntityViews.svelte';
-  import SortHeader from './SortHeader.svelte';
+  import { SortHeader } from '@electionsutah/design-system';
   import { archiveYearRange, currentDatasetUpdated, elections, electionsByYear, type ElectionCycle } from './lib/entities';
   import { formatCount, formatDate } from './lib/format';
   import { matchesQuery, queryTokens, rankByTitle, searchText } from './lib/search';
@@ -179,17 +180,10 @@
     {:else}
       <div class="entity-grid election-grid">
         {#each sortedCycles as cycle (cycle.year)}
-          <article class="entity-card index-tile election-card">
-            <a class="card-record-link" href={`/elections/${cycle.year}/`} onclick={(event) => open(event, `/elections/${cycle.year}/`)}>
-              <div class="index-card-content">
-              <small>{coverage(cycle)}</small>
-              <h2>{cycle.year}</h2>
-              <p>{cycle.title}</p>
-              <div class="card-footer"><span>{filingCount(cycle)}</span><b>View year <Icon name="arrow_forward" /></b></div>
-              </div>
-            </a>
-            <div class="place-card-utilities index-card-utilities"><EntityLinks links={[{ url: cycle.source, label: cycle.sourceLabel }]} entityName={cycle.title} /></div>
-          </article>
+          <IndexCard variant="election" title={String(cycle.year)} href={`/elections/${cycle.year}/`} {navigate}
+            eyebrow={coverage(cycle)} description={cycle.title} count={filingCount(cycle)} actionLabel="View year">
+            <EntityLinks slot="utilities" links={[{ url: cycle.source, label: cycle.sourceLabel }]} entityName={cycle.title} />
+          </IndexCard>
         {:else}
           <p class="no-records">No matching election years.</p>
         {/each}

@@ -1,0 +1,4669 @@
+{
+  "reviewedOn": "2026-12-07",
+  "summary": {
+    "numericContests": 73,
+    "numericOptions": 163,
+    "voteCountsChanged": 0,
+    "existingCountyCellsChanged": 0,
+    "countyCellsAdded": 116,
+    "winnerSummaries": 89,
+    "winnerFlagsChanged": 185,
+    "recoveredHistoricalContests": 4,
+    "recoveredHistoricalOptions": 18
+  },
+  "documents": [
+    {
+      "stage": "general",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "certifiedOn": "2026-11-23"
+    },
+    {
+      "stage": "primary",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "certifiedOn": "2026-07-20"
+    }
+  ],
+  "turnout": {
+    "activeRegistered": 1784470,
+    "ballotsCast": 1058813,
+    "turnoutPercent": 59.33
+  },
+  "rows": [
+    {
+      "id": "18bd0000-4292-09ee-2072-08df2b02c31c",
+      "stage": "general",
+      "name": "U.S. House District 1",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 5,
+      "winner": "BEN MCADAMS",
+      "office": "/offices/u-s-house-district-1/",
+      "people": [
+        {
+          "name": "Ben McAdams",
+          "href": "/people/ben-mcadams/"
+        },
+        {
+          "name": "Riley Owen",
+          "href": "/people/riley-owen/"
+        },
+        {
+          "name": "Jesse West",
+          "href": "/people/jesse-west/"
+        },
+        {
+          "name": "Elias Henry Montgomery",
+          "href": "/people/elias-henry-montgomery/"
+        },
+        {
+          "name": "Babak ”bobby” Darvish",
+          "href": "/people/babak-bobby-darvish/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-2072-08df2b02c31c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "18bd0000-4292-09ee-28a3-08df2b02c31c",
+      "stage": "general",
+      "name": "U.S. House District 2",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 5,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 5,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/u-s-house-district-2/",
+      "people": [
+        {
+          "name": "Blake D. Moore",
+          "href": "/people/blake-d-moore/"
+        },
+        {
+          "name": "Peter Crosby",
+          "href": "/people/peter-crosby/"
+        },
+        {
+          "name": "Carlton E. Bowen",
+          "href": "/people/carlton-e-bowen/"
+        },
+        {
+          "name": "Robert M. Moesinger",
+          "href": "/people/robert-m-moesinger/"
+        },
+        {
+          "name": "Daniel Cottam",
+          "href": "/people/daniel-cottam/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-28a3-08df2b02c31c",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-3148-08df2b02c31c",
+      "stage": "general",
+      "name": "U.S. House District 3",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 6,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 6,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/u-s-house-district-3/",
+      "people": [
+        {
+          "name": "Celeste Maloy",
+          "href": "/people/celeste-maloy/"
+        },
+        {
+          "name": "Kent S. Udell",
+          "href": "/people/kent-s-udell/"
+        },
+        {
+          "name": "Cassie Easley",
+          "href": "/people/cassie-easley/"
+        },
+        {
+          "name": "Michael R. Stoddard",
+          "href": "/people/michael-r-stoddard/"
+        },
+        {
+          "name": "Ayden Scott",
+          "href": "/people/ayden-scott/"
+        },
+        {
+          "name": "Adonis Hooslyn",
+          "href": "/people/adonis-hooslyn/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-3148-08df2b02c31c",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-3b8d-08df2b02c31c",
+      "stage": "general",
+      "name": "U.S. House District 4",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 7,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 4,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/u-s-house-district-4/",
+      "people": [
+        {
+          "name": "Mike Kennedy",
+          "href": "/people/mike-kennedy/"
+        },
+        {
+          "name": "Jonny Larsen",
+          "href": "/people/jonny-larsen/"
+        },
+        {
+          "name": "Steven Burt",
+          "href": "/people/steven-burt/"
+        },
+        {
+          "name": "Taylor Wright",
+          "href": "/people/taylor-wright/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-3b8d-08df2b02c31c",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-f6a5-08df2b02c31b",
+      "stage": "general",
+      "name": "State Senate District 1 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 8,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 3,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-senate-district-1/",
+      "people": [
+        {
+          "name": "Scott Sandall",
+          "href": "/people/scott-sandall/"
+        },
+        {
+          "name": "Claudia Bigler",
+          "href": "/people/claudia-bigler/"
+        },
+        {
+          "name": "Julie Quinlan",
+          "href": "/people/julie-quinlan/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-f6a5-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-1533-08df2b02c31c",
+      "stage": "general",
+      "name": "State Senate District 5 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 8,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-senate-district-5/",
+      "people": [
+        {
+          "name": "“CJ” Christina Hernandez",
+          "href": "/people/cj-christina-hernandez/"
+        },
+        {
+          "name": "Jill F. Koford",
+          "href": "/people/jill-f-koford/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-1533-08df2b02c31c",
+      "totalsOfficial": true
+    },
+    {
+      "id": "b4e60000-c0a3-7204-5834-08df3933fc5b",
+      "stage": "general",
+      "name": "State Senate District 6",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 3,
+      "winner": "TAMI TRAN",
+      "office": "/offices/state-senate-district-6/",
+      "people": [
+        {
+          "name": "Tami Tran",
+          "href": "/people/tami-tran/"
+        },
+        {
+          "name": "Jared Neal",
+          "href": "/people/jared-neal/"
+        },
+        {
+          "name": "Josh Smith",
+          "href": "/people/josh-smith/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-5834-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "18bd0000-4292-09ee-1a19-08df2b02c31c",
+      "stage": "general",
+      "name": "State Senate District 7 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 9,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 3,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-senate-district-7/",
+      "people": [
+        {
+          "name": "Stephanie Hollist",
+          "href": "/people/stephanie-hollist/"
+        },
+        {
+          "name": "Garret Rushforth",
+          "href": "/people/garret-rushforth/"
+        },
+        {
+          "name": "Jeffrey Ostler",
+          "href": "/people/jeffrey-ostler/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-1a19-08df2b02c31c",
+      "totalsOfficial": true
+    },
+    {
+      "id": "b4e60000-c0a3-7204-7be1-08df3933fc56",
+      "stage": "general",
+      "name": "State Senate District 9",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 3,
+      "winner": "JEN PLUMB",
+      "office": "/offices/state-senate-district-9/",
+      "people": [
+        {
+          "name": "Jen Plumb",
+          "href": "/people/jen-plumb/"
+        },
+        {
+          "name": "Thaddeus A. Evans",
+          "href": "/people/thaddeus-a-evans/"
+        },
+        {
+          "name": "J. Lowry Snow",
+          "href": "/people/j-lowry-snow/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-7be1-08df3933fc56",
+      "totalsOfficial": false
+    },
+    {
+      "id": "18bd0000-4292-09ee-fcdf-08df2b02c31b",
+      "stage": "general",
+      "name": "State Senate District 11 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 9,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-senate-district-11/",
+      "people": [
+        {
+          "name": "Brooks Benson",
+          "href": "/people/brooks-benson/"
+        },
+        {
+          "name": "Emily Buss",
+          "href": "/people/emily-buss/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-fcdf-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "b4e60000-c0a3-7204-7974-08df3933fc5b",
+      "stage": "general",
+      "name": "State Senate District 12",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "KAREN KWAN",
+      "office": "/offices/state-senate-district-12/",
+      "people": [
+        {
+          "name": "Karen Kwan",
+          "href": "/people/karen-kwan/"
+        },
+        {
+          "name": "Deidre Tyler",
+          "href": "/people/deidre-tyler/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-7974-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-7393-08df3933fc5b",
+      "stage": "general",
+      "name": "State Senate District 13",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 3,
+      "winner": "SILVIA CATTEN",
+      "office": "/offices/state-senate-district-13/",
+      "people": [
+        {
+          "name": "Silvia Catten",
+          "href": "/people/silvia-catten/"
+        },
+        {
+          "name": "Ryan L. Mahoney",
+          "href": "/people/ryan-l-mahoney/"
+        },
+        {
+          "name": "Colin Smith",
+          "href": "/people/colin-smith/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-7393-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-6f89-08df3933fc5b",
+      "stage": "general",
+      "name": "State Senate District 14",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 1,
+      "winner": "STEPHANIE PITCHER",
+      "office": "/offices/state-senate-district-14/",
+      "people": [
+        {
+          "name": "Stephanie Pitcher",
+          "href": "/people/stephanie-pitcher/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-6f89-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "18bd0000-4292-09ee-01c3-08df2b02c31c",
+      "stage": "general",
+      "name": "State Senate District 18 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 10,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-senate-district-18/",
+      "people": [
+        {
+          "name": "Doug Fiefia",
+          "href": "/people/doug-fiefia/"
+        },
+        {
+          "name": "A Dane Anderson",
+          "href": "/people/a-dane-anderson/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-01c3-08df2b02c31c",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-068b-08df2b02c31c",
+      "stage": "general",
+      "name": "State Senate District 19 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 10,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-senate-district-19/",
+      "people": [
+        {
+          "name": "Shana Anderson",
+          "href": "/people/shana-anderson/"
+        },
+        {
+          "name": "Kirk Cullimore",
+          "href": "/people/kirk-cullimore/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-068b-08df2b02c31c",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-0b84-08df2b02c31c",
+      "stage": "general",
+      "name": "State Senate District 20 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 10,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-senate-district-20/",
+      "people": [
+        {
+          "name": "Ronald M. Winterton",
+          "href": "/people/ronald-m-winterton/"
+        },
+        {
+          "name": "Annette McRae",
+          "href": "/people/annette-mcrae/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-0b84-08df2b02c31c",
+      "totalsOfficial": true
+    },
+    {
+      "id": "b4e60000-c0a3-7204-68b4-08df3933fc5b",
+      "stage": "general",
+      "name": "State Senate District 21",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 3,
+      "winner": "BRADY BRAMMER",
+      "office": "/offices/state-senate-district-21/",
+      "people": [
+        {
+          "name": "Brady Brammer",
+          "href": "/people/brady-brammer/"
+        },
+        {
+          "name": "Kandee Myers",
+          "href": "/people/kandee-myers/"
+        },
+        {
+          "name": "Wayne Woodfield",
+          "href": "/people/wayne-woodfield/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-68b4-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-6260-08df3933fc5b",
+      "stage": "general",
+      "name": "State Senate District 23",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "KEITH GROVER",
+      "office": "/offices/state-senate-district-23/",
+      "people": [
+        {
+          "name": "Keith Grover",
+          "href": "/people/keith-grover/"
+        },
+        {
+          "name": "Tucker Smith",
+          "href": "/people/tucker-smith/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-6260-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "18bd0000-4292-09ee-106e-08df2b02c31c",
+      "stage": "general",
+      "name": "State Senate District 28 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 11,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-senate-district-28/",
+      "people": [
+        {
+          "name": "Evan J. Vickers",
+          "href": "/people/evan-j-vickers/"
+        },
+        {
+          "name": "Richard S. Robillard",
+          "href": "/people/richard-s-robillard/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-106e-08df2b02c31c",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-4f97-08df2b02c31b",
+      "stage": "general",
+      "name": "State House District 1 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 12,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 3,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-house-district-1/",
+      "people": [
+        {
+          "name": "Thomas Peterson",
+          "href": "/people/thomas-peterson/"
+        },
+        {
+          "name": "Chris Reid",
+          "href": "/people/chris-reid/"
+        },
+        {
+          "name": "Jason O’Dell",
+          "href": "/people/jason-o-dell/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-4f97-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "b4e60000-c0a3-7204-962c-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 2",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "MIKE PETERSEN",
+      "office": "/offices/state-house-district-2/",
+      "people": [
+        {
+          "name": "Mike Petersen",
+          "href": "/people/mike-petersen/"
+        },
+        {
+          "name": "Barbara J. Haggerty",
+          "href": "/people/barbara-j-haggerty/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-962c-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-69cf-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 3",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "PATRICK BELMONT",
+      "office": "/offices/state-house-district-3/",
+      "people": [
+        {
+          "name": "Patrick Belmont",
+          "href": "/people/patrick-belmont/"
+        },
+        {
+          "name": "Jason E. Thompson",
+          "href": "/people/jason-e-thompson/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-69cf-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "18bd0000-4292-09ee-af22-08df2b02c31b",
+      "stage": "general",
+      "name": "State House District 4 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 12,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-house-district-4/",
+      "people": [
+        {
+          "name": "Zane Woolstenhulme",
+          "href": "/people/zane-woolstenhulme/"
+        },
+        {
+          "name": "Tiara Auxier",
+          "href": "/people/tiara-auxier/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-af22-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "b4e60000-c0a3-7204-0727-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 5",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "CASEY SNIDER",
+      "office": "/offices/state-house-district-5/",
+      "people": [
+        {
+          "name": "Casey Snider",
+          "href": "/people/casey-snider/"
+        },
+        {
+          "name": "Kendra Penry",
+          "href": "/people/kendra-penry/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-0727-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "18bd0000-4292-09ee-b94d-08df2b02c31b",
+      "stage": "general",
+      "name": "State House District 6 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 12,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-house-district-6/",
+      "people": [
+        {
+          "name": "Rob Bishop",
+          "href": "/people/rob-bishop/"
+        },
+        {
+          "name": "James Rich",
+          "href": "/people/james-rich/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-b94d-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "b4e60000-c0a3-7204-bb13-08df3933fc5b",
+      "stage": "general",
+      "name": "State House District 7",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "RYAN D. WILCOX",
+      "office": "/offices/state-house-district-7/",
+      "people": [
+        {
+          "name": "Ryan D. Wilcox",
+          "href": "/people/ryan-d-wilcox/"
+        },
+        {
+          "name": "Bianca Mittendorf",
+          "href": "/people/bianca-mittendorf/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-bb13-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "18bd0000-4292-09ee-dab6-08df2b02c31b",
+      "stage": "general",
+      "name": "State House District 8 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 13,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 3,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-house-district-8/",
+      "people": [
+        {
+          "name": "Kim James",
+          "href": "/people/kim-james/"
+        },
+        {
+          "name": "Jason B. Kyle",
+          "href": "/people/jason-b-kyle/"
+        },
+        {
+          "name": "Libby Shelton",
+          "href": "/people/libby-shelton/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-dab6-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "b4e60000-c0a3-7204-8f56-08df3933fc5b",
+      "stage": "general",
+      "name": "State House District 9",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "ANGELA CHOBERKA",
+      "office": "/offices/state-house-district-9/",
+      "people": [
+        {
+          "name": "Angela Choberka",
+          "href": "/people/angela-choberka/"
+        },
+        {
+          "name": "Jake Sawyer",
+          "href": "/people/jake-sawyer/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-8f56-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-c289-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 10",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "ROSEMARY T LESSER",
+      "office": "/offices/state-house-district-10/",
+      "people": [
+        {
+          "name": "Rosemary T. Lesser",
+          "href": "/people/rosemary-t-lesser/"
+        },
+        {
+          "name": "Jim Alvey",
+          "href": "/people/jim-alvey/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-c289-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "18bd0000-4292-09ee-94a1-08df2b02c31b",
+      "stage": "general",
+      "name": "State House District 11 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 13,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-house-district-11/",
+      "people": [
+        {
+          "name": "Katy Hall",
+          "href": "/people/katy-hall/"
+        },
+        {
+          "name": "Dave Calder",
+          "href": "/people/dave-calder/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-94a1-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-9ac5-08df2b02c31b",
+      "stage": "general",
+      "name": "State House District 12 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 13,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-house-district-12/",
+      "people": [
+        {
+          "name": "Mike Schultz",
+          "href": "/people/mike-schultz/"
+        },
+        {
+          "name": "Anna Graff",
+          "href": "/people/anna-graff/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-9ac5-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "b4e60000-c0a3-7204-bc23-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 13",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 3,
+      "winner": "ERIK R. CRAYTHORNE",
+      "office": "/offices/state-house-district-13/",
+      "people": [
+        {
+          "name": "Erik R. Craythorne",
+          "href": "/people/erik-r-craythorne/"
+        },
+        {
+          "name": "Jeffrey Anderson",
+          "href": "/people/jeffrey-anderson/"
+        },
+        {
+          "name": "Tony De Mille",
+          "href": "/people/tony-de-mille/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-bc23-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-b6bb-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 14",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "JOHN TAYLOR",
+      "office": "/offices/state-house-district-14/",
+      "people": [
+        {
+          "name": "John Taylor",
+          "href": "/people/john-taylor/"
+        },
+        {
+          "name": "Brandon Young",
+          "href": "/people/brandon-young/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-b6bb-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-aedc-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 15",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "ARIEL DEFAY",
+      "office": "/offices/state-house-district-15/",
+      "people": [
+        {
+          "name": "Ariel Defay",
+          "href": "/people/ariel-defay/"
+        },
+        {
+          "name": "Anne Berbert",
+          "href": "/people/anne-berbert/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-aedc-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-a729-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 16",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "BOB J STEVENSON",
+      "office": "/offices/state-house-district-16/",
+      "people": [
+        {
+          "name": "Bob J. Stevenson",
+          "href": "/people/bob-j-stevenson/"
+        },
+        {
+          "name": "Abigail Treasure",
+          "href": "/people/abigail-treasure/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-a729-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-a273-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 17",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "LILI BITNER",
+      "office": "/offices/state-house-district-17/",
+      "people": [
+        {
+          "name": "Lili Bitner",
+          "href": "/people/lili-bitner/"
+        },
+        {
+          "name": "Eric Last",
+          "href": "/people/eric-last/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-a273-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-9dec-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 18",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "PAUL CUTLER",
+      "office": "/offices/state-house-district-18/",
+      "people": [
+        {
+          "name": "Paul Cutler",
+          "href": "/people/paul-cutler/"
+        },
+        {
+          "name": "Scott Troxel",
+          "href": "/people/scott-troxel/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-9dec-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-9a9f-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 19",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 1,
+      "winner": "RAYMOND P. WARD",
+      "office": "/offices/state-house-district-19/",
+      "people": [
+        {
+          "name": "Raymond P. Ward",
+          "href": "/people/raymond-p-ward/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-9a9f-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-9195-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 20",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "PHIL GRAVES",
+      "office": "/offices/state-house-district-20/",
+      "people": [
+        {
+          "name": "Phil Graves",
+          "href": "/people/phil-graves/"
+        },
+        {
+          "name": "Melissa Ballard",
+          "href": "/people/melissa-ballard/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-9195-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-8e58-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 21",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 1,
+      "winner": "STEPHEN OTTERSTROM",
+      "office": "/offices/state-house-district-21/",
+      "people": [
+        {
+          "name": "Stephen Otterstrom",
+          "href": "/people/stephen-otterstrom/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-8e58-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-89d4-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 22",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "JEN DAILEY-PROVOST",
+      "office": "/offices/state-house-district-22/",
+      "people": [
+        {
+          "name": "Jen Dailey-Provost",
+          "href": "/people/jen-dailey-provost/"
+        },
+        {
+          "name": "Char Varga",
+          "href": "/people/char-varga/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-89d4-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "18bd0000-4292-09ee-a016-08df2b02c31b",
+      "stage": "general",
+      "name": "State House District 23 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 14,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 3,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-house-district-23/",
+      "people": [
+        {
+          "name": "Hoang Nguyen",
+          "href": "/people/hoang-nguyen/"
+        },
+        {
+          "name": "Franklin D. Robinson",
+          "href": "/people/franklin-d-robinson/"
+        },
+        {
+          "name": "Cabot W. Nelson",
+          "href": "/people/cabot-w-nelson/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-a016-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "b4e60000-c0a3-7204-8537-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 24",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 29,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "GRANT AMJAD MILLER",
+      "office": "/offices/state-house-district-24/",
+      "people": [
+        {
+          "name": "Grant Amjad Miller",
+          "href": "/people/grant-amjad-miller/"
+        },
+        {
+          "name": "Braeden J. Oswald",
+          "href": "/people/braeden-j-oswald/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-8537-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-807e-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 25",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "ANGELA ROMERO",
+      "office": "/offices/state-house-district-25/",
+      "people": [
+        {
+          "name": "Angela Romero",
+          "href": "/people/angela-romero/"
+        },
+        {
+          "name": "Richard T. Nowak",
+          "href": "/people/richard-t-nowak/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-807e-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-7bd2-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 26",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "MICHAEL E FINCH",
+      "office": "/offices/state-house-district-26/",
+      "people": [
+        {
+          "name": "Michael E. Finch",
+          "href": "/people/michael-e-finch/"
+        },
+        {
+          "name": "Matt MacPherson",
+          "href": "/people/matt-macpherson/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-7bd2-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-76cb-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 27",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "LIZ OATES",
+      "office": "/offices/state-house-district-27/",
+      "people": [
+        {
+          "name": "Liz Oates",
+          "href": "/people/liz-oates/"
+        },
+        {
+          "name": "Anthony Loubet",
+          "href": "/people/anthony-loubet/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-76cb-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-7013-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 28",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 3,
+      "winner": "NICHOLEEN PECK",
+      "office": "/offices/state-house-district-28/",
+      "people": [
+        {
+          "name": "Nicholeen Peck",
+          "href": "/people/nicholeen-peck/"
+        },
+        {
+          "name": "Anita Dalrymple",
+          "href": "/people/anita-dalrymple/"
+        },
+        {
+          "name": "Wales Nematollahi",
+          "href": "/people/wales-nematollahi/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-7013-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "18bd0000-4292-09ee-a6b3-08df2b02c31b",
+      "stage": "general",
+      "name": "State House District 29 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 14,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 4,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-house-district-29/",
+      "people": [
+        {
+          "name": "Sheldon Birch",
+          "href": "/people/sheldon-birch/"
+        },
+        {
+          "name": "Sara Snow",
+          "href": "/people/sara-snow/"
+        },
+        {
+          "name": "Jonathan Garrard",
+          "href": "/people/jonathan-garrard/"
+        },
+        {
+          "name": "Tynley Bean",
+          "href": "/people/tynley-bean/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-a6b3-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "b4e60000-c0a3-7204-6353-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 30",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "JAKE FITISEMANU",
+      "office": "/offices/state-house-district-30/",
+      "people": [
+        {
+          "name": "Jake Fitisemanu",
+          "href": "/people/jake-fitisemanu/"
+        },
+        {
+          "name": "Dave Parke",
+          "href": "/people/dave-parke/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-6353-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-5e0a-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 31",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "VERONA MAUGA",
+      "office": "/offices/state-house-district-31/",
+      "people": [
+        {
+          "name": "Verona Mauga",
+          "href": "/people/verona-mauga/"
+        },
+        {
+          "name": "Melody Jones",
+          "href": "/people/melody-jones/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-5e0a-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-58a9-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 32",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "SAHARA HAYES",
+      "office": "/offices/state-house-district-32/",
+      "people": [
+        {
+          "name": "Sahara Hayes",
+          "href": "/people/sahara-hayes/"
+        },
+        {
+          "name": "Aileen Hampton",
+          "href": "/people/aileen-hampton/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-58a9-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-5450-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 33",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "DOUG OWENS",
+      "office": "/offices/state-house-district-33/",
+      "people": [
+        {
+          "name": "Doug Owens",
+          "href": "/people/doug-owens/"
+        },
+        {
+          "name": "Anna Reeves",
+          "href": "/people/anna-reeves/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-5450-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-50c3-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 34",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 1,
+      "winner": "JULIE JACKSON",
+      "office": "/offices/state-house-district-34/",
+      "people": [
+        {
+          "name": "Julie Jackson",
+          "href": "/people/julie-jackson/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-50c3-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-4c1e-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 35",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "ROSALBA DOMINGUEZ",
+      "office": "/offices/state-house-district-35/",
+      "people": [
+        {
+          "name": "Rosalba Dominguez",
+          "href": "/people/rosalba-dominguez/"
+        },
+        {
+          "name": "Monique I. Ketcham",
+          "href": "/people/monique-i-ketcham/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-4c1e-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-476b-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 36",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "BLAKE TOWNSEND",
+      "office": "/offices/state-house-district-36/",
+      "people": [
+        {
+          "name": "Blake Townsend",
+          "href": "/people/blake-townsend/"
+        },
+        {
+          "name": "Jim Dunnigan",
+          "href": "/people/jim-dunnigan/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-476b-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-4300-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 37",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "ASHLEE MATTHEWS",
+      "office": "/offices/state-house-district-37/",
+      "people": [
+        {
+          "name": "Ashlee Matthews",
+          "href": "/people/ashlee-matthews/"
+        },
+        {
+          "name": "Casey Saxton",
+          "href": "/people/casey-saxton/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-4300-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-3e81-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 38",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "SERGIO SOTELO",
+      "office": "/offices/state-house-district-38/",
+      "people": [
+        {
+          "name": "Sergio Sotelo",
+          "href": "/people/sergio-sotelo/"
+        },
+        {
+          "name": "Chris McConnehey",
+          "href": "/people/chris-mcconnehey/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-3e81-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-39f8-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 39",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "DREW HOWELLS",
+      "office": "/offices/state-house-district-39/",
+      "people": [
+        {
+          "name": "Drew Howells",
+          "href": "/people/drew-howells/"
+        },
+        {
+          "name": "Ken Ivory",
+          "href": "/people/ken-ivory/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-39f8-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-36c4-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 40",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 1,
+      "winner": "ANDREW STODDARD",
+      "office": "/offices/state-house-district-40/",
+      "people": [
+        {
+          "name": "Andrew Stoddard",
+          "href": "/people/andrew-stoddard/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-36c4-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-31e9-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 41",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "JOHN ARTHUR",
+      "office": "/offices/state-house-district-41/",
+      "people": [
+        {
+          "name": "John Arthur",
+          "href": "/people/john-arthur/"
+        },
+        {
+          "name": "Darren Croft",
+          "href": "/people/darren-croft/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-31e9-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-2d5e-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 42",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "IVA WILLIAMS",
+      "office": "/offices/state-house-district-42/",
+      "people": [
+        {
+          "name": "Iva Williams",
+          "href": "/people/iva-williams/"
+        },
+        {
+          "name": "Clint Okerlund",
+          "href": "/people/clint-okerlund/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-2d5e-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-285c-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 43",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "OFA MATAGI",
+      "office": "/offices/state-house-district-43/",
+      "people": [
+        {
+          "name": "Ofa Matagi",
+          "href": "/people/ofa-matagi/"
+        },
+        {
+          "name": "Steve Eliason",
+          "href": "/people/steve-eliason/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-285c-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-208d-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 44",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "JESS BIRTCHER",
+      "office": "/offices/state-house-district-44/",
+      "people": [
+        {
+          "name": "Jess Birtcher",
+          "href": "/people/jess-birtcher/"
+        },
+        {
+          "name": "Jordan Teuscher",
+          "href": "/people/jordan-teuscher/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-208d-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-1c29-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 45",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "TRACY MILLER",
+      "office": "/offices/state-house-district-45/",
+      "people": [
+        {
+          "name": "Tracy Miller",
+          "href": "/people/tracy-miller/"
+        },
+        {
+          "name": "Rod Moser",
+          "href": "/people/rod-moser/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-1c29-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-17bc-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 46",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "CAL ROBERTS",
+      "office": "/offices/state-house-district-46/",
+      "people": [
+        {
+          "name": "Cal Roberts",
+          "href": "/people/cal-roberts/"
+        },
+        {
+          "name": "Braxten Rutherford",
+          "href": "/people/braxten-rutherford/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-17bc-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-149c-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 47",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 1,
+      "winner": "MARK A. STRONG",
+      "office": "/offices/state-house-district-47/",
+      "people": [
+        {
+          "name": "Mark A. Strong",
+          "href": "/people/mark-a-strong/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-149c-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-1024-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 48",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "JAKE HUNSAKER",
+      "office": "/offices/state-house-district-48/",
+      "people": [
+        {
+          "name": "Jake Hunsaker",
+          "href": "/people/jake-hunsaker/"
+        },
+        {
+          "name": "Benyde Walker",
+          "href": "/people/benyde-walker/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-1024-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-0bb3-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 49",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "CANDICE B. PIERUCCI",
+      "office": "/offices/state-house-district-49/",
+      "people": [
+        {
+          "name": "Candice B. Pierucci",
+          "href": "/people/candice-b-pierucci/"
+        },
+        {
+          "name": "Lillian Bowles",
+          "href": "/people/lillian-bowles/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-0bb3-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-026b-08df3933fc5c",
+      "stage": "general",
+      "name": "State House District 50",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "STEPHANIE GRICIUS",
+      "office": "/offices/state-house-district-50/",
+      "people": [
+        {
+          "name": "Stephanie Gricius",
+          "href": "/people/stephanie-gricius/"
+        },
+        {
+          "name": "Kristin Meyer",
+          "href": "/people/kristin-meyer/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-026b-08df3933fc5c",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-fdde-08df3933fc5b",
+      "stage": "general",
+      "name": "State House District 51",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "LEAH HANSEN",
+      "office": "/offices/state-house-district-51/",
+      "people": [
+        {
+          "name": "Leah Hansen",
+          "href": "/people/leah-hansen/"
+        },
+        {
+          "name": "Brett Nielsen",
+          "href": "/people/brett-nielsen/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-fdde-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-f916-08df3933fc5b",
+      "stage": "general",
+      "name": "State House District 52",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 3,
+      "winner": "CORY MALOY",
+      "office": "/offices/state-house-district-52/",
+      "people": [
+        {
+          "name": "Cory Maloy",
+          "href": "/people/cory-maloy/"
+        },
+        {
+          "name": "Nicole Melling",
+          "href": "/people/nicole-melling/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-f916-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-f328-08df3933fc5b",
+      "stage": "general",
+      "name": "State House District 53",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 3,
+      "winner": "KAY J. CHRISTOFFERSON",
+      "office": "/offices/state-house-district-53/",
+      "people": [
+        {
+          "name": "Kay Jeffery Christofferson",
+          "href": "/people/kay-jeffery-christofferson/"
+        },
+        {
+          "name": "John Boyd",
+          "href": "/people/john-boyd/"
+        },
+        {
+          "name": "Kevin R. Slater",
+          "href": "/people/kevin-r-slater/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-f328-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-ee91-08df3933fc5b",
+      "stage": "general",
+      "name": "State House District 54",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "KRISTEN S. CHEVRIER",
+      "office": "/offices/state-house-district-54/",
+      "people": [
+        {
+          "name": "Kristen S. Chevrier",
+          "href": "/people/kristen-s-chevrier/"
+        },
+        {
+          "name": "Kristina Robinson",
+          "href": "/people/kristina-robinson/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-ee91-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-e9b5-08df3933fc5b",
+      "stage": "general",
+      "name": "State House District 55",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "JON HAWKINS",
+      "office": "/offices/state-house-district-55/",
+      "people": [
+        {
+          "name": "Jon Hawkins",
+          "href": "/people/jon-hawkins/"
+        },
+        {
+          "name": "Travis Hysell",
+          "href": "/people/travis-hysell/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-e9b5-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-e45e-08df3933fc5b",
+      "stage": "general",
+      "name": "State House District 56",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "VAL L. PETERSON",
+      "office": "/offices/state-house-district-56/",
+      "people": [
+        {
+          "name": "Val L. Peterson",
+          "href": "/people/val-l-peterson/"
+        },
+        {
+          "name": "Natassja Grossman",
+          "href": "/people/natassja-grossman/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-e45e-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-e049-08df3933fc5b",
+      "stage": "general",
+      "name": "State House District 57",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "NELSON ABBOTT",
+      "office": "/offices/state-house-district-57/",
+      "people": [
+        {
+          "name": "Nelson Abbott",
+          "href": "/people/nelson-abbott/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-e049-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-db21-08df3933fc5b",
+      "stage": "general",
+      "name": "State House District 58",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "DAVID SHALLENBERGER",
+      "office": "/offices/state-house-district-58/",
+      "people": [
+        {
+          "name": "David Shallenberger",
+          "href": "/people/david-shallenberger/"
+        },
+        {
+          "name": "Karli Black",
+          "href": "/people/karli-black/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-db21-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "18bd0000-4292-09ee-b418-08df2b02c31b",
+      "stage": "general",
+      "name": "State House District 59 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 15,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-house-district-59/",
+      "people": [
+        {
+          "name": "Celeste T. Johnson",
+          "href": "/people/celeste-t-johnson/"
+        },
+        {
+          "name": "Luke Searle",
+          "href": "/people/luke-searle/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-b418-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "b4e60000-c0a3-7204-d7a3-08df3933fc5b",
+      "stage": "general",
+      "name": "State House District 60",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 1,
+      "winner": "GRANT PACE",
+      "office": "/offices/state-house-district-60/",
+      "people": [
+        {
+          "name": "Grant Pace",
+          "href": "/people/grant-pace/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-d7a3-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-d227-08df3933fc5b",
+      "stage": "general",
+      "name": "State House District 61",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 3,
+      "winner": "LISA SHEPHERD",
+      "office": "/offices/state-house-district-61/",
+      "people": [
+        {
+          "name": "Lisa Shepherd",
+          "href": "/people/lisa-shepherd/"
+        },
+        {
+          "name": "Alan Jimenez",
+          "href": "/people/alan-jimenez/"
+        },
+        {
+          "name": "Jennifer K. Doud",
+          "href": "/people/jennifer-k-doud/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-d227-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-cd8f-08df3933fc5b",
+      "stage": "general",
+      "name": "State House District 62",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "DAVID CHAPPELL",
+      "office": "/offices/state-house-district-62/",
+      "people": [
+        {
+          "name": "David Chappell",
+          "href": "/people/david-chappell/"
+        },
+        {
+          "name": "Norm Thurston",
+          "href": "/people/norm-thurston/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-cd8f-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-c7eb-08df3933fc5b",
+      "stage": "general",
+      "name": "State House District 63",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 30,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 3,
+      "winner": "STEPHEN L. WHYTE",
+      "office": "/offices/state-house-district-63/",
+      "people": [
+        {
+          "name": "Stephen L. Whyte",
+          "href": "/people/stephen-l-whyte/"
+        },
+        {
+          "name": "Mark Youngquist",
+          "href": "/people/mark-youngquist/"
+        },
+        {
+          "name": "Julie Smith",
+          "href": "/people/julie-smith/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-c7eb-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-c320-08df3933fc5b",
+      "stage": "general",
+      "name": "State House District 64",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 31,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "JACKIE LARSON",
+      "office": "/offices/state-house-district-64/",
+      "people": [
+        {
+          "name": "Jackie Larson",
+          "href": "/people/jackie-larson/"
+        },
+        {
+          "name": "Alan Wessman",
+          "href": "/people/alan-wessman/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-c320-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-bfcb-08df3933fc5b",
+      "stage": "general",
+      "name": "State House District 65",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 31,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 1,
+      "winner": "DOUG WELTON",
+      "office": "/offices/state-house-district-65/",
+      "people": [
+        {
+          "name": "Doug Welton",
+          "href": "/people/doug-welton/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-bfcb-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "18bd0000-4292-09ee-be68-08df2b02c31b",
+      "stage": "general",
+      "name": "State House District 66 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 15,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 3,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-house-district-66/",
+      "people": [
+        {
+          "name": "Troy Shelley",
+          "href": "/people/troy-shelley/"
+        },
+        {
+          "name": "Breanne Mashek",
+          "href": "/people/breanne-mashek/"
+        },
+        {
+          "name": "Russ Hatch",
+          "href": "/people/russ-hatch/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-be68-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-c4b0-08df2b02c31b",
+      "stage": "general",
+      "name": "State House District 67 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 15,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-house-district-67/",
+      "people": [
+        {
+          "name": "JR Bird",
+          "href": "/people/jr-bird/"
+        },
+        {
+          "name": "Carl Ingwell",
+          "href": "/people/carl-ingwell/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-c4b0-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-c9da-08df2b02c31b",
+      "stage": "general",
+      "name": "State House District 68 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 16,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-house-district-68/",
+      "people": [
+        {
+          "name": "Scott H. Chew",
+          "href": "/people/scott-h-chew/"
+        },
+        {
+          "name": "Sonya Ray",
+          "href": "/people/sonya-ray/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-c9da-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-cee7-08df2b02c31b",
+      "stage": "general",
+      "name": "State House District 69 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 16,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-house-district-69/",
+      "people": [
+        {
+          "name": "Logan J. Monson",
+          "href": "/people/logan-j-monson/"
+        },
+        {
+          "name": "Tracie Yellowman Tso",
+          "href": "/people/tracie-yellowman-tso/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-cee7-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-d3d4-08df2b02c31b",
+      "stage": "general",
+      "name": "State House District 70 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 17,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 3,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-house-district-70/",
+      "people": [
+        {
+          "name": "Carl R. Albrecht",
+          "href": "/people/carl-r-albrecht/"
+        },
+        {
+          "name": "Stacey D. Pendergraft",
+          "href": "/people/stacey-d-pendergraft/"
+        },
+        {
+          "name": "Zeno B. Parry",
+          "href": "/people/zeno-b-parry/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-d3d4-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "b4e60000-c0a3-7204-b4ec-08df3933fc5b",
+      "stage": "general",
+      "name": "State House District 71",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 31,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "REX P SHIPP",
+      "office": "/offices/state-house-district-71/",
+      "people": [
+        {
+          "name": "Rex P. Shipp",
+          "href": "/people/rex-p-shipp/"
+        },
+        {
+          "name": "Thomas Loveheart",
+          "href": "/people/thomas-loveheart/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-b4ec-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-acaf-08df3933fc5b",
+      "stage": "general",
+      "name": "State House District 72",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 31,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 3,
+      "winner": "JOSEPH ELISON",
+      "office": "/offices/state-house-district-72/",
+      "people": [
+        {
+          "name": "Joseph Elison",
+          "href": "/people/joseph-elison/"
+        },
+        {
+          "name": "Eva M. Weldon",
+          "href": "/people/eva-m-weldon/"
+        },
+        {
+          "name": "April A. Pinkston",
+          "href": "/people/april-a-pinkston/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-acaf-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-a582-08df3933fc5b",
+      "stage": "general",
+      "name": "State House District 73",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 31,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "COLIN W. JACK",
+      "office": "/offices/state-house-district-73/",
+      "people": [
+        {
+          "name": "Colin W. Jack",
+          "href": "/people/colin-w-jack/"
+        },
+        {
+          "name": "Glenn D. Webb",
+          "href": "/people/glenn-d-webb/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-a582-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-9e0e-08df3933fc5b",
+      "stage": "general",
+      "name": "State House District 74",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 31,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "R. NEIL WALTER",
+      "office": "/offices/state-house-district-74/",
+      "people": [
+        {
+          "name": "R. Neil Walter",
+          "href": "/people/r-neil-walter/"
+        },
+        {
+          "name": "Jeffrey N. Lipe",
+          "href": "/people/jeffrey-n-lipe/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-9e0e-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-9692-08df3933fc5b",
+      "stage": "general",
+      "name": "State House District 75",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 31,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "WALT BROOKS",
+      "office": "/offices/state-house-district-75/",
+      "people": [
+        {
+          "name": "Walt Brooks",
+          "href": "/people/walt-brooks/"
+        },
+        {
+          "name": "Rebecca Winsor",
+          "href": "/people/rebecca-winsor/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-9692-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "18bd0000-4292-09ee-e103-08df2b02c31b",
+      "stage": "general",
+      "name": "State School Board District 1 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 18,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-school-board-district-1/",
+      "people": [
+        {
+          "name": "Jennie Earl",
+          "href": "/people/jennie-earl/"
+        },
+        {
+          "name": "Cathy Callow-Heusser",
+          "href": "/people/cathy-callow-heusser/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-e103-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "b4e60000-c0a3-7204-898f-08df3933fc5b",
+      "stage": "general",
+      "name": "State School Board District 2",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 31,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 1,
+      "winner": "KACEE WEAVER",
+      "office": "/offices/state-school-board-district-2/",
+      "people": [
+        {
+          "name": "Kacee Weaver",
+          "href": "/people/kacee-weaver/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-898f-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "18bd0000-4292-09ee-ee41-08df2b02c31b",
+      "stage": "general",
+      "name": "State School Board District 4 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 18,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 1,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-school-board-district-4/",
+      "people": [
+        {
+          "name": "Leann Wood",
+          "href": "/people/leann-wood/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-ee41-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "b4e60000-c0a3-7204-8407-08df3933fc5b",
+      "stage": "general",
+      "name": "State School Board District 5",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 31,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 1,
+      "winner": "SARAH REALE",
+      "office": "/offices/state-school-board-district-5/",
+      "people": [
+        {
+          "name": "Sarah Reale",
+          "href": "/people/sarah-reale/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-8407-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "18bd0000-4292-09ee-f1d5-08df2b02c31b",
+      "stage": "general",
+      "name": "State School Board District 7 (2-Year Term)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 31,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "JAMES MARTIN",
+      "office": "/offices/state-school-board-district-7-2-year-term/",
+      "people": [
+        {
+          "name": "James Martin",
+          "href": "/people/james-martin/"
+        },
+        {
+          "name": "Erin Longacre",
+          "href": "/people/erin-longacre/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-f1d5-08df2b02c31b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "b4e60000-c0a3-7204-7e98-08df3933fc5b",
+      "stage": "general",
+      "name": "State School Board District 8",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 31,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "ARAUENI OLIVARES",
+      "office": "/offices/state-school-board-district-8/",
+      "people": [
+        {
+          "name": "Araueni Olivares",
+          "href": "/people/araueni-olivares/"
+        },
+        {
+          "name": "Nicole McDermott",
+          "href": "/people/nicole-mcdermott/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/b4e60000-c0a3-7204-7e98-08df3933fc5b",
+      "totalsOfficial": false
+    },
+    {
+      "id": "18bd0000-4292-09ee-e5d4-08df2b02c31b",
+      "stage": "general",
+      "name": "State School Board District 11 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 18,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-school-board-district-11/",
+      "people": [
+        {
+          "name": "Tracy J. Nuttall",
+          "href": "/people/tracy-j-nuttall/"
+        },
+        {
+          "name": "Lacey Peterson",
+          "href": "/people/lacey-peterson/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-e5d4-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-ead6-08df2b02c31b",
+      "stage": "general",
+      "name": "State School Board District 14 (Multi-County)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 19,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 1,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-school-board-district-14/",
+      "people": [
+        {
+          "name": "Linda Hanks",
+          "href": "/people/linda-hanks/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-ead6-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-b4f8-08df2b02c2fc",
+      "stage": "general",
+      "name": "Constitutional Amendment A",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 28,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-b4f8-08df2b02c2fc",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-ae31-08df2b02c31a",
+      "stage": "general",
+      "name": "Constitutional Amendment B",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 28,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-ae31-08df2b02c31a",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-0c86-08df2b02c31b",
+      "stage": "general",
+      "name": "Shall JILL M. POHLMAN be retained in the office of Justice of the Supreme Court of Utah?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 20,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Jill M. Pohlman",
+          "href": "/people/jill-m-pohlman/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-0c86-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-28ef-08df2b02c31b",
+      "stage": "general",
+      "name": "Shall MICHELE M. CHRISTIANSEN FORSTER be retained in the office of Judge of the Court of Appeals of Utah?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 20,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Michele M. Christiansen Forster",
+          "href": "/people/michele-m-christiansen-forster/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-28ef-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-3770-08df2b02c31b",
+      "stage": "general",
+      "name": "Shall RYAN M. HARRIS be retained in the office of Judge of the Court of Appeals of Utah?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 20,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Ryan M. Harris",
+          "href": "/people/ryan-m-harris/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-3770-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-113d-08df2b02c31b",
+      "stage": "general",
+      "name": "Shall JOHN DAVID LUTHY be retained in the office of Judge of the Court of Appeals of Utah?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 20,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "John David Luthy",
+          "href": "/people/john-david-luthy/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-113d-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-dd6e-08df2b02c31a",
+      "stage": "general",
+      "name": "Shall DAVID NED MORTENSEN be retained in the office of Judge of the Court of Appeals of Utah?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 20,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "David Ned Mortensen",
+          "href": "/people/david-ned-mortensen/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-dd6e-08df2b02c31a",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-c593-08df2b02c31a",
+      "stage": "general",
+      "name": "Shall AMY JO OLIVER be retained in the office of Judge of the Court of Appeals of Utah?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 21,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Amy Jo Oliver",
+          "href": "/people/amy-jo-oliver/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-c593-08df2b02c31a",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-f05a-08df2b02c31a",
+      "stage": "general",
+      "name": "Shall GREGORY KEITH ORME be retained in the office of Judge of the Court of Appeals of Utah?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 21,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Gregory Keith Orme",
+          "href": "/people/gregory-keith-orme/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-f05a-08df2b02c31a",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-15f3-08df2b02c31b",
+      "stage": "general",
+      "name": "Shall KIRK MAX MORGAN be retained in the office of Judge of the District Court of the First Judicial District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 22,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Kirk Max Morgan",
+          "href": "/people/kirk-max-morgan/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-15f3-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-f9ab-08df2b02c31a",
+      "stage": "general",
+      "name": "Shall JASON CRAIG NELSON be retained in the office of Judge of the District Court of the Second Judicial District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 22,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Jason Craig Nelson",
+          "href": "/people/jason-craig-nelson/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-f9ab-08df2b02c31a",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-e6e4-08df2b02c31a",
+      "stage": "general",
+      "name": "Shall ELDRED BLAINE RAWSON be retained in the office of Judge of the District Court of the Second Judicial District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 22,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Eldred Blaine Rawson",
+          "href": "/people/eldred-blaine-rawson/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-e6e4-08df2b02c31a",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-07b9-08df2b02c31b",
+      "stage": "general",
+      "name": "Shall JENNIFER LYN VALENCIA be retained in the office of Judge of the District Court of the Second Judicial District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 22,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Jennifer Lyn Valencia",
+          "href": "/people/jennifer-lyn-valencia/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-07b9-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-2415-08df2b02c31b",
+      "stage": "general",
+      "name": "Shall MATTHEW DAVID BATES be retained in the office of Judge of the District Court of the Third Judicial District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 23,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Matthew David Bates",
+          "href": "/people/matthew-david-bates/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-2415-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-d3ac-08df2b02c31a",
+      "stage": "general",
+      "name": "Shall CORAL SANCHEZ be retained in the office of Judge of the District Court of the Third Judicial District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 24,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Coral Sanchez",
+          "href": "/people/coral-sanchez/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-d3ac-08df2b02c31a",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-4acb-08df2b02c31b",
+      "stage": "general",
+      "name": "Shall TODD SHAUGHNESSY be retained in the office of Judge of the District Court of the Third Judicial District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 24,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Todd Shaughnessy",
+          "href": "/people/todd-shaughnessy/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-4acb-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-ceca-08df2b02c31a",
+      "stage": "general",
+      "name": "Shall CHARLES A. STORMONT be retained in the office of Judge of the District Court of the Third Judicial District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 24,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Charles A. Stormont",
+          "href": "/people/charles-a-stormont/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-ceca-08df2b02c31a",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-f4fe-08df2b02c31a",
+      "stage": "general",
+      "name": "Shall JARED WILLIAM ELDRIDGE be retained in the office of Judge of the District Court of the Fourth Judicial District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 25,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-f4fe-08df2b02c31a",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-ca4d-08df2b02c31a",
+      "stage": "general",
+      "name": "Shall ANTHONY LEONARD HOWELL be retained in the office of Judge of the District Court of the Fourth Judicial District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 26,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Anthony Leonard Howell",
+          "href": "/people/anthony-leonard-howell/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-ca4d-08df2b02c31a",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-4624-08df2b02c31b",
+      "stage": "general",
+      "name": "Shall THOMAS LOW be retained in the office of Judge of the District Court of the Fourth Judicial District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 26,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Thomas Low",
+          "href": "/people/thomas-low/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-4624-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-1aa3-08df2b02c31b",
+      "stage": "general",
+      "name": "Shall KRAIG POWELL be retained in the office of Judge of the District Court of the Fourth Judicial District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 25,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Kraig Powell",
+          "href": "/people/kraig-powell/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-1aa3-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-ebc3-08df2b02c31a",
+      "stage": "general",
+      "name": "Shall ERIC RUSSELL GENTRY be retained in the office of Judge of the District Court of the Fifth Judicial District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 27,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Eric Russell Gentry",
+          "href": "/people/eric-russell-gentry/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-ebc3-08df2b02c31a",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-fe3e-08df2b02c31a",
+      "stage": "general",
+      "name": "Shall JAY WINWARD be retained in the office of Judge of the District Court of the Fifth Judicial District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 26,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Jay Winward",
+          "href": "/people/jay-winward/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-fe3e-08df2b02c31a",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-1f64-08df2b02c31b",
+      "stage": "general",
+      "name": "Shall MANDY SUE LARSEN be retained in the office of Judge of the District Court of the Sixth Judicial District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 27,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-1f64-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-32bc-08df2b02c31b",
+      "stage": "general",
+      "name": "Shall ROBERT GARRETT NEILL be retained in the office of Judge of the Juvenile Court of the Second Juvenile Court District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 23,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Robert Garrett Neill",
+          "href": "/people/robert-garrett-neill/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-32bc-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-02ea-08df2b02c31b",
+      "stage": "general",
+      "name": "Shall JEFFREY J. NOLAND be retained in the office of Judge of the Juvenile Court of the Second Juvenile Court District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 23,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Jeffrey J. Noland",
+          "href": "/people/jeffrey-j-noland/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-02ea-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-2e08-08df2b02c31b",
+      "stage": "general",
+      "name": "Shall RICK WESTMORELAND be retained in the office of Judge of the Juvenile Court of the Second Juvenile Court District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 23,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Rick Westmoreland",
+          "href": "/people/rick-westmoreland/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-2e08-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-3c99-08df2b02c31b",
+      "stage": "general",
+      "name": "Shall STEVEN K. BECK be retained in the office of Judge of the Juvenile Court of the Third Juvenile Court District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 25,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Steven K. Beck",
+          "href": "/people/steven-k-beck/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-3c99-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-4185-08df2b02c31b",
+      "stage": "general",
+      "name": "Shall SUSAN HEATHER EISENMAN be retained in the office of Judge of the Juvenile Court of the Third Juvenile Court District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 24,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Susan Heather Eisenman",
+          "href": "/people/susan-heather-eisenman/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-4185-08df2b02c31b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-bae5-08df2b02c31a",
+      "stage": "general",
+      "name": "Shall AARON WILLIAM FLATER be retained in the office of Judge of the Juvenile Court of the Third Juvenile Court District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 25,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Aaron William Flater",
+          "href": "/people/aaron-william-flater/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-bae5-08df2b02c31a",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-e1f3-08df2b02c31a",
+      "stage": "general",
+      "name": "Shall DOUGLAS JOHN NIELSEN be retained in the office of Judge of the Juvenile Court of the Fourth Juvenile Court District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 26,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Douglas John Nielsen",
+          "href": "/people/douglas-john-nielsen/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-e1f3-08df2b02c31a",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-c085-08df2b02c31a",
+      "stage": "general",
+      "name": "Shall ALEX GOBLE be retained in the office of Judge of the Juvenile Court of the Sixth Juvenile Court District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 27,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Alex Goble",
+          "href": "/people/alex-goble/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-c085-08df2b02c31a",
+      "totalsOfficial": true
+    },
+    {
+      "id": "18bd0000-4292-09ee-d892-08df2b02c31a",
+      "stage": "general",
+      "name": "Shall CRAIG MILES BUNNELL be retained in the office of Judge of the Juvenile Court of the Seventh Juvenile Court District?",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sourcePage": 27,
+      "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": null,
+      "people": [
+        {
+          "name": "Craig Miles Bunnell",
+          "href": "/people/craig-miles-bunnell/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026/ballot-items/18bd0000-4292-09ee-d892-08df2b02c31a",
+      "totalsOfficial": true
+    },
+    {
+      "id": "Primary06232026-Utah-01000000-b2af-048e-0e42-08dec58cc163",
+      "stage": "primary",
+      "name": "DEM U.S. House District 1",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 8,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 4,
+      "winner": "Ben McAdams",
+      "office": "/offices/u-s-house-district-1/",
+      "people": [
+        {
+          "name": "Ben McAdams",
+          "href": "/people/ben-mcadams/"
+        },
+        {
+          "name": "Nate Blouin",
+          "href": "/people/nate-blouin/"
+        },
+        {
+          "name": "Liban Mohamed",
+          "href": "/people/liban-mohamed/"
+        },
+        {
+          "name": "Michael Farrell",
+          "href": "/people/michael-farrell/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/Primary06232026/ballot-items/01000000-b2af-048e-0e42-08dec58cc163",
+      "totalsOfficial": false
+    },
+    {
+      "id": "Primary06232026-Utah-01000000-b2af-048e-2bcd-08dec58ce469",
+      "stage": "primary",
+      "name": "REP U.S. House District 2",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 4,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 10,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/u-s-house-district-2/",
+      "people": [
+        {
+          "name": "Blake D. Moore",
+          "href": "/people/blake-d-moore/"
+        },
+        {
+          "name": "Karianne Lisonbee",
+          "href": "/people/karianne-lisonbee/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/Primary06232026/ballot-items/01000000-b2af-048e-2bcd-08dec58ce469",
+      "totalsOfficial": true
+    },
+    {
+      "id": "Primary06232026-Utah-01000000-b2af-048e-fee0-08dec58cff3b",
+      "stage": "primary",
+      "name": "REP U.S. House District 3",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 4,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 38,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/u-s-house-district-3/",
+      "people": [
+        {
+          "name": "Celeste Maloy",
+          "href": "/people/celeste-maloy/"
+        },
+        {
+          "name": "Phil Lyman",
+          "href": "/people/phil-lyman/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/Primary06232026/ballot-items/01000000-b2af-048e-fee0-08dec58cff3b",
+      "totalsOfficial": true
+    },
+    {
+      "id": "Primary06232026-Utah-01000000-d357-fcd2-7d23-08dec58d2848",
+      "stage": "primary",
+      "name": "DEM State Senate District 5",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 5,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 6,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-senate-district-5/",
+      "people": [
+        {
+          "name": "“CJ” Christina Hernandez",
+          "href": "/people/cj-christina-hernandez/"
+        },
+        {
+          "name": "Dakota Wurth",
+          "href": "/people/dakota-wurth/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/Primary06232026/ballot-items/01000000-d357-fcd2-7d23-08dec58d2848",
+      "totalsOfficial": true
+    },
+    {
+      "id": "Primary06232026-Utah-01000000-b2af-048e-9c43-08dec58d6937",
+      "stage": "primary",
+      "name": "REP State Senate District 7",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 5,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 3,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 6,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-senate-district-7/",
+      "people": [
+        {
+          "name": "Stephanie Hollist",
+          "href": "/people/stephanie-hollist/"
+        },
+        {
+          "name": "Stuart Adams",
+          "href": "/people/stuart-adams/"
+        },
+        {
+          "name": "Braden Hess",
+          "href": "/people/braden-hess/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/Primary06232026/ballot-items/01000000-b2af-048e-9c43-08dec58d6937",
+      "totalsOfficial": true
+    },
+    {
+      "id": "Primary06232026-Utah-01000000-d357-fcd2-c5a5-08dec58d419a",
+      "stage": "primary",
+      "name": "REP State Senate District 18",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 5,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 4,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-senate-district-18/",
+      "people": [
+        {
+          "name": "Doug Fiefia",
+          "href": "/people/doug-fiefia/"
+        },
+        {
+          "name": "Daniel McCay",
+          "href": "/people/daniel-mccay/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/Primary06232026/ballot-items/01000000-d357-fcd2-c5a5-08dec58d419a",
+      "totalsOfficial": true
+    },
+    {
+      "id": "Primary06232026-Utah-01000000-b2af-048e-2973-08dec58dbc9f",
+      "stage": "primary",
+      "name": "REP State House District 29",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 6,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 6,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-house-district-29/",
+      "people": [
+        {
+          "name": "Sheldon Birch",
+          "href": "/people/sheldon-birch/"
+        },
+        {
+          "name": "Alexis Wheeler",
+          "href": "/people/alexis-wheeler/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/Primary06232026/ballot-items/01000000-b2af-048e-2973-08dec58dbc9f",
+      "totalsOfficial": true
+    },
+    {
+      "id": "Primary06232026-Utah-01000000-d357-fcd2-7989-08dec58ed687",
+      "stage": "primary",
+      "name": "REP State House District 59",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 6,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 4,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-house-district-59/",
+      "people": [
+        {
+          "name": "Luke Searle",
+          "href": "/people/luke-searle/"
+        },
+        {
+          "name": "Jeffrey Pierce",
+          "href": "/people/jeffrey-pierce/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/Primary06232026/ballot-items/01000000-d357-fcd2-7989-08dec58ed687",
+      "totalsOfficial": true
+    },
+    {
+      "id": "Primary06232026-Utah-01000000-b2af-048e-3ac9-08dec58f0ef1",
+      "stage": "primary",
+      "name": "REP State House District 67",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 6,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 6,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-house-district-67/",
+      "people": [
+        {
+          "name": "JR Bird",
+          "href": "/people/jr-bird/"
+        },
+        {
+          "name": "Yvonne H. Jensen",
+          "href": "/people/yvonne-h-jensen/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/Primary06232026/ballot-items/01000000-b2af-048e-3ac9-08dec58f0ef1",
+      "totalsOfficial": true
+    },
+    {
+      "id": "Primary06232026-Utah-01000000-b2af-048e-2c16-08dec58f36a1",
+      "stage": "primary",
+      "name": "REP State House District 69",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 6,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 12,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-house-district-69/",
+      "people": [
+        {
+          "name": "Logan J. Monson",
+          "href": "/people/logan-j-monson/"
+        },
+        {
+          "name": "Daniel Gardner",
+          "href": "/people/daniel-gardner/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/Primary06232026/ballot-items/01000000-b2af-048e-2c16-08dec58f36a1",
+      "totalsOfficial": true
+    },
+    {
+      "id": "Primary06232026-Utah-01000000-d357-fcd2-1e92-08dec58f0f48",
+      "stage": "primary",
+      "name": "REP State School Board District 11",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 7,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 4,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-school-board-district-11/",
+      "people": [
+        {
+          "name": "Tracy J. Nuttall",
+          "href": "/people/tracy-j-nuttall/"
+        },
+        {
+          "name": "Terry L. Hutchinson",
+          "href": "/people/terry-l-hutchinson/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/Primary06232026/ballot-items/01000000-d357-fcd2-1e92-08dec58f0f48",
+      "totalsOfficial": true
+    },
+    {
+      "id": "Primary06232026-Utah-01000000-b2af-048e-c885-08dec58f7a10",
+      "stage": "primary",
+      "name": "REP State School Board District 14",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 7,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "Certified numeric totals",
+      "scope": "State-certified vote totals and county breakdowns; no winner inferred.",
+      "optionsCompared": 2,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 20,
+      "winnerFlagsChanged": 0,
+      "winner": null,
+      "office": "/offices/state-school-board-district-14/",
+      "people": [
+        {
+          "name": "Linda Hanks",
+          "href": "/people/linda-hanks/"
+        },
+        {
+          "name": "Nichole Beecher Isom",
+          "href": "/people/nichole-beecher-isom/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/Utah/elections/Primary06232026/ballot-items/01000000-b2af-048e-c885-08dec58f7a10",
+      "totalsOfficial": true
+    },
+    {
+      "id": "Primary06232026-davis-county-ut-01000000-427c-109d-9105-08debb709fd6",
+      "stage": "primary",
+      "name": "REP State Senate District 6",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 8,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "Tami Tran",
+      "office": "/offices/state-senate-district-6/",
+      "people": [
+        {
+          "name": "Tami Tran",
+          "href": "/people/tami-tran/"
+        },
+        {
+          "name": "Robert Wanlass",
+          "href": "/people/robert-wanlass/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/davis-county-ut/elections/Primary06232026/ballot-items/01000000-427c-109d-9105-08debb709fd6",
+      "totalsOfficial": false
+    },
+    {
+      "id": "Primary06232026-davis-county-ut-01000000-427c-109d-b481-08debb709fd6",
+      "stage": "primary",
+      "name": "REP State House District 14",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 8,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "John Taylor",
+      "office": "/offices/state-house-district-14/",
+      "people": [
+        {
+          "name": "John Taylor",
+          "href": "/people/john-taylor/"
+        },
+        {
+          "name": "Kara Toone",
+          "href": "/people/kara-toone/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/davis-county-ut/elections/Primary06232026/ballot-items/01000000-427c-109d-b481-08debb709fd6",
+      "totalsOfficial": false
+    },
+    {
+      "id": "Primary06232026-davis-county-ut-01000000-427c-109d-b998-08debb709fd6",
+      "stage": "primary",
+      "name": "REP State House District 16",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 8,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "Bob J Stevenson",
+      "office": "/offices/state-house-district-16/",
+      "people": [
+        {
+          "name": "Bob J. Stevenson",
+          "href": "/people/bob-j-stevenson/"
+        },
+        {
+          "name": "Trevor Lee",
+          "href": "/people/trevor-lee/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/davis-county-ut/elections/Primary06232026/ballot-items/01000000-427c-109d-b998-08debb709fd6",
+      "totalsOfficial": false
+    },
+    {
+      "id": "Primary06232026-davis-county-ut-01000000-427c-109d-c012-08debb709fd6",
+      "stage": "primary",
+      "name": "REP State House District 17",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 8,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "Lili Bitner",
+      "office": "/offices/state-house-district-17/",
+      "people": [
+        {
+          "name": "Lili Bitner",
+          "href": "/people/lili-bitner/"
+        },
+        {
+          "name": "Sam Barlow",
+          "href": "/people/sam-barlow/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/davis-county-ut/elections/Primary06232026/ballot-items/01000000-427c-109d-c012-08debb709fd6",
+      "totalsOfficial": false
+    },
+    {
+      "id": "Primary06232026-salt-lake-county-ut-01000000-a5b2-6746-afa8-08dec66916b5",
+      "stage": "primary",
+      "name": "STATE SENATE DISTRICT 13 (DEM)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 8,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 3,
+      "winner": "Silvia Catten",
+      "office": "/offices/state-senate-district-13-dem/",
+      "people": [
+        {
+          "name": "Silvia Catten",
+          "href": "/people/silvia-catten/"
+        },
+        {
+          "name": "Evan Done",
+          "href": "/people/evan-done/"
+        },
+        {
+          "name": "Taylor J. Paden",
+          "href": "/people/taylor-j-paden/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/salt-lake-county-ut/elections/Primary06232026/ballot-items/01000000-a5b2-6746-afa8-08dec66916b5",
+      "totalsOfficial": false
+    },
+    {
+      "id": "Primary06232026-salt-lake-county-ut-01000000-a5b2-6746-afeb-08dec66916b5",
+      "stage": "primary",
+      "name": "STATE SENATE DISTRICT 14 (DEM)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 8,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "Stephanie Pitcher",
+      "office": "/offices/state-senate-district-14-dem/",
+      "people": [
+        {
+          "name": "Stephanie Pitcher",
+          "href": "/people/stephanie-pitcher/"
+        },
+        {
+          "name": "Tayler Khater",
+          "href": "/people/tayler-khater/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/salt-lake-county-ut/elections/Primary06232026/ballot-items/01000000-a5b2-6746-afeb-08dec66916b5",
+      "totalsOfficial": false
+    },
+    {
+      "id": "Primary06232026-salt-lake-county-ut-01000000-a5b2-6746-b02a-08dec66916b5",
+      "stage": "primary",
+      "name": "STATE HOUSE DISTRICT 21 (DEM)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 8,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "Stephen Otterstrom",
+      "office": "/offices/state-house-district-21-dem/",
+      "people": [
+        {
+          "name": "Stephen Otterstrom",
+          "href": "/people/stephen-otterstrom/"
+        },
+        {
+          "name": "Aaron Wiley",
+          "href": "/people/aaron-wiley/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/salt-lake-county-ut/elections/Primary06232026/ballot-items/01000000-a5b2-6746-b02a-08dec66916b5",
+      "totalsOfficial": false
+    },
+    {
+      "id": "Primary06232026-salt-lake-county-ut-01000000-a5b2-6746-b042-08dec66916b5",
+      "stage": "primary",
+      "name": "STATE HOUSE DISTRICT 34 (DEM)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 8,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "Julie Jackson",
+      "office": "/offices/state-house-district-34-dem/",
+      "people": [
+        {
+          "name": "Julie Jackson",
+          "href": "/people/julie-jackson/"
+        },
+        {
+          "name": "Erin Jemison",
+          "href": "/people/erin-jemison/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/salt-lake-county-ut/elections/Primary06232026/ballot-items/01000000-a5b2-6746-b042-08dec66916b5",
+      "totalsOfficial": false
+    },
+    {
+      "id": "Primary06232026-salt-lake-county-ut-01000000-a5b2-6746-b0b3-08dec66916b5",
+      "stage": "primary",
+      "name": "STATE HOUSE DISTRICT 38 (REP)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 8,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "Chris McConnehey",
+      "office": "/offices/state-house-district-38-rep/",
+      "people": [
+        {
+          "name": "Chris McConnehey",
+          "href": "/people/chris-mcconnehey/"
+        },
+        {
+          "name": "Gloria Vindas",
+          "href": "/people/gloria-vindas/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/salt-lake-county-ut/elections/Primary06232026/ballot-items/01000000-a5b2-6746-b0b3-08dec66916b5",
+      "totalsOfficial": false
+    },
+    {
+      "id": "Primary06232026-salt-lake-county-ut-01000000-a5b2-6746-b0cc-08dec66916b5",
+      "stage": "primary",
+      "name": "STATE HOUSE DISTRICT 40 (DEM)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 8,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "Andrew Stoddard",
+      "office": "/offices/state-house-district-40-dem/",
+      "people": [
+        {
+          "name": "Andrew Stoddard",
+          "href": "/people/andrew-stoddard/"
+        },
+        {
+          "name": "Wendy Davis",
+          "href": "/people/wendy-davis/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/salt-lake-county-ut/elections/Primary06232026/ballot-items/01000000-a5b2-6746-b0cc-08dec66916b5",
+      "totalsOfficial": false
+    },
+    {
+      "id": "Primary06232026-salt-lake-county-ut-01000000-a5b2-6746-b0e5-08dec66916b5",
+      "stage": "primary",
+      "name": "STATE HOUSE DISTRICT 41 (REP)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 8,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "Darren Croft",
+      "office": "/offices/state-house-district-41-rep/",
+      "people": [
+        {
+          "name": "Darren Croft",
+          "href": "/people/darren-croft/"
+        },
+        {
+          "name": "Eryn A. Russo",
+          "href": "/people/eryn-a-russo/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/salt-lake-county-ut/elections/Primary06232026/ballot-items/01000000-a5b2-6746-b0e5-08dec66916b5",
+      "totalsOfficial": false
+    },
+    {
+      "id": "Primary06232026-salt-lake-county-ut-01000000-a5b2-6746-b10a-08dec66916b5",
+      "stage": "primary",
+      "name": "STATE HOUSE DISTRICT 44 (REP)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 8,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "Jordan Teuscher",
+      "office": "/offices/state-house-district-44-rep/",
+      "people": [
+        {
+          "name": "Jordan Teuscher",
+          "href": "/people/jordan-teuscher/"
+        },
+        {
+          "name": "Scott Stephenson",
+          "href": "/people/scott-stephenson/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/salt-lake-county-ut/elections/Primary06232026/ballot-items/01000000-a5b2-6746-b10a-08dec66916b5",
+      "totalsOfficial": false
+    },
+    {
+      "id": "Primary06232026-salt-lake-county-ut-01000000-a5b2-6746-b128-08dec66916b5",
+      "stage": "primary",
+      "name": "STATE HOUSE DISTRICT 48 (REP)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 8,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "Jake Hunsaker",
+      "office": "/offices/state-house-district-48-rep/",
+      "people": [
+        {
+          "name": "Jake Hunsaker",
+          "href": "/people/jake-hunsaker/"
+        },
+        {
+          "name": "Nik Anderson",
+          "href": "/people/nik-anderson/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/salt-lake-county-ut/elections/Primary06232026/ballot-items/01000000-a5b2-6746-b128-08dec66916b5",
+      "totalsOfficial": false
+    },
+    {
+      "id": "Primary06232026-salt-lake-county-ut-01000000-a5b2-6746-b13f-08dec66916b5",
+      "stage": "primary",
+      "name": "STATE SCHOOL BOARD DISTRICT 8 (REP)",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 8,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "Nicole McDermott",
+      "office": "/offices/state-school-board-district-8-rep/",
+      "people": [
+        {
+          "name": "Nicole McDermott",
+          "href": "/people/nicole-mcdermott/"
+        },
+        {
+          "name": "Trina Christensen",
+          "href": "/people/trina-christensen/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/salt-lake-county-ut/elections/Primary06232026/ballot-items/01000000-a5b2-6746-b13f-08dec66916b5",
+      "totalsOfficial": false
+    },
+    {
+      "id": "Primary06232026-utah-county-ut-01000000-569c-1594-d403-08deccba80e6",
+      "stage": "primary",
+      "name": "REP Republican for Senate District 21",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-Primary-Election-Results-Certification.pdf",
+      "sourcePage": 8,
+      "sourceSha256": "40cbbdcb153a5fb2a240f1db0b6f3c810c23719dedf79876b7e3f1f7a673c426",
+      "kind": "County winner summary",
+      "scope": "County-certified winner reported for information only; vote counts are not supplied.",
+      "optionsCompared": 0,
+      "voteCountsChanged": 0,
+      "existingCountyCellsChanged": 0,
+      "countyCellsAdded": 0,
+      "winnerFlagsChanged": 2,
+      "winner": "Brady Brammer",
+      "office": null,
+      "people": [
+        {
+          "name": "Brady Brammer",
+          "href": "/people/brady-brammer/"
+        },
+        {
+          "name": "Kelly Smith",
+          "href": "/people/kelly-smith/"
+        }
+      ],
+      "originalSource": "https://electionresults.utah.gov/results/public/utah-county-ut/elections/Primary06232026/ballot-items/01000000-569c-1594-d403-08deccba80e6",
+      "totalsOfficial": false
+    }
+  ]
+}

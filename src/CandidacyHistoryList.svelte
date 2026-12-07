@@ -1,5 +1,5 @@
 <script lang="ts">
-  import IndexControls from './IndexControls.svelte';
+  import { IndexControls } from '@electionsutah/design-system';
   import CandidacyCard from './CandidacyCard.svelte';
   import { type Filing } from './lib/entities';
   import { candidacyHistory } from './lib/candidacy-history';

@@ -1,0 +1,75 @@
+{
+  "reviewedOn": "2026-12-04",
+  "productionChanges": 0,
+  "requests": [
+    {
+      "cache": ".firecrawl/docket-2026-12-04/historical-2006-search.json",
+      "sha256": "ace1a099bdf9e44f067bcbb859e5c7b2235f51cadd07ea1ae150074df6615905",
+      "requestId": "01a242e8-9ac3-731d-afe6-dd6c5091289b",
+      "creditsUsed": 50,
+      "sources": [
+        "https://vote.utah.gov/wp-content/uploads/2023/09/2006Gen.pdf",
+        "https://vote.utah.gov/historical-election-results/",
+        "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2006-11-07-general-election.pdf"
+      ],
+      "outcome": "no_new_matching_named_roster",
+      "retrievedOn": "2026-12-04",
+      "nextReviewOn": "2027-01-04"
+    },
+    {
+      "cache": ".firecrawl/docket-2026-12-04/historical-2006-county.json",
+      "sha256": "509c3b8f054949a573a04851feb55a193dbd7d3e590c3f6ef9b51767a6e273a5",
+      "requestId": "01a242e9-66c9-7478-bfae-449afadc3935",
+      "creditsUsed": 0,
+      "sources": [],
+      "outcome": "no_new_matching_named_roster",
+      "retrievedOn": "2026-12-04",
+      "nextReviewOn": "2027-01-04"
+    },
+    {
+      "cache": ".firecrawl/docket-2026-12-04/lynndyl-followup.json",
+      "sha256": "d6a2f294f7927f169847a9915dd3cbdb98fcc70bdf6cfc51e03d6c9dd4e7048a",
+      "requestId": "01a242e8-b8f5-737e-b543-2c93f4fe1a72",
+      "creditsUsed": 4,
+      "sources": [
+        "https://www.utah.gov/pmn/sitemap/notice/971857.html",
+        "https://lynndyl.utah.gov/2023-lynndyl-town-municipal-election-notice/"
+      ],
+      "outcome": "no_new_matching_named_roster",
+      "retrievedOn": "2026-12-04",
+      "nextReviewOn": "2027-01-04"
+    }
+  ],
+  "millard": {
+    "sourceUrl": "https://vote.utah.gov/wp-content/uploads/2025/11/G25_Canvass_Millard.pdf",
+    "cache": ".firecrawl/docket-2026-12-04/millard-full.pdf",
+    "sha256": "e742a79301e01ea78e6f732ff9de2be6001179f0874d4b8f2456e66065fd6f9f",
+    "pages": 48,
+    "method": "Text extraction plus visual contact-sheet review of all 48 pages. No numeric transcription from thumbnails.",
+    "finding": "Summary and precinct results cover Delta, Hinckley, Kanosh and Fillmore; remaining pages are audit and certification materials. No named Lynndyl roster or cancellation resolution found. Absence is not proof of cancellation.",
+    "disposition": "unresolved",
+    "nextStep": "Find Lynndyl town-specific signed cancellation resolution, canvass or filed candidate list."
+  },
+  "historical": {
+    "finding": "Broad 2006 query returned the already-cached defective statewide canvass and historical index. Narrow county-canvass query produced no web results. No additions justified.",
+    "missing2006HouseDistricts": [
+      1,
+      2,
+      4,
+      11,
+      53,
+      54,
+      55,
+      67,
+      68,
+      69,
+      73
+    ],
+    "nextStep": "Retrieve county-specific 2006 canvasses for missing multi-county districts; retain existing source defects and do not infer names or totals."
+  },
+  "municipal": {
+    "finding": "Official 2025 Lynndyl filing notice specifies offices and filing process, without candidate names. The 2023 notice is outside the target cycle.",
+    "sourceUrl": "https://www.utah.gov/pmn/sitemap/notice/971857.html",
+    "remaining": "Existing municipal gaps remain open; this pass only revisited Lynndyl and the full Millard county canvass."
+  }
+}

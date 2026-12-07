@@ -1,10 +1,18 @@
 /* Decap's documented browser globals keep this local editor independent of the site's framework. */
 (async function () {
   const { CMS, createClass, h } = window;
+  let observedHeader;
+  const headerSize = typeof ResizeObserver === 'function' ? new ResizeObserver(entries => {
+    for (const { target } of entries) document.documentElement.style.setProperty('--editor-header-height', `${target.getBoundingClientRect().height}px`);
+  }) : null;
   // Keep the companion screen accessible in Decap's header across route changes.
   const addSchemaLink = () => {
     const menu = document.querySelector('header nav ul');
     if (!menu) return;
+    const header = menu.closest('header');
+    if (header !== observedHeader) {
+      headerSize?.disconnect(); headerSize?.observe(header); observedHeader = header;
+    }
     // Schema's Media link hands off to Decap's real media-library action.
     if (window.location.search?.includes('open=media')) {
       const media = [...menu.querySelectorAll('button')].find(button => button.textContent.trim() === 'Media');

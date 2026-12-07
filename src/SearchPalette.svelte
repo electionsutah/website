@@ -1,7 +1,7 @@
 <script lang="ts">
-  import Icon from './Icon.svelte';
+  import { Icon } from '@electionsutah/design-system';
   import PersonAvatar from './PersonAvatar.svelte';
-  import SearchField from './SearchField.svelte';
+  import { SearchField } from '@electionsutah/design-system';
   import { onMount } from 'svelte';
   import { archiveYearRange, elections, offices, parties, partyLabel, people, places } from './lib/entities';
   import { formatCount } from './lib/format';

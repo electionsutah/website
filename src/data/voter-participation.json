@@ -1,160 +1,165 @@
 {
- "election": "2024 General Election",
- "electionDate": "2024-11-05",
- "certifiedOn": "2024-11-25",
- "sourceUrl": "https://vote.utah.gov/wp-content/uploads/2025/02/2024-General-Election-Statewide-Canvass-2.pdf",
- "sourcePage": 3,
- "denominator": "Active registered voters in the 2024 certified canvass",
+ "election": "2026 General Election",
+ "electionDate": "2026-11-03",
+ "certifiedOn": "2026-11-23",
+ "sourceUrl": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+ "sourceSha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+ "sourcePage": 4,
+ "denominator": "Active registered voters as of October 30, 2026, in the certified canvass",
+ "notes": [
+  "*This official canvass report contains the number of active registered voters as of October 30, 2026 (20A-3a-405). Wasatch used the number on Nov. 1 for their reports.",
+  "The auditor letter on page 32 explains that Wasatch County used 21,953 active voters as of November 1; the statewide canvass uses 21,985 as of October 30."
+ ],
  "state": {
-  "activeRegistered": 1793419,
-  "ballotsCast": 1529138,
-  "turnoutPercent": 85.26
+  "activeRegistered": 1784470,
+  "ballotsCast": 1058813,
+  "turnoutPercent": 59.33
  },
  "counties": {
   "beaver": {
-   "activeRegistered": 3793,
-   "ballotsCast": 3253,
-   "turnoutPercent": 85.76
+   "activeRegistered": 3847,
+   "ballotsCast": 2118,
+   "turnoutPercent": 55.06
   },
   "box-elder": {
-   "activeRegistered": 33569,
-   "ballotsCast": 29668,
-   "turnoutPercent": 88.38
+   "activeRegistered": 33799,
+   "ballotsCast": 20247,
+   "turnoutPercent": 59.9
   },
   "cache": {
-   "activeRegistered": 72011,
-   "ballotsCast": 62148,
-   "turnoutPercent": 86.3
+   "activeRegistered": 70653,
+   "ballotsCast": 42549,
+   "turnoutPercent": 60.22
   },
   "carbon": {
-   "activeRegistered": 11479,
-   "ballotsCast": 9610,
-   "turnoutPercent": 83.72
+   "activeRegistered": 10896,
+   "ballotsCast": 6807,
+   "turnoutPercent": 62.47
   },
   "daggett": {
-   "activeRegistered": 651,
-   "ballotsCast": 557,
-   "turnoutPercent": 85.56
+   "activeRegistered": 688,
+   "ballotsCast": 384,
+   "turnoutPercent": 55.81
   },
   "davis": {
-   "activeRegistered": 202927,
-   "ballotsCast": 172869,
-   "turnoutPercent": 85.19
+   "activeRegistered": 200115,
+   "ballotsCast": 118206,
+   "turnoutPercent": 59.07
   },
   "duchesne": {
-   "activeRegistered": 10630,
-   "ballotsCast": 9067,
-   "turnoutPercent": 85.3
+   "activeRegistered": 10440,
+   "ballotsCast": 5337,
+   "turnoutPercent": 51.12
   },
   "emery": {
-   "activeRegistered": 5885,
-   "ballotsCast": 5077,
-   "turnoutPercent": 86.27
+   "activeRegistered": 5755,
+   "ballotsCast": 2963,
+   "turnoutPercent": 51.49
   },
   "garfield": {
-   "activeRegistered": 3216,
-   "ballotsCast": 2857,
-   "turnoutPercent": 88.84
+   "activeRegistered": 3250,
+   "ballotsCast": 2060,
+   "turnoutPercent": 63.38
   },
   "grand": {
-   "activeRegistered": 5872,
-   "ballotsCast": 5371,
-   "turnoutPercent": 91.47
+   "activeRegistered": 5874,
+   "ballotsCast": 4628,
+   "turnoutPercent": 78.79
   },
   "iron": {
-   "activeRegistered": 32149,
-   "ballotsCast": 28457,
-   "turnoutPercent": 88.52
+   "activeRegistered": 32827,
+   "ballotsCast": 17982,
+   "turnoutPercent": 54.78
   },
   "juab": {
-   "activeRegistered": 7506,
-   "ballotsCast": 6616,
-   "turnoutPercent": 88.14
+   "activeRegistered": 7677,
+   "ballotsCast": 3810,
+   "turnoutPercent": 49.63
   },
   "kane": {
-   "activeRegistered": 5106,
-   "ballotsCast": 4560,
-   "turnoutPercent": 89.31
+   "activeRegistered": 5112,
+   "ballotsCast": 3395,
+   "turnoutPercent": 66.41
   },
   "millard": {
-   "activeRegistered": 7382,
-   "ballotsCast": 6500,
-   "turnoutPercent": 88.05
+   "activeRegistered": 7264,
+   "ballotsCast": 4149,
+   "turnoutPercent": 57.12
   },
   "morgan": {
-   "activeRegistered": 8149,
-   "ballotsCast": 7005,
-   "turnoutPercent": 85.96
+   "activeRegistered": 8313,
+   "ballotsCast": 4698,
+   "turnoutPercent": 56.51
   },
   "piute": {
-   "activeRegistered": 1094,
-   "ballotsCast": 977,
-   "turnoutPercent": 89.31
+   "activeRegistered": 1112,
+   "ballotsCast": 737,
+   "turnoutPercent": 66.28
   },
   "rich": {
-   "activeRegistered": 1585,
-   "ballotsCast": 1465,
-   "turnoutPercent": 92.43
+   "activeRegistered": 1590,
+   "ballotsCast": 1269,
+   "turnoutPercent": 79.81
   },
   "salt-lake": {
-   "activeRegistered": 614757,
-   "ballotsCast": 521789,
-   "turnoutPercent": 84.88
+   "activeRegistered": 604694,
+   "ballotsCast": 390832,
+   "turnoutPercent": 64.63
   },
   "san-juan": {
-   "activeRegistered": 7618,
-   "ballotsCast": 6441,
-   "turnoutPercent": 84.55
+   "activeRegistered": 8092,
+   "ballotsCast": 5182,
+   "turnoutPercent": 64.04
   },
   "sanpete": {
-   "activeRegistered": 15660,
-   "ballotsCast": 13226,
-   "turnoutPercent": 84.46
+   "activeRegistered": 15540,
+   "ballotsCast": 8753,
+   "turnoutPercent": 56.33
   },
   "sevier": {
-   "activeRegistered": 12449,
-   "ballotsCast": 11072,
-   "turnoutPercent": 88.94
+   "activeRegistered": 12498,
+   "ballotsCast": 6490,
+   "turnoutPercent": 51.93
   },
   "summit": {
-   "activeRegistered": 29718,
-   "ballotsCast": 26482,
-   "turnoutPercent": 89.11
+   "activeRegistered": 29388,
+   "ballotsCast": 20223,
+   "turnoutPercent": 68.81
   },
   "tooele": {
-   "activeRegistered": 41656,
-   "ballotsCast": 34652,
-   "turnoutPercent": 83.19
+   "activeRegistered": 41911,
+   "ballotsCast": 21489,
+   "turnoutPercent": 51.27
   },
   "uintah": {
-   "activeRegistered": 18490,
-   "ballotsCast": 16036,
-   "turnoutPercent": 86.73
+   "activeRegistered": 18095,
+   "ballotsCast": 9606,
+   "turnoutPercent": 53.09
   },
   "utah": {
-   "activeRegistered": 368875,
-   "ballotsCast": 308981,
-   "turnoutPercent": 83.76
+   "activeRegistered": 374970,
+   "ballotsCast": 194737,
+   "turnoutPercent": 51.93
   },
   "wasatch": {
-   "activeRegistered": 21875,
-   "ballotsCast": 18979,
-   "turnoutPercent": 86.76
+   "activeRegistered": 21985,
+   "ballotsCast": 14393,
+   "turnoutPercent": 65.47
   },
   "washington": {
-   "activeRegistered": 112656,
-   "ballotsCast": 99137,
-   "turnoutPercent": 88.0
+   "activeRegistered": 113087,
+   "ballotsCast": 65255,
+   "turnoutPercent": 57.7
   },
   "wayne": {
-   "activeRegistered": 1862,
-   "ballotsCast": 1674,
-   "turnoutPercent": 89.9
+   "activeRegistered": 1834,
+   "ballotsCast": 1216,
+   "turnoutPercent": 66.3
   },
   "weber": {
-   "activeRegistered": 134799,
-   "ballotsCast": 114612,
-   "turnoutPercent": 85.02
+   "activeRegistered": 133164,
+   "ballotsCast": 79298,
+   "turnoutPercent": 59.55
   }
  }
 }

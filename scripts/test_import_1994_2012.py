@@ -10,6 +10,25 @@ spec.loader.exec_module(module)
 
 
 class EarlierRosterTests(unittest.TestCase):
+    def test_incorporation_primary_locality_and_wrapped_vote_cells(self):
+        module.base.SOURCES.update(module.SOURCES)
+        module.base.DATES.update(module.DATES)
+        text = '''HOLLADAY COTTONWOOD 1
+FOR CITY COUNCIL #1
+GRANT G ORTON
+\f 142
+21.52%
+HOLLADAY COTTONWOOD 2
+FOR CITY COUNCIL #2
+DELPHA A. BAIRD
+125
+31.33%
+'''
+        rows = module.municipal_records('1999-incorporation-primary', text)
+        self.assertEqual([(r['city'], r['office'], r['votes']) for r in rows],
+                         [('Holladay', 'Holladay Council District 1', 142),
+                          ('Holladay', 'Holladay Council District 2', 125)])
+
     def test_ballot_suffixes_and_embedded_nicknames(self):
         self.assertEqual(module.ballot_name('Ross C. "Rocky" Anderson (J)'), ('Ross C. "Rocky" Anderson', 'Justice'))
         self.assertEqual(module.ballot_name('Mike Lee "R"'), ('Mike Lee', 'Republican'))

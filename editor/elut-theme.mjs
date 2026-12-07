@@ -2,11 +2,14 @@ import { readFile } from 'node:fs/promises';
 
 /** Read the site's source of truth so editor tokens and font files cannot drift. */
 export async function elutThemeCss() {
-  const source = await readFile(new URL('../src/app.css', import.meta.url), 'utf8');
+  const [source, fontSource, componentSource] = await Promise.all(
+    ['theme.css', 'fonts.css', 'components.css'].map(file =>
+      readFile(new URL(import.meta.resolve(`@electionsutah/design-system/${file}`)), 'utf8'))
+  );
   const tokens = source.match(/@theme static\s*\{([\s\S]*?)\n\}/)?.[1];
   if (!tokens?.includes('--color-blue:') || !tokens.includes('--font-sans:')) throw new Error('ELUT design tokens not found');
-  const fonts = source.match(/@font-face\{[^}]+\}/g)?.filter(rule => !rule.includes('Material Symbols')) ?? [];
-  const popovers = source.match(/^\.evidence-popover[^\n]+/gm)?.join('\n');
+  const fonts = fontSource.replaceAll("./fonts/", '/fonts/').match(/@font-face\{[^}]+\}/g)?.filter(rule => !rule.includes('Material Symbols')) ?? [];
+  const popovers = componentSource.match(/^\.evidence-popover[^\n]+/gm)?.join('\n');
   if (!popovers) throw new Error('Shared evidence popover styles not found');
   return `${popovers}\n${fonts.join('\n')}\n:root {${tokens}
     --decap-text:var(--color-muted);--decap-textLead:var(--color-text);

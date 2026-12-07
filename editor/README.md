@@ -279,3 +279,7 @@ show a status message. A first-time mismatch requires a reviewed synchronization
 Editor code, manual overrides, and other research files are never copied by this
 process. The synchronized data remains uncommitted until its owning research
 workflow commits it. Run `node editor/research-sync-check.mjs` to check the guards.
+
+The pinned Decap 3.17.3 browser bundle is adapted at serve time by `decap-layout.mjs` so native collection controls render inside the sticky collection card. The adapter checks each render boundary exactly once and fails explicitly if an upstream bundle changes. Review this adapter when upgrading Decap; do not reparent React-owned controls with DOM mutation observers.
+
+`popover-script.mjs` serves the design-system package's dependency-free popover action as a classic browser script. Do not transpile the site's re-export wrapper for this route: an ESM `export` in a deferred classic script prevents evidence widgets from mounting. `node editor/widget-check.mjs` checks that the delivered bridge registers its browser global.

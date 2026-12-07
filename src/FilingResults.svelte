@@ -1,8 +1,9 @@
 <script lang="ts">
+  import ResultCertification from './ResultCertification.svelte';
   import { onMount } from 'svelte';
   import TimelineDate from './TimelineDate.svelte';
   import CountUp from './CountUp.svelte';
-  import Icon from './Icon.svelte';
+  import { Icon } from '@electionsutah/design-system';
   import { revealVoteBar } from './lib/vote-animation';
   const formatPercent = (value: number) => `${value.toFixed(2)}%`;
   import { identityKey, type Filing } from './lib/entities';
@@ -10,7 +11,7 @@
   import type { FilingResult } from './lib/candidacy-history';
   import { resultPerson, personHref } from './lib/result-people';
   import { resultPartyHref } from './lib/result-links';
-  import { color, count, updated, resultStanding, type Snapshot, type Contest } from './lib/results';
+  import { color, count, updated, resultStanding, resultSource, resultSourceIsOfficial, type Snapshot, type Contest } from './lib/results';
 
   export let filing: Filing;
   export let navigate: (href: string) => void;
@@ -36,7 +37,8 @@
 
 {#if contest && snapshot}
   <section class="filing-results" class:general-election={(contest.electionType ?? 'general') === 'general'} aria-label={`${filing.year} ${contest.electionType ?? "general"} election results for ${filing.officeName}`}>
-    <div class="mini-heading"><div class="mini-title"><TimelineDate value={contest.electionDate || snapshot.electionDate || filing.electionDate} /><h4>{contest.electionType === 'presidential-primary' ? 'Presidential primary' : contest.electionType === 'primary' ? 'Primary election' : 'General election'} results</h4></div><div class="mini-actions"><a href={contest.source} target="_blank" rel="noreferrer">{(contest.official ?? snapshot.official) ? 'Official' : 'Unofficial'}<span class="sr-only"> results source (opens in new tab)</span></a></div></div>
+    <div class="mini-heading"><div class="mini-title"><TimelineDate value={contest.electionDate || snapshot.electionDate || filing.electionDate} /><h4>{contest.electionType === 'presidential-primary' ? 'Presidential primary' : contest.electionType === 'primary' ? 'Primary election' : 'General election'} results</h4></div><div class="mini-actions"><a href={resultSource(contest)} target="_blank" rel="noreferrer">{resultSourceIsOfficial(contest, snapshot) ? 'Official' : 'Unofficial'} <Icon name="arrow_outward" /><span class="sr-only"> results source (opens in new tab)</span></a></div></div>
+    <ResultCertification {contest} context={`filing-${filing.recordId}`} />
     {#if contest.county}<p class="mini-scope">{snapshot.counties.find(county => county.id === contest?.county)?.name ?? contest.county} report{#if contest.city}{' · '}{contest.city}{/if}</p>{/if}
     {#if countScaled}<p class="mini-scale">Bars compare published vote counts; the leading candidate sets the scale.</p>{/if}
     <ul>

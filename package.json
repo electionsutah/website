@@ -4,12 +4,12 @@
   "version": "1.0.0",
   "type": "module",
   "engines": {
-    "node": "^18.0.0 || ^20.0.0 || >=22.0.0"
+    "node": ">=22.12"
   },
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "vite build && node scripts/prerender-routes.mjs",
-    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "check": "node scripts/audit-design-system.mjs --check && svelte-check --tsconfig ./tsconfig.json",
     "refresh:results": "python3 scripts/refresh-election-results.py && uv run --with xlrd python scripts/import-all-results.py --use-cache",
     "refresh:history": "python3 scripts/import-result-history.py",
     "check:shifts": "node scripts/check-shifts.mjs",
@@ -33,8 +33,9 @@
     "check:municipal-results": "node scripts/check-municipal-results.mjs",
     "refresh:newspaper": "python3 scripts/import-newspaper-elections.py --import && python3 scripts/import-municipal-results.py && node scripts/report-newspaper-elections.mjs",
     "refresh:all-results": "uv run --with xlrd python scripts/import-all-results.py",
-    "check:results": "python3 -m unittest discover -s scripts -p test_result_contract.py && node scripts/check-filing-results.mjs",
-    "check:candidacy-history": "node scripts/check-candidacy-history.mjs && node scripts/check-reviewed-candidacies.mjs && node scripts/check-candidacy-batches.mjs"
+    "check:results": "python3 -m unittest discover -s scripts -p test_result_contract.py && python3 -m unittest discover -s scripts -p test_certified_2026_results.py && node scripts/check-filing-results.mjs && node scripts/check-result-authority.mjs",
+    "check:candidacy-history": "node scripts/check-candidacy-history.mjs && node scripts/check-reviewed-candidacies.mjs && node scripts/check-candidacy-batches.mjs",
+    "audit:design-system": "node scripts/audit-design-system.mjs"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "5.1.1",
@@ -46,6 +47,7 @@
     "vite": "6.4.5"
   },
   "dependencies": {
+    "@electionsutah/design-system": "file:vendor/electionsutah-design-system-0.2.0.tgz",
     "@modelcontextprotocol/sdk": "^1.32.2",
     "maplibre-gl": "^6.16.0",
     "zod": "^4.6.7"

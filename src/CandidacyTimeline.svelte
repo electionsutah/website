@@ -3,7 +3,7 @@
   import { candidacyEvents, type CandidacyHistory, type FilingResult } from './lib/candidacy-history';
   import { timelineDate } from './lib/timeline-date';
   import TimelineDate from './TimelineDate.svelte';
-  import Icon from './Icon.svelte';
+  import { Icon } from '@electionsutah/design-system';
   export let history: CandidacyHistory;
   export let result: FilingResult | undefined = undefined;
   export let navigate: (href: string) => void;

@@ -8,6 +8,7 @@ local-only contests come from the county publications.
 """
 import argparse
 from result_contract import validate_contest, atomic_json
+from certified_2026_results import apply_certifications
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 import json
@@ -108,7 +109,10 @@ def main():
         item['countyTotalsReconcile'] = sum(x['total'] for x in item['counties']) == item['total']
         if not item['countyTotalsReconcile']:
             print(f"County breakdown flagged (source totals differ): {item['name']}")
-    for item in contests: validate_contest(item)
+    for item in contests:
+        item['official'] = state['election']['isOfficialResults']
+        validate_contest(item)
+    contests = apply_certifications(contests, 'general')
     snapshot = {'source': SOURCE, 'election': '2026 General Election', 'electionDate': '2026-11-03',
                 'asOf': state['election']['asOf'], 'official': state['election']['isOfficialResults'],
                 'fetchedAt': datetime.fromtimestamp(min(file.stat().st_mtime for file in used), timezone.utc).isoformat(), 'counties': counties, 'contests': contests}

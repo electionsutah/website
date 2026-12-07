@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Icon from './Icon.svelte';
+  import { Avatar } from '@electionsutah/design-system';
   import { personImageFor } from './lib/entity-images';
   import { personAvatarColors } from './lib/person-avatar';
 
@@ -12,4 +12,4 @@
   $: photo = personId ? personImageFor(personId) : undefined;
 </script>
 
-<svelte:element this={tag} class="{className} {photo ? 'photo-avatar' : 'icon-avatar affiliation-avatar'}" style:--avatar-background={colors.background} style:--avatar-foreground={colors.foreground} aria-hidden="true">{#if photo}<img src={photo.src} alt="" loading="lazy" decoding="async" />{:else}<Icon name="account_circle" />{/if}</svelte:element>
+<Avatar src={photo?.src} background={colors.background} foreground={colors.foreground} {className} {tag} />

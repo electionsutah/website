@@ -1,0 +1,179 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Design system audit — 2026-12-07</title><style>/* Josh W. Comeau, A Modern CSS Reset. Retrieved 2026-12-07.
+   https://www.joshwcomeau.com/css/custom-css-reset/ */
+/* 1. Use a more-intuitive box-sizing model */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+*:not(dialog) {
+  margin: 0;
+}
+
+/* 3. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  /* 4. Increase line-height */
+  line-height: 1.5;
+  /* 5. Improve text rendering */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 6. Improve media defaults */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 7. Inherit fonts for form controls */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 8. Avoid text overflows */
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+/* 9. Improve line wrapping */
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+/*
+  10. Create a root stacking context
+*/
+#root, #__next {
+  isolation: isolate;
+}
+
+:root{--font-sans:'Noto Sans',sans-serif}
+:root{--font-serif:'Source Serif 4',serif}
+:root{--font-display:'Source Serif 4',serif}
+:root{--font-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+:root{--color-ink:#111110}
+:root{--color-text:#31302d}
+:root{--color-muted:#5f5e59}
+:root{--color-subtle:#92908b}
+:root{--color-charcoal:#4a4945}
+:root{--color-paper:#fff}
+:root{--color-page:#f8f8f6}
+:root{--color-warm-white:#f2f1ed}
+:root{--color-rule:#e3e2dd}
+:root{--color-rule-soft:#d8d7d1}
+:root{--color-rule-strong:#c8c6c0}
+:root{--color-blue:#006eb7}
+:root{--color-blue-dark:#015086}
+:root{--color-blue-bright:#52a7e0}
+:root{--color-blue-light:#bcd9ed}
+:root{--color-blue-tint:#e5f2f9}
+:root{--color-navy-deep:#01223a}
+:root{--color-slate:#2d4b60}
+:root{--color-periwinkle:#c4d1f3}
+:root{--color-salmon:#ff4c3c}
+:root{--color-salmon-dark:#91250a}
+:root{--color-red:#d42f20}
+:root{--color-gold:#a8954d}
+:root{--color-green:#2d4c2f}
+:root{--color-photo-fallback:#3b3a36}
+:root{--color-red-tint:#fae9e7}
+:root{--color-democratic:#2675aa}
+:root{--color-republican:#bc443d}
+:root{--color-highlight:#efc15a}
+:root{--color-warning:#c27c0e}
+:root{--color-warning-tint:#fdf0cf}
+:root{--color-warning-text:#5c3d00}
+:root{--color-success:#2f7a45}
+:root{--color-success-tint:#e4f2e7}
+:root{--color-general-election-highlight:#fdf0cf}
+:root{--color-forward:#79629d}
+:root{--color-libertarian:#886e13}
+:root{--color-constitution:#986634}
+:root{--color-party-green:#407d55}
+:root{--color-independent-american:#567860}
+:root{--color-united-utah:#547682}
+:root{--color-unaffiliated:#68736f}
+:root{--color-pinecone:#805a37}
+:root{--color-sagebrush:#526c56}
+:root{--color-peoples-freedom:#906164}
+:root{--color-nonpartisan:#55786a}
+:root{--color-result-yes:#32796c}
+:root{--color-result-no:#a75936}
+:root{--color-avatar-surface:#f5f5f3}
+:root{--color-avatar-text:#26333b}
+:root{--color-contrast-black:#000000}
+:root{--text-2xs:11px}
+:root{--text-xs:12px}
+:root{--text-sm:13px}
+:root{--text-base:14px}
+:root{--text-md:15px}
+:root{--text-lg:16px}
+:root{--text-xl:18px}
+:root{--text-2xl:20px}
+:root{--text-3xl:24px}
+:root{--text-4xl:28px}
+:root{--space-0-5:2px}
+:root{--space-1:4px}
+:root{--space-1-5:6px}
+:root{--space-2:8px}
+:root{--space-2-5:10px}
+:root{--space-3:12px}
+:root{--space-3-5:14px}
+:root{--space-4:16px}
+:root{--space-4-5:18px}
+:root{--space-5:20px}
+:root{--space-6:24px}
+:root{--space-7:28px}
+:root{--space-8:32px}
+:root{--space-9:36px}
+:root{--space-10:40px}
+:root{--space-12:48px}
+:root{--space-14:56px}
+:root{--space-16:64px}
+:root{--radius-sm:4px}
+:root{--radius-pill:999px}
+:root{--layout-page-gutter:clamp(var(--space-6),7vw,108px)}
+:root{--layout-wide-gutter:clamp(var(--space-6),8vw,128px)}
+:root{--duration-slow:.4s}
+:root{--layout-place-photo-share:40%}
+:root{--size-place-photo-min:260px}
+:root{--size-place-metric-min:140px}
+:root{--text-place-metric-max:calc(var(--text-3xl) * 2)}
+:root{--fluid-place-metric-size:4.8cqw}
+:root{--container-place-stack:540px}
+:root{--size-place-map-min:340px}
+:root{--size-place-map-max:440px}
+:root{--size-place-map-compact:290px}
+:root{--size-place-profile-padding-max:calc(var(--space-7) * 2)}
+:root{--fluid-place-profile-padding:3.5vw}
+:root{--fluid-place-map-height:48cqw}
+:root{--lines-place-intro:3}
+:root{--leading-place-intro:1.6}
+:root{--size-touch-target:44px}
+:root{--size-popover-max:340px}
+:root{--size-notification-max:560px}
+:root{--border-width-emphasis:3px}
+:root{--color-nav-hover:rgba(166,166,166,.2)}
+:root{--color-on-dark-rule:rgba(255,255,255,.7)}
+:root{--color-ink-rule:rgba(17,17,16,.35)}
+:root{--color-search-scrim:rgba(17,17,16,.86)}
+:root{--color-filter-scrim:rgba(17,17,16,.42)}
+:root{--color-locator-surface:rgba(242,241,237,.94)}
+:root{--color-photo-context:rgba(255,255,255,.86)}
+:root{--color-photo-credit:rgba(255,255,255,.78)}
+:root{--color-photo-caption:rgba(255,255,255,.82)}
+:root{--shadow-sm:0 4px 12px rgba(17,17,16,.08)}
+:root{--shadow-md:0 12px 32px rgba(32,42,50,.18)}
+:root{--shadow-lg:0 28px 80px rgba(0,0,0,.4)}
+:root{--shadow-panel:-12px 0 40px rgba(17,17,16,.15)}
+:root{--photo-overlay:linear-gradient(180deg,rgba(17,17,16,.55),rgba(17,17,16,.8))}
+:root{--photo-overlay-blue:linear-gradient(180deg,rgba(1,34,58,.37),rgba(1,34,58,.73))}
+html{margin:0;padding:0}body{margin:36px;font:16px/1.6 var(--font-sans);color:var(--color-text);background:var(--color-page)}main{min-width:0}h1,h2,h3{font-family:var(--font-serif);color:var(--color-ink)}h1{font-size:clamp(1.8rem,4vw,3rem);line-height:1.1}h2{font-size:1.5rem;margin-top:var(--space-10)}p,ul,ol{margin-top:var(--space-4)}ul,ol{padding-left:var(--space-6)}a{color:var(--color-blue);text-decoration:underline;overflow-wrap:anywhere}code{overflow-wrap:anywhere}article{border-top:1px solid var(--color-rule-strong);padding-block:var(--space-5)}.tokens{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:var(--space-3)}.tokens li{border:1px solid var(--color-rule-strong);padding:var(--space-3);min-width:0;display:grid;gap:var(--space-2)}.swatch{height:var(--space-12);border:1px solid var(--color-rule-strong)}.table-scroll{overflow:auto;max-width:100%;margin-top:var(--space-5)}table{border-collapse:collapse;width:100%;min-width:640px}th,td{padding:var(--space-3);text-align:left;border-bottom:1px solid var(--color-rule-strong)}:focus-visible{outline:3px solid var(--color-blue);outline-offset:3px}</style></head><body><main><h1>Shared components and token audit</h1><p>2026-12-07. All authored src CSS, Svelte components and TypeScript color literals. Data files and generated CSS/TS are not treated as authored UI constants. Browser checks sample page families; Editor and historical report generators are separate surfaces.</p><p>121 authored tokens; 9 shared evidence-popover call sites. Zero literal colors in authored CSS declarations or TypeScript defaults outside the token source/generated bridge.</p><h2>Fixed findings</h2><article><h3>Evidence shell repeated in eight places; shift comparison had no programmatic title.</h3><p>EvidencePopover owns native popover semantics, anchored positioning, accessible title and 44px close control. Nine call sites include the methodology disclosure.</p></article><article><h3>Copied palette values in entity, result and avatar helpers could diverge from CSS.</h3><p>The shared design-system package owns the palette; design-tokens.ts re-exports it for SSR and chart consumers. The audit verifies shared palette usage.</p></article><article><h3>People list and embedded Salt Lake City candidate table overflowed the document at 768px.</h3><p>Shared table wrapper contains horizontal scrolling through tablet widths and exposes a labeled keyboard-focusable region.</p></article><article><h3>Repeated fixed spacing, gutters and corner radii bypassed existing tokens.</h3><p>Reused spacing scale, added larger steps and two shared fluid gutter aliases; retained bespoke display scales and data geometry.</p></article><article><h3>Global focus style omitted select and textarea.</h3><p>Shared :focus-visible rule covers focusable controls; keyboard popover checks confirm visible outline and focus return.</p></article><h2>Source-to-component mapping</h2><p>Repeated evidence shells → <a href="../src/EvidencePopover.svelte">EvidencePopover.svelte</a>; spacing and page gutters → <a href="../src/app.css">Site style adapter</a>; chart/avatar/affiliation palette → <a href="../src/lib/design-tokens.ts">Shared TypeScript palette adapter</a>. The existing fonts, palette and editorial hierarchy are preserved.</p><h2>Intentional local values and follow-up</h2><ul><li>Literal media-query thresholds: CSS custom properties cannot directly substitute for media-query conditions; app.css documents mobile/tablet boundaries, labs.css repeats them intentionally.</li><li>Fluid display typography, unique editorial section rhythms, 1px hairlines, SVG coordinates, map zoom/line geometry, chart percentages and computed tooltip positions are not blanket tokenization failures.</li><li>Imported party data and editorial color overrides remain entity data. Application defaults now use shared tokens.</li><li>Compact timeline type (10px/21px) and bespoke dimensions remain visible in the literal inventory for future typography review.</li><li>Other repeated components already reused include Icon, Breadcrumbs, EntityLinks, PersonAvatar, IndexTools, CandidacyCard, CandidacyTimeline, CountUp, ResultPersonName, ResultPartyName and ResultCertification.</li></ul><p>The machine-readable inventory lists every remaining dimensional declaration. A literal count is an inspection queue, not a count of defects.</p><h2>Browser verification</h2><p>Nine page families at 320, 768 and 1440 CSS pixels; document/body widths, image alternatives and loaded images, main landmarks and popover labels inspected. Keyboard Enter/Escape and focus return checked for candidacy evidence. Source contains reduced-motion guards.</p><div class="table-scroll" role="region" aria-label="Viewport checks" tabindex="0"><table><thead><tr><th>Page</th><th>CSS viewport</th><th>Document width</th><th>Reflow</th><th>Unnamed popovers</th></tr></thead><tbody><tr><th scope="row"><a href="http://127.0.0.1:5173/">/</a></th><td>320</td><td>320</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/">/</a></th><td>768</td><td>753</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/">/</a></th><td>1440</td><td>1425</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/people/">/people/</a></th><td>320</td><td>320</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/people/">/people/</a></th><td>768</td><td>753</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/people/">/people/</a></th><td>1440</td><td>1425</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/people/terry-whitehat/">/people/terry-whitehat/</a></th><td>320</td><td>320</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/people/terry-whitehat/">/people/terry-whitehat/</a></th><td>768</td><td>753</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/people/terry-whitehat/">/people/terry-whitehat/</a></th><td>1440</td><td>1425</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/people/ben-mcadams/">/people/ben-mcadams/</a></th><td>320</td><td>320</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/people/ben-mcadams/">/people/ben-mcadams/</a></th><td>768</td><td>753</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/people/ben-mcadams/">/people/ben-mcadams/</a></th><td>1440</td><td>1425</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/places/salt-lake/salt-lake-city/">/places/salt-lake/salt-lake-city/</a></th><td>320</td><td>320</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/places/salt-lake/salt-lake-city/">/places/salt-lake/salt-lake-city/</a></th><td>768</td><td>753</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/places/salt-lake/salt-lake-city/">/places/salt-lake/salt-lake-city/</a></th><td>1440</td><td>1425</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/offices/state-house-district-29/">/offices/state-house-district-29/</a></th><td>320</td><td>320</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/offices/state-house-district-29/">/offices/state-house-district-29/</a></th><td>768</td><td>753</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/offices/state-house-district-29/">/offices/state-house-district-29/</a></th><td>1440</td><td>1425</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/parties/utah-republican-party/">/parties/utah-republican-party/</a></th><td>320</td><td>320</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/parties/utah-republican-party/">/parties/utah-republican-party/</a></th><td>768</td><td>753</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/parties/utah-republican-party/">/parties/utah-republican-party/</a></th><td>1440</td><td>1425</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/labs/">/labs/</a></th><td>320</td><td>320</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/labs/">/labs/</a></th><td>768</td><td>753</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/labs/">/labs/</a></th><td>1440</td><td>1425</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/docs/">/docs/</a></th><td>320</td><td>320</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/docs/">/docs/</a></th><td>768</td><td>753</td><td>Contained</td><td>0</td></tr><tr><th scope="row"><a href="http://127.0.0.1:5173/docs/">/docs/</a></th><td>1440</td><td>1425</td><td>Contained</td><td>0</td></tr></tbody></table></div><h2>Palette values</h2><ul class="tokens"><li><span class="swatch" style="background:#111110" aria-hidden="true"></span><code>--color-ink</code><span>#111110</span></li><li><span class="swatch" style="background:#31302d" aria-hidden="true"></span><code>--color-text</code><span>#31302d</span></li><li><span class="swatch" style="background:#5f5e59" aria-hidden="true"></span><code>--color-muted</code><span>#5f5e59</span></li><li><span class="swatch" style="background:#92908b" aria-hidden="true"></span><code>--color-subtle</code><span>#92908b</span></li><li><span class="swatch" style="background:#4a4945" aria-hidden="true"></span><code>--color-charcoal</code><span>#4a4945</span></li><li><span class="swatch" style="background:#fff" aria-hidden="true"></span><code>--color-paper</code><span>#fff</span></li><li><span class="swatch" style="background:#f8f8f6" aria-hidden="true"></span><code>--color-page</code><span>#f8f8f6</span></li><li><span class="swatch" style="background:#f2f1ed" aria-hidden="true"></span><code>--color-warm-white</code><span>#f2f1ed</span></li><li><span class="swatch" style="background:#e3e2dd" aria-hidden="true"></span><code>--color-rule</code><span>#e3e2dd</span></li><li><span class="swatch" style="background:#d8d7d1" aria-hidden="true"></span><code>--color-rule-soft</code><span>#d8d7d1</span></li><li><span class="swatch" style="background:#c8c6c0" aria-hidden="true"></span><code>--color-rule-strong</code><span>#c8c6c0</span></li><li><span class="swatch" style="background:#006eb7" aria-hidden="true"></span><code>--color-blue</code><span>#006eb7</span></li><li><span class="swatch" style="background:#015086" aria-hidden="true"></span><code>--color-blue-dark</code><span>#015086</span></li><li><span class="swatch" style="background:#52a7e0" aria-hidden="true"></span><code>--color-blue-bright</code><span>#52a7e0</span></li><li><span class="swatch" style="background:#bcd9ed" aria-hidden="true"></span><code>--color-blue-light</code><span>#bcd9ed</span></li><li><span class="swatch" style="background:#e5f2f9" aria-hidden="true"></span><code>--color-blue-tint</code><span>#e5f2f9</span></li><li><span class="swatch" style="background:#01223a" aria-hidden="true"></span><code>--color-navy-deep</code><span>#01223a</span></li><li><span class="swatch" style="background:#2d4b60" aria-hidden="true"></span><code>--color-slate</code><span>#2d4b60</span></li><li><span class="swatch" style="background:#c4d1f3" aria-hidden="true"></span><code>--color-periwinkle</code><span>#c4d1f3</span></li><li><span class="swatch" style="background:#ff4c3c" aria-hidden="true"></span><code>--color-salmon</code><span>#ff4c3c</span></li><li><span class="swatch" style="background:#91250a" aria-hidden="true"></span><code>--color-salmon-dark</code><span>#91250a</span></li><li><span class="swatch" style="background:#d42f20" aria-hidden="true"></span><code>--color-red</code><span>#d42f20</span></li><li><span class="swatch" style="background:#a8954d" aria-hidden="true"></span><code>--color-gold</code><span>#a8954d</span></li><li><span class="swatch" style="background:#2d4c2f" aria-hidden="true"></span><code>--color-green</code><span>#2d4c2f</span></li><li><span class="swatch" style="background:#3b3a36" aria-hidden="true"></span><code>--color-photo-fallback</code><span>#3b3a36</span></li><li><span class="swatch" style="background:#fae9e7" aria-hidden="true"></span><code>--color-red-tint</code><span>#fae9e7</span></li><li><span class="swatch" style="background:#2675aa" aria-hidden="true"></span><code>--color-democratic</code><span>#2675aa</span></li><li><span class="swatch" style="background:#bc443d" aria-hidden="true"></span><code>--color-republican</code><span>#bc443d</span></li><li><span class="swatch" style="background:#efc15a" aria-hidden="true"></span><code>--color-highlight</code><span>#efc15a</span></li><li><span class="swatch" style="background:#c27c0e" aria-hidden="true"></span><code>--color-warning</code><span>#c27c0e</span></li><li><span class="swatch" style="background:#fdf0cf" aria-hidden="true"></span><code>--color-warning-tint</code><span>#fdf0cf</span></li><li><span class="swatch" style="background:#5c3d00" aria-hidden="true"></span><code>--color-warning-text</code><span>#5c3d00</span></li><li><span class="swatch" style="background:#2f7a45" aria-hidden="true"></span><code>--color-success</code><span>#2f7a45</span></li><li><span class="swatch" style="background:#e4f2e7" aria-hidden="true"></span><code>--color-success-tint</code><span>#e4f2e7</span></li><li><span class="swatch" style="background:#fdf0cf" aria-hidden="true"></span><code>--color-general-election-highlight</code><span>#fdf0cf</span></li><li><span class="swatch" style="background:#79629d" aria-hidden="true"></span><code>--color-forward</code><span>#79629d</span></li><li><span class="swatch" style="background:#886e13" aria-hidden="true"></span><code>--color-libertarian</code><span>#886e13</span></li><li><span class="swatch" style="background:#986634" aria-hidden="true"></span><code>--color-constitution</code><span>#986634</span></li><li><span class="swatch" style="background:#407d55" aria-hidden="true"></span><code>--color-party-green</code><span>#407d55</span></li><li><span class="swatch" style="background:#567860" aria-hidden="true"></span><code>--color-independent-american</code><span>#567860</span></li><li><span class="swatch" style="background:#547682" aria-hidden="true"></span><code>--color-united-utah</code><span>#547682</span></li><li><span class="swatch" style="background:#68736f" aria-hidden="true"></span><code>--color-unaffiliated</code><span>#68736f</span></li><li><span class="swatch" style="background:#805a37" aria-hidden="true"></span><code>--color-pinecone</code><span>#805a37</span></li><li><span class="swatch" style="background:#526c56" aria-hidden="true"></span><code>--color-sagebrush</code><span>#526c56</span></li><li><span class="swatch" style="background:#906164" aria-hidden="true"></span><code>--color-peoples-freedom</code><span>#906164</span></li><li><span class="swatch" style="background:#55786a" aria-hidden="true"></span><code>--color-nonpartisan</code><span>#55786a</span></li><li><span class="swatch" style="background:#32796c" aria-hidden="true"></span><code>--color-result-yes</code><span>#32796c</span></li><li><span class="swatch" style="background:#a75936" aria-hidden="true"></span><code>--color-result-no</code><span>#a75936</span></li><li><span class="swatch" style="background:#f5f5f3" aria-hidden="true"></span><code>--color-avatar-surface</code><span>#f5f5f3</span></li><li><span class="swatch" style="background:#26333b" aria-hidden="true"></span><code>--color-avatar-text</code><span>#26333b</span></li><li><span class="swatch" style="background:#000000" aria-hidden="true"></span><code>--color-contrast-black</code><span>#000000</span></li><li><span class="swatch" style="background:rgba(166,166,166,.2)" aria-hidden="true"></span><code>--color-nav-hover</code><span>rgba(166,166,166,.2)</span></li><li><span class="swatch" style="background:rgba(255,255,255,.7)" aria-hidden="true"></span><code>--color-on-dark-rule</code><span>rgba(255,255,255,.7)</span></li><li><span class="swatch" style="background:rgba(17,17,16,.35)" aria-hidden="true"></span><code>--color-ink-rule</code><span>rgba(17,17,16,.35)</span></li><li><span class="swatch" style="background:rgba(17,17,16,.86)" aria-hidden="true"></span><code>--color-search-scrim</code><span>rgba(17,17,16,.86)</span></li><li><span class="swatch" style="background:rgba(17,17,16,.42)" aria-hidden="true"></span><code>--color-filter-scrim</code><span>rgba(17,17,16,.42)</span></li><li><span class="swatch" style="background:rgba(242,241,237,.94)" aria-hidden="true"></span><code>--color-locator-surface</code><span>rgba(242,241,237,.94)</span></li><li><span class="swatch" style="background:rgba(255,255,255,.86)" aria-hidden="true"></span><code>--color-photo-context</code><span>rgba(255,255,255,.86)</span></li><li><span class="swatch" style="background:rgba(255,255,255,.78)" aria-hidden="true"></span><code>--color-photo-credit</code><span>rgba(255,255,255,.78)</span></li><li><span class="swatch" style="background:rgba(255,255,255,.82)" aria-hidden="true"></span><code>--color-photo-caption</code><span>rgba(255,255,255,.82)</span></li></ul><h2>Limits</h2><ul><li>Expert source audit and local browser checks, targeting WCAG 2.2 AA; not a complete conformance determination.</li><li>No installed axe-core, screen-reader study, physical-device test or performance measurement was used. The skill static checker passes this report; the prerendered client-app shell has no headings/main until JavaScript renders them, which the browser checks verify.</li><li>Browser widths verify reflow; native browser zoom, reduced-motion emulation and forced-colors execution were not exercised. Reduced-motion source guards remain intact.</li><li>Editor and legacy report generators need a separate pass; this change does not claim every historical report is tokenized.</li></ul><h2>Evidence and repeatable checks</h2><p><a href="design-system-audit-2026-12-07.json">Full token, component and literal inventory</a> · <a href="design-system-browser-2026-12-07.json">Browser evidence</a> · <a href="../scripts/audit-design-system.mjs">Audit script</a>.</p><p>Run <code>npm run audit:design-system</code>. Edit and regenerate colors in the design-system repository; <code>node scripts/sync-design-tokens.mjs --check</code> verifies the site adapter.</p><ul><li><a href="https://www.w3.org/TR/WCAG22/">https://www.w3.org/TR/WCAG22/</a></li><li><a href="https://www.w3.org/TR/css-variables-1/">https://www.w3.org/TR/css-variables-1/</a></li><li><a href="https://www.joshwcomeau.com/css/custom-css-reset/">https://www.joshwcomeau.com/css/custom-css-reset/</a></li></ul></main></body></html>

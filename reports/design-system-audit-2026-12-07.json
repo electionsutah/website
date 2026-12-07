@@ -1,0 +1,4030 @@
+{
+  "reviewedOn": "2026-12-07",
+  "scope": "All authored src CSS, Svelte components and TypeScript color literals. Data files and generated CSS/TS are not treated as authored UI constants. Browser checks sample page families; Editor and historical report generators are separate surfaces.",
+  "summary": {
+    "tokens": 121,
+    "components": 30,
+    "evidenceConsumers": 9,
+    "literalCssColors": 0,
+    "literalCodeColors": 0,
+    "duplicatePopoverShells": 0,
+    "generatedColorsMatch": true,
+    "remainingLiteralDeclarations": 538,
+    "undefinedDesignVariables": 0
+  },
+  "fixed": [
+    {
+      "priority": "medium",
+      "finding": "Evidence shell repeated in eight places; shift comparison had no programmatic title.",
+      "change": "EvidencePopover owns native popover semantics, anchored positioning, accessible title and 44px close control. Nine call sites include the methodology disclosure."
+    },
+    {
+      "priority": "medium",
+      "finding": "Copied palette values in entity, result and avatar helpers could diverge from CSS.",
+      "change": "The shared design-system package owns the palette; design-tokens.ts re-exports it for SSR and chart consumers. The audit verifies shared palette usage."
+    },
+    {
+      "priority": "medium",
+      "finding": "People list and embedded Salt Lake City candidate table overflowed the document at 768px.",
+      "change": "Shared table wrapper contains horizontal scrolling through tablet widths and exposes a labeled keyboard-focusable region."
+    },
+    {
+      "priority": "low",
+      "finding": "Repeated fixed spacing, gutters and corner radii bypassed existing tokens.",
+      "change": "Reused spacing scale, added larger steps and two shared fluid gutter aliases; retained bespoke display scales and data geometry."
+    },
+    {
+      "priority": "low",
+      "finding": "Global focus style omitted select and textarea.",
+      "change": "Shared :focus-visible rule covers focusable controls; keyboard popover checks confirm visible outline and focus return."
+    }
+  ],
+  "retained": [
+    "Literal media-query thresholds: CSS custom properties cannot directly substitute for media-query conditions; app.css documents mobile/tablet boundaries, labs.css repeats them intentionally.",
+    "Fluid display typography, unique editorial section rhythms, 1px hairlines, SVG coordinates, map zoom/line geometry, chart percentages and computed tooltip positions are not blanket tokenization failures.",
+    "Imported party data and editorial color overrides remain entity data. Application defaults now use shared tokens.",
+    "Compact timeline type (10px/21px) and bespoke dimensions remain visible in the literal inventory for future typography review.",
+    "Other repeated components already reused include Icon, Breadcrumbs, EntityLinks, PersonAvatar, IndexTools, CandidacyCard, CandidacyTimeline, CountUp, ResultPersonName, ResultPartyName and ResultCertification."
+  ],
+  "limits": [
+    "Expert source audit and local browser checks, targeting WCAG 2.2 AA; not a complete conformance determination.",
+    "No installed axe-core, screen-reader study, physical-device test or performance measurement was used. The skill static checker passes this report; the prerendered client-app shell has no headings/main until JavaScript renders them, which the browser checks verify.",
+    "Browser widths verify reflow; native browser zoom, reduced-motion emulation and forced-colors execution were not exercised. Reduced-motion source guards remain intact.",
+    "Editor and legacy report generators need a separate pass; this change does not claim every historical report is tokenized."
+  ],
+  "sources": [
+    "https://www.w3.org/TR/WCAG22/",
+    "https://www.w3.org/TR/css-variables-1/",
+    "https://www.joshwcomeau.com/css/custom-css-reset/"
+  ],
+  "tokens": {
+    "--font-sans": "'Noto Sans',sans-serif",
+    "--font-serif": "'Source Serif 4',serif",
+    "--font-display": "'Source Serif 4',serif",
+    "--font-mono": "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace",
+    "--color-ink": "#111110",
+    "--color-text": "#31302d",
+    "--color-muted": "#5f5e59",
+    "--color-subtle": "#92908b",
+    "--color-charcoal": "#4a4945",
+    "--color-paper": "#fff",
+    "--color-page": "#f8f8f6",
+    "--color-warm-white": "#f2f1ed",
+    "--color-rule": "#e3e2dd",
+    "--color-rule-soft": "#d8d7d1",
+    "--color-rule-strong": "#c8c6c0",
+    "--color-blue": "#006eb7",
+    "--color-blue-dark": "#015086",
+    "--color-blue-bright": "#52a7e0",
+    "--color-blue-light": "#bcd9ed",
+    "--color-blue-tint": "#e5f2f9",
+    "--color-navy-deep": "#01223a",
+    "--color-slate": "#2d4b60",
+    "--color-periwinkle": "#c4d1f3",
+    "--color-salmon": "#ff4c3c",
+    "--color-salmon-dark": "#91250a",
+    "--color-red": "#d42f20",
+    "--color-gold": "#a8954d",
+    "--color-green": "#2d4c2f",
+    "--color-photo-fallback": "#3b3a36",
+    "--color-red-tint": "#fae9e7",
+    "--color-democratic": "#2675aa",
+    "--color-republican": "#bc443d",
+    "--color-highlight": "#efc15a",
+    "--color-warning": "#c27c0e",
+    "--color-warning-tint": "#fdf0cf",
+    "--color-warning-text": "#5c3d00",
+    "--color-success": "#2f7a45",
+    "--color-success-tint": "#e4f2e7",
+    "--color-general-election-highlight": "#fdf0cf",
+    "--color-forward": "#79629d",
+    "--color-libertarian": "#886e13",
+    "--color-constitution": "#986634",
+    "--color-party-green": "#407d55",
+    "--color-independent-american": "#567860",
+    "--color-united-utah": "#547682",
+    "--color-unaffiliated": "#68736f",
+    "--color-pinecone": "#805a37",
+    "--color-sagebrush": "#526c56",
+    "--color-peoples-freedom": "#906164",
+    "--color-nonpartisan": "#55786a",
+    "--color-result-yes": "#32796c",
+    "--color-result-no": "#a75936",
+    "--color-avatar-surface": "#f5f5f3",
+    "--color-avatar-text": "#26333b",
+    "--color-contrast-black": "#000000",
+    "--text-2xs": "11px",
+    "--text-xs": "12px",
+    "--text-sm": "13px",
+    "--text-base": "14px",
+    "--text-md": "15px",
+    "--text-lg": "16px",
+    "--text-xl": "18px",
+    "--text-2xl": "20px",
+    "--text-3xl": "24px",
+    "--text-4xl": "28px",
+    "--space-0-5": "2px",
+    "--space-1": "4px",
+    "--space-1-5": "6px",
+    "--space-2": "8px",
+    "--space-2-5": "10px",
+    "--space-3": "12px",
+    "--space-3-5": "14px",
+    "--space-4": "16px",
+    "--space-4-5": "18px",
+    "--space-5": "20px",
+    "--space-6": "24px",
+    "--space-7": "28px",
+    "--space-8": "32px",
+    "--space-9": "36px",
+    "--space-10": "40px",
+    "--space-12": "48px",
+    "--space-14": "56px",
+    "--space-16": "64px",
+    "--radius-sm": "4px",
+    "--radius-pill": "999px",
+    "--layout-page-gutter": "clamp(var(--space-6),7vw,108px)",
+    "--layout-wide-gutter": "clamp(var(--space-6),8vw,128px)",
+    "--duration-slow": ".4s",
+    "--layout-place-photo-share": "40%",
+    "--size-place-photo-min": "260px",
+    "--size-place-metric-min": "140px",
+    "--text-place-metric-max": "calc(var(--text-3xl) * 2)",
+    "--fluid-place-metric-size": "4.8cqw",
+    "--container-place-stack": "540px",
+    "--size-place-map-min": "340px",
+    "--size-place-map-max": "440px",
+    "--size-place-map-compact": "290px",
+    "--size-place-profile-padding-max": "calc(var(--space-7) * 2)",
+    "--fluid-place-profile-padding": "3.5vw",
+    "--fluid-place-map-height": "48cqw",
+    "--lines-place-intro": "3",
+    "--leading-place-intro": "1.6",
+    "--size-touch-target": "44px",
+    "--size-popover-max": "340px",
+    "--size-notification-max": "560px",
+    "--border-width-emphasis": "3px",
+    "--color-nav-hover": "rgba(166,166,166,.2)",
+    "--color-on-dark-rule": "rgba(255,255,255,.7)",
+    "--color-ink-rule": "rgba(17,17,16,.35)",
+    "--color-search-scrim": "rgba(17,17,16,.86)",
+    "--color-filter-scrim": "rgba(17,17,16,.42)",
+    "--color-locator-surface": "rgba(242,241,237,.94)",
+    "--color-photo-context": "rgba(255,255,255,.86)",
+    "--color-photo-credit": "rgba(255,255,255,.78)",
+    "--color-photo-caption": "rgba(255,255,255,.82)",
+    "--shadow-sm": "0 4px 12px rgba(17,17,16,.08)",
+    "--shadow-md": "0 12px 32px rgba(32,42,50,.18)",
+    "--shadow-lg": "0 28px 80px rgba(0,0,0,.4)",
+    "--shadow-panel": "-12px 0 40px rgba(17,17,16,.15)",
+    "--photo-overlay": "linear-gradient(180deg,rgba(17,17,16,.55),rgba(17,17,16,.8))",
+    "--photo-overlay-blue": "linear-gradient(180deg,rgba(1,34,58,.37),rgba(1,34,58,.73))"
+  },
+  "componentInventory": [
+    {
+      "file": "src/App.svelte",
+      "sharedComponents": [
+        "./Notifications.svelte",
+        "./Labs.svelte",
+        "./ElectionViews.svelte",
+        "./EntityViews.svelte",
+        "./DocsViews.svelte",
+        "./SearchPalette.svelte"
+      ],
+      "evidenceUses": 0
+    },
+    {
+      "file": "src/BoundaryMap.svelte",
+      "sharedComponents": [],
+      "evidenceUses": 0
+    },
+    {
+      "file": "src/CandidacyCard.svelte",
+      "sharedComponents": [
+        "./FilingOfficeHeader.svelte",
+        "./FilingResults.svelte",
+        "./CandidacyTimeline.svelte"
+      ],
+      "evidenceUses": 1
+    },
+    {
+      "file": "src/CandidacyHistoryList.svelte",
+      "sharedComponents": [
+        "./CandidacyCard.svelte"
+      ],
+      "evidenceUses": 0
+    },
+    {
+      "file": "src/CandidacyTimeline.svelte",
+      "sharedComponents": [
+        "./TimelineDate.svelte"
+      ],
+      "evidenceUses": 0
+    },
+    {
+      "file": "src/Combobox.svelte",
+      "sharedComponents": [],
+      "evidenceUses": 0
+    },
+    {
+      "file": "src/CountUp.svelte",
+      "sharedComponents": [],
+      "evidenceUses": 0
+    },
+    {
+      "file": "src/CountyMap.svelte",
+      "sharedComponents": [],
+      "evidenceUses": 0
+    },
+    {
+      "file": "src/DescriptionText.svelte",
+      "sharedComponents": [],
+      "evidenceUses": 0
+    },
+    {
+      "file": "src/DocsViews.svelte",
+      "sharedComponents": [],
+      "evidenceUses": 0
+    },
+    {
+      "file": "src/ElectionViews.svelte",
+      "sharedComponents": [
+        "./DescriptionText.svelte",
+        "./EntityLinks.svelte",
+        "./EntityViews.svelte"
+      ],
+      "evidenceUses": 0
+    },
+    {
+      "file": "src/EntityLinks.svelte",
+      "sharedComponents": [],
+      "evidenceUses": 0
+    },
+    {
+      "file": "src/EntityViews.svelte",
+      "sharedComponents": [
+        "./MunicipalResults.svelte",
+        "./CandidacyHistoryList.svelte",
+        "./DescriptionText.svelte",
+        "./EntityLinks.svelte",
+        "./OfficeCommunities.svelte",
+        "./EntityViews.svelte",
+        "./BoundaryMap.svelte",
+        "./PhotoCredit.svelte",
+        "./PersonAvatar.svelte"
+      ],
+      "evidenceUses": 3
+    },
+    {
+      "file": "src/FilingOfficeHeader.svelte",
+      "sharedComponents": [],
+      "evidenceUses": 0
+    },
+    {
+      "file": "src/FilingResults.svelte",
+      "sharedComponents": [
+        "./ResultCertification.svelte",
+        "./TimelineDate.svelte",
+        "./CountUp.svelte"
+      ],
+      "evidenceUses": 0
+    },
+    {
+      "file": "src/Labs.svelte",
+      "sharedComponents": [
+        "./CountUp.svelte",
+        "./ResultCard.svelte",
+        "./Combobox.svelte",
+        "./ShiftExplorer.svelte",
+        "./LegislativeMap.svelte",
+        "./ResultPersonName.svelte",
+        "./ResultPartyName.svelte"
+      ],
+      "evidenceUses": 0
+    },
+    {
+      "file": "src/LegislativeMap.svelte",
+      "sharedComponents": [
+        "./CountUp.svelte",
+        "./ResultPersonName.svelte",
+        "./Combobox.svelte",
+        "./ResultPartyName.svelte"
+      ],
+      "evidenceUses": 0
+    },
+    {
+      "file": "src/MunicipalResults.svelte",
+      "sharedComponents": [],
+      "evidenceUses": 1
+    },
+    {
+      "file": "src/Notifications.svelte",
+      "sharedComponents": [],
+      "evidenceUses": 0
+    },
+    {
+      "file": "src/OfficeCommunities.svelte",
+      "sharedComponents": [
+        "./DescriptionText.svelte"
+      ],
+      "evidenceUses": 1
+    },
+    {
+      "file": "src/PersonAvatar.svelte",
+      "sharedComponents": [],
+      "evidenceUses": 0
+    },
+    {
+      "file": "src/PhotoCredit.svelte",
+      "sharedComponents": [],
+      "evidenceUses": 0
+    },
+    {
+      "file": "src/ResultCard.svelte",
+      "sharedComponents": [
+        "./ResultCertification.svelte",
+        "./CountyMap.svelte",
+        "./CountUp.svelte",
+        "./ShiftArrow.svelte",
+        "./ResultPersonName.svelte",
+        "./ResultPartyName.svelte"
+      ],
+      "evidenceUses": 0
+    },
+    {
+      "file": "src/ResultCertification.svelte",
+      "sharedComponents": [],
+      "evidenceUses": 1
+    },
+    {
+      "file": "src/ResultPartyName.svelte",
+      "sharedComponents": [],
+      "evidenceUses": 0
+    },
+    {
+      "file": "src/ResultPersonName.svelte",
+      "sharedComponents": [],
+      "evidenceUses": 0
+    },
+    {
+      "file": "src/SearchPalette.svelte",
+      "sharedComponents": [
+        "./PersonAvatar.svelte"
+      ],
+      "evidenceUses": 0
+    },
+    {
+      "file": "src/ShiftArrow.svelte",
+      "sharedComponents": [],
+      "evidenceUses": 0
+    },
+    {
+      "file": "src/ShiftExplorer.svelte",
+      "sharedComponents": [
+        "./ShiftArrow.svelte"
+      ],
+      "evidenceUses": 2
+    },
+    {
+      "file": "src/TimelineDate.svelte",
+      "sharedComponents": [],
+      "evidenceUses": 0
+    }
+  ],
+  "literalDeclarations": [
+    {
+      "file": "src/CandidacyCard.svelte",
+      "selector": ".candidacy-results :global(.filing-results + .filing-results)",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule)"
+    },
+    {
+      "file": "src/CandidacyCard.svelte",
+      "selector": ".timeline-heading",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule)"
+    },
+    {
+      "file": "src/CandidacyCard.svelte",
+      "selector": ".candidacy-sources",
+      "property": "text-underline-offset",
+      "value": "3px"
+    },
+    {
+      "file": "src/CandidacyTimeline.svelte",
+      "selector": "li",
+      "property": "grid-template-columns",
+      "value": "var(--timeline-marker-width,48px) minmax(0,1fr)"
+    },
+    {
+      "file": "src/CandidacyTimeline.svelte",
+      "selector": "li:not(:last-child)::before",
+      "property": "left",
+      "value": "calc(23px + var(--space-3))"
+    },
+    {
+      "file": "src/CandidacyTimeline.svelte",
+      "selector": "li:not(:last-child)::before",
+      "property": "top",
+      "value": "10px"
+    },
+    {
+      "file": "src/CandidacyTimeline.svelte",
+      "selector": "li:not(:last-child)::before",
+      "property": "bottom",
+      "value": "-10px"
+    },
+    {
+      "file": "src/CandidacyTimeline.svelte",
+      "selector": "li:not(:last-child)::before",
+      "property": "width",
+      "value": "1px"
+    },
+    {
+      "file": "src/CandidacyTimeline.svelte",
+      "selector": ".event-marker",
+      "property": "min-height",
+      "value": "14px"
+    },
+    {
+      "file": "src/CandidacyTimeline.svelte",
+      "selector": "li:not(.dated) .event-marker::after",
+      "property": "width",
+      "value": "9px"
+    },
+    {
+      "file": "src/CandidacyTimeline.svelte",
+      "selector": "li:not(.dated) .event-marker::after",
+      "property": "height",
+      "value": "9px"
+    },
+    {
+      "file": "src/CandidacyTimeline.svelte",
+      "selector": "li:not(.dated) .event-marker::after",
+      "property": "box-shadow",
+      "value": "0 0 0 4px var(--color-paper)"
+    },
+    {
+      "file": "src/CandidacyTimeline.svelte",
+      "selector": "a",
+      "property": "text-underline-offset",
+      "value": "3px"
+    },
+    {
+      "file": "src/CandidacyTimeline.svelte",
+      "selector": ".event-source-label",
+      "property": "text-underline-offset",
+      "value": "3px"
+    },
+    {
+      "file": "src/CountyMap.svelte",
+      "selector": "svg",
+      "property": "max-width",
+      "value": "240px"
+    },
+    {
+      "file": "src/EntityLinks.svelte",
+      "selector": ".entity-link",
+      "property": "width",
+      "value": "var(--entity-link-size,40px)"
+    },
+    {
+      "file": "src/EntityLinks.svelte",
+      "selector": ".entity-link",
+      "property": "height",
+      "value": "40px"
+    },
+    {
+      "file": "src/EntityLinks.svelte",
+      "selector": ".entity-link:focus-visible",
+      "property": "outline",
+      "value": "3px solid var(--color-blue)"
+    },
+    {
+      "file": "src/EntityLinks.svelte",
+      "selector": ".entity-link:focus-visible",
+      "property": "outline-offset",
+      "value": "2px"
+    },
+    {
+      "file": "src/EntityLinks.svelte",
+      "selector": ".entity-link img,.entity-link>svg",
+      "property": "width",
+      "value": "var(--entity-link-icon-size,24px)"
+    },
+    {
+      "file": "src/EntityLinks.svelte",
+      "selector": ".entity-link img,.entity-link>svg",
+      "property": "height",
+      "value": "var(--entity-link-icon-size,24px)"
+    },
+    {
+      "file": "src/EntityLinks.svelte",
+      "selector": ".website-icon",
+      "property": "width",
+      "value": "24px"
+    },
+    {
+      "file": "src/EntityLinks.svelte",
+      "selector": ".website-icon",
+      "property": "height",
+      "value": "24px"
+    },
+    {
+      "file": "src/EntityLinks.svelte",
+      "selector": ".entity-link-tooltip",
+      "property": "bottom",
+      "value": "calc(100% + 8px)"
+    },
+    {
+      "file": "src/EntityLinks.svelte",
+      "selector": ".entity-link-tooltip",
+      "property": "max-width",
+      "value": "min(300px,calc(100vw - 24px))"
+    },
+    {
+      "file": "src/EntityLinks.svelte",
+      "selector": ".entity-link-tooltip:after",
+      "property": "height",
+      "value": "10px"
+    },
+    {
+      "file": "src/EntityLinks.svelte",
+      "selector": ".entity-link-tooltip.below",
+      "property": "top",
+      "value": "calc(100% + 8px)"
+    },
+    {
+      "file": "src/EntityLinks.svelte",
+      "selector": ".entity-link",
+      "property": "width",
+      "value": "44px"
+    },
+    {
+      "file": "src/EntityLinks.svelte",
+      "selector": ".entity-link",
+      "property": "height",
+      "value": "44px"
+    },
+    {
+      "file": "src/FilingOfficeHeader.svelte",
+      "selector": ".with-minimap",
+      "property": "grid-template-columns",
+      "value": "minmax(0,1fr) 160px"
+    },
+    {
+      "file": "src/FilingOfficeHeader.svelte",
+      "selector": ".filing-minimap img",
+      "property": "height",
+      "value": "130px"
+    },
+    {
+      "file": "src/FilingOfficeHeader.svelte",
+      "selector": ".filing-minimap img",
+      "property": "border",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/FilingOfficeHeader.svelte",
+      "selector": ".with-minimap",
+      "property": "grid-template-columns",
+      "value": "minmax(0,1fr) 96px"
+    },
+    {
+      "file": "src/FilingOfficeHeader.svelte",
+      "selector": ".filing-minimap img",
+      "property": "height",
+      "value": "104px"
+    },
+    {
+      "file": "src/FilingOfficeHeader.svelte",
+      "selector": ".with-minimap",
+      "property": "grid-template-columns",
+      "value": "minmax(0,1fr) 88px"
+    },
+    {
+      "file": "src/FilingOfficeHeader.svelte",
+      "selector": ".filing-minimap img",
+      "property": "height",
+      "value": "96px"
+    },
+    {
+      "file": "src/FilingResults.svelte",
+      "selector": ".filing-results",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule)"
+    },
+    {
+      "file": "src/FilingResults.svelte",
+      "selector": ".filing-results",
+      "property": "border-left",
+      "value": "1px solid var(--color-rule)"
+    },
+    {
+      "file": "src/FilingResults.svelte",
+      "selector": ".mini-label a,.mini-actions a",
+      "property": "text-underline-offset",
+      "value": "3px"
+    },
+    {
+      "file": "src/FilingResults.svelte",
+      "selector": "li",
+      "property": "grid-template-columns",
+      "value": "24px minmax(0,1fr)"
+    },
+    {
+      "file": "src/FilingResults.svelte",
+      "selector": ".mini-label strong",
+      "property": "min-width",
+      "value": "65px"
+    },
+    {
+      "file": "src/FilingResults.svelte",
+      "selector": ".mini-track",
+      "property": "height",
+      "value": "12px"
+    },
+    {
+      "file": "src/FilingResults.svelte",
+      "selector": ".mini-track",
+      "property": "margin",
+      "value": "var(--space-1-5) 0 3px"
+    },
+    {
+      "file": "src/MunicipalResults.svelte",
+      "selector": ".municipal-results",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule)"
+    },
+    {
+      "file": "src/MunicipalResults.svelte",
+      "selector": ".municipal-contest",
+      "property": "border",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/MunicipalResults.svelte",
+      "selector": ".municipal-vote-table th,.municipal-vote-table td",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule)"
+    },
+    {
+      "file": "src/MunicipalResults.svelte",
+      "selector": "thead th",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/MunicipalResults.svelte",
+      "selector": "tbody a",
+      "property": "text-underline-offset",
+      "value": "3px"
+    },
+    {
+      "file": "src/MunicipalResults.svelte",
+      "selector": ".municipal-vote-table tfoot th,.municipal-vote-table tfoot td",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/Notifications.svelte",
+      "selector": ".notification-message",
+      "property": "border",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/OfficeCommunities.svelte",
+      "selector": ".office-communities",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule)"
+    },
+    {
+      "file": "src/OfficeCommunities.svelte",
+      "selector": ".community-grid",
+      "property": "grid-template-columns",
+      "value": "repeat(auto-fit,minmax(min(100%,220px),1fr))"
+    },
+    {
+      "file": "src/OfficeCommunities.svelte",
+      "selector": "a",
+      "property": "text-underline-offset",
+      "value": "3px"
+    },
+    {
+      "file": "src/TimelineDate.svelte",
+      "selector": ".timeline-date",
+      "property": "gap",
+      "value": "1px"
+    },
+    {
+      "file": "src/TimelineDate.svelte",
+      "selector": ".timeline-date",
+      "property": "width",
+      "value": "48px"
+    },
+    {
+      "file": "src/TimelineDate.svelte",
+      "selector": ".timeline-date",
+      "property": "padding",
+      "value": "var(--space-1-5) 3px"
+    },
+    {
+      "file": "src/TimelineDate.svelte",
+      "selector": ".timeline-date",
+      "property": "border",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/TimelineDate.svelte",
+      "selector": ".month",
+      "property": "font-size",
+      "value": "10px"
+    },
+    {
+      "file": "src/TimelineDate.svelte",
+      "selector": "strong",
+      "property": "font-size",
+      "value": "21px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-hero",
+      "property": "padding",
+      "value": "clamp(70px,9vw,130px) var(--layout-wide-gutter)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-hero",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-hero>div",
+      "property": "max-width",
+      "value": "920px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-hero h1",
+      "property": "font",
+      "value": "700 clamp(58px,8vw,108px)/.88 var(--font-serif)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-hero>div>p:last-child",
+      "property": "max-width",
+      "value": "700px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-directory",
+      "property": "padding",
+      "value": "clamp(65px,8vw,110px) var(--layout-wide-gutter)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-directory>a",
+      "property": "min-height",
+      "value": "330px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-directory>a",
+      "property": "padding",
+      "value": "34px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-directory>a",
+      "property": "border",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-directory h2",
+      "property": "margin",
+      "value": "50px 0 var(--space-3)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-directory h2",
+      "property": "font",
+      "value": "700 clamp(38px,4vw,55px)/.95 var(--font-serif)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-directory p",
+      "property": "max-width",
+      "value": "420px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-license",
+      "property": "gap",
+      "value": "clamp(var(--space-10),9vw,140px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-license",
+      "property": "padding",
+      "value": "clamp(70px,9vw,125px) var(--layout-wide-gutter)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-license h2",
+      "property": "font",
+      "value": "700 clamp(48px,6vw,80px)/.9 var(--font-serif)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-license a",
+      "property": "text-underline-offset",
+      "value": "4px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-content",
+      "property": "padding",
+      "value": "clamp(65px,8vw,110px) var(--layout-wide-gutter)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-content",
+      "property": "grid-template-columns",
+      "value": "minmax(180px,260px) minmax(0,850px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-content",
+      "property": "gap",
+      "value": "clamp(var(--space-10),8vw,120px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-aside",
+      "property": "top",
+      "value": "105px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-aside",
+      "property": "border-top",
+      "value": "3px solid var(--color-ink)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-aside>a",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-article h2",
+      "property": "font",
+      "value": "700 clamp(42px,5vw,65px)/1 var(--font-serif)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-article pre",
+      "property": "border-top",
+      "value": "6px solid var(--color-blue-bright)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".glossary-search",
+      "property": "border",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".glossary-aside .eyebrow",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".glossary-list>div",
+      "property": "scroll-margin-top",
+      "value": "105px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".glossary-list>div",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".glossary-list>div:first-child",
+      "property": "border-top",
+      "value": "3px solid var(--color-ink)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".glossary-list dt",
+      "property": "font",
+      "value": "700 clamp(24px,2.5vw,34px)/1.05 var(--font-serif)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".glossary-list dd",
+      "property": "max-width",
+      "value": "760px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".glossary-empty",
+      "property": "border-left",
+      "value": "6px solid var(--color-salmon)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-directory>a",
+      "property": "min-height",
+      "value": "270px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-directory h2",
+      "property": "margin-top",
+      "value": "35px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-content",
+      "property": "gap",
+      "value": "34px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-hero h1",
+      "property": "font-size",
+      "value": "54px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": "body",
+      "property": "min-width",
+      "value": "320px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ":focus-visible",
+      "property": "outline",
+      "value": "3px solid var(--color-blue)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ":focus-visible",
+      "property": "outline-offset",
+      "value": "3px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".mark",
+      "property": "width",
+      "value": "34px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".mark",
+      "property": "height",
+      "value": "34px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".hero",
+      "property": "min-height",
+      "value": "620px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".hero",
+      "property": "grid-template-columns",
+      "value": "minmax(0,1fr) minmax(380px,.9fr)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".hero img",
+      "property": "min-height",
+      "value": "620px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".hero-content",
+      "property": "padding",
+      "value": "80px clamp(30px,7vw,112px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".hero-content",
+      "property": "max-width",
+      "value": "820px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".hero-content h1",
+      "property": "font",
+      "value": "700 clamp(58px,7vw,75px)/.88 var(--font-serif)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".section h2",
+      "property": "font",
+      "value": "700 clamp(58px,7vw,106px)/.88 var(--font-serif)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".hero .intro",
+      "property": "max-width",
+      "value": "520px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".text-button",
+      "property": "border-bottom",
+      "value": "2px solid var(--color-ink)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".archive-note",
+      "property": "min-height",
+      "value": "68px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".archive-note",
+      "property": "padding",
+      "value": "15px var(--layout-wide-gutter)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".archive-note span",
+      "property": "border",
+      "value": "1px solid var(--color-on-dark-rule)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".section",
+      "property": "padding",
+      "value": "104px var(--layout-wide-gutter)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".section h2",
+      "property": "font-size",
+      "value": "clamp(46px,5.5vw,76px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".date-block",
+      "property": "min-width",
+      "value": "190px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".date-block",
+      "property": "border-left",
+      "value": "6px solid var(--color-salmon)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".date-block strong",
+      "property": "font",
+      "value": "700 36px/1 var(--font-serif)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".timeline",
+      "property": "border-top",
+      "value": "3px solid var(--color-ink)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".timeline article",
+      "property": "grid-template-columns",
+      "value": "120px 18px 1fr"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".timeline article",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".dot",
+      "property": "width",
+      "value": "9px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".dot",
+      "property": "height",
+      "value": "9px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".dot",
+      "property": "border",
+      "value": "2px solid var(--color-ink)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".timeline h3",
+      "property": "font",
+      "value": "700 22px/1.15 var(--font-serif)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".timeline p",
+      "property": "max-width",
+      "value": "720px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".timeline .featured",
+      "property": "border-left",
+      "value": "6px solid var(--color-salmon)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".secondary-dates",
+      "property": "margin-top",
+      "value": "35px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".secondary-dates",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".secondary-dates",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".secondary-dates div:first-child",
+      "property": "border-right",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".data .section-heading>p",
+      "property": "max-width",
+      "value": "410px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".data-grid",
+      "property": "border-top",
+      "value": "1px solid var(--color-muted)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".data-grid article",
+      "property": "min-height",
+      "value": "350px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".data-grid article",
+      "property": "border-right",
+      "value": "1px solid var(--color-muted)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".data-grid h3",
+      "property": "font",
+      "value": "700 37px/.98 var(--font-serif)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".data-grid p",
+      "property": "max-width",
+      "value": "290px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".data-grid article>div",
+      "property": "bottom",
+      "value": "26px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".data-grid a",
+      "property": "border",
+      "value": "1px solid var(--color-subtle)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".directory",
+      "property": "gap",
+      "value": "clamp(50px,9vw,140px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".directory-intro>p:not(.eyebrow),.docs>p",
+      "property": "max-width",
+      "value": "450px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".party-list a",
+      "property": "border",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".tabs",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".tabs button.active",
+      "property": "border-bottom",
+      "value": "4px solid var(--color-salmon)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".result",
+      "property": "grid-template-columns",
+      "value": "38px 1fr auto"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".result",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".initial",
+      "property": "width",
+      "value": "34px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".initial",
+      "property": "height",
+      "value": "34px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".eligibility>p:last-child",
+      "property": "max-width",
+      "value": "430px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".resources ol",
+      "property": "border-top",
+      "value": "3px solid var(--color-ink)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".resources li",
+      "property": "grid-template-columns",
+      "value": "50px 1fr"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".resources li",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-ink-rule)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".doc-links",
+      "property": "margin-top",
+      "value": "35px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".doc-links",
+      "property": "border-top",
+      "value": "3px solid var(--color-ink)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".doc-links a",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".doc-links a:first-child",
+      "property": "border-right",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": "#app>footer",
+      "property": "border-top",
+      "value": "6px solid var(--color-salmon)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".entity-main",
+      "property": "min-height",
+      "value": "calc(100vh - 88px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".entity-index",
+      "property": "padding",
+      "value": "0 var(--layout-page-gutter) clamp(70px,8vw,110px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".entity-index>header",
+      "property": "margin",
+      "value": "0 calc(var(--layout-page-gutter)*-1) 46px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".entity-index>header",
+      "property": "padding",
+      "value": "clamp(50px,1vw,92px) clamp(var(--space-6),4vw,108px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".entity-index>header",
+      "property": "grid-template-columns",
+      "value": "1fr minmax(280px,430px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".entity-index>header",
+      "property": "gap",
+      "value": "50px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".entity-index>header",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".entity-index>header h1,.detail-hero h1,.entity-not-found h1",
+      "property": "font",
+      "value": "700 clamp(55px,7vw,52px)/.9 var(--font-serif)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".no-records",
+      "property": "padding",
+      "value": "45px 0"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".detail-hero",
+      "property": "padding",
+      "value": "clamp(var(--space-16),8vw,110px) var(--layout-page-gutter)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".detail-hero",
+      "property": "gap",
+      "value": "clamp(30px,6vw,85px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".detail-hero",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".detail-hero>div:last-child",
+      "property": "max-width",
+      "value": "900px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".detail-hero h1",
+      "property": "max-width",
+      "value": "1080px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".detail-summary,.detail-hero>div>p:last-child",
+      "property": "max-width",
+      "value": "720px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".detail-avatar,.party-mark",
+      "property": "width",
+      "value": "clamp(105px,14vw,180px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".detail-avatar,.party-mark",
+      "property": "height",
+      "value": "clamp(105px,14vw,180px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".detail-avatar,.party-mark",
+      "property": "font",
+      "value": "700 clamp(30px,4vw,52px) var(--font-serif)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".compact-hero",
+      "property": "min-height",
+      "value": "390px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".party-logo",
+      "property": "width",
+      "value": "clamp(145px,18vw,230px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".party-logo",
+      "property": "height",
+      "value": "clamp(115px,15vw,180px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".source-link",
+      "property": "border-bottom",
+      "value": "2px solid var(--color-blue-dark)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".detail-stats>div",
+      "property": "border-right",
+      "value": "1px solid var(--color-muted)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".detail-stats strong",
+      "property": "font",
+      "value": "700 30px var(--font-serif)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".record-section",
+      "property": "padding",
+      "value": "clamp(66px,8vw,105px) var(--layout-page-gutter)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".record-heading",
+      "property": "margin-bottom",
+      "value": "38px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".record-heading h2",
+      "property": "font",
+      "value": "700 clamp(40px,5vw,64px)/1 var(--font-serif)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".filing-card",
+      "property": "border",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".filing-card h3",
+      "property": "font",
+      "value": "700 26px/1.1 var(--font-serif)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".filing-card dl>div",
+      "property": "grid-template-columns",
+      "value": "140px 1fr"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".filing-card dl>div",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".filing-card dd a,.place-county-link",
+      "property": "text-underline-offset",
+      "value": "3px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".split-detail",
+      "property": "grid-template-columns",
+      "value": "minmax(260px,.7fr) 1.3fr"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".split-detail",
+      "property": "gap",
+      "value": "clamp(50px,8vw,110px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-callout,.office-link",
+      "property": "border-left",
+      "value": "6px solid var(--color-salmon)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".missing-place",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".candidate-list",
+      "property": "border-top",
+      "value": "3px solid var(--color-ink)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".candidate-row",
+      "property": "grid-template-columns",
+      "value": "40px 1fr auto"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".candidate-row",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".mini-avatar",
+      "property": "width",
+      "value": "35px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".mini-avatar",
+      "property": "height",
+      "value": "35px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".empty-slate",
+      "property": "border-left",
+      "value": "6px solid var(--color-gold)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".entity-not-found",
+      "property": "padding",
+      "value": "clamp(95px,14vw,180px) var(--layout-wide-gutter)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".person-contact",
+      "property": "border",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".contact-heading",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".contact-item",
+      "property": "border-right",
+      "value": "1px solid var(--color-rule)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".contact-item",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".office-resources",
+      "property": "max-width",
+      "value": "880px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".office-resources a",
+      "property": "padding",
+      "value": "var(--space-4) 42px var(--space-4) var(--space-4)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".office-resources a",
+      "property": "border",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".office-resources b",
+      "property": "top",
+      "value": "15px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".office-resources b",
+      "property": "right",
+      "value": "16px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-hero-detail",
+      "property": "padding",
+      "value": "clamp(var(--space-16),8vw,105px) var(--layout-page-gutter)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-profile",
+      "property": "padding",
+      "value": "clamp(38px,4.5vw,65px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-profile",
+      "property": "border-left",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-summary h2",
+      "property": "max-width",
+      "value": "720px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-summary h2",
+      "property": "font",
+      "value": "700 clamp(35px,3.7vw,53px)/.98 var(--font-serif)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-summary>p:not(.eyebrow)",
+      "property": "max-width",
+      "value": "760px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-facts article+article",
+      "property": "border-left",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".population-card>strong,.voters-card>strong,.inception-card>strong",
+      "property": "font",
+      "value": "700 clamp(38px,4vw,56px)/1 var(--font-serif)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".website-card",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".website-card>strong a",
+      "property": "text-underline-offset",
+      "value": "3px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".election-card",
+      "property": "min-height",
+      "value": "150px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".election-card h2",
+      "property": "font-size",
+      "value": "40px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".election-hero",
+      "property": "min-height",
+      "value": "390px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".election-hero>div",
+      "property": "max-width",
+      "value": "830px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".cycle-empty",
+      "property": "max-width",
+      "value": "760px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-overlay",
+      "property": "padding",
+      "value": "clamp(var(--space-3),5vw,65px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-popout",
+      "property": "width",
+      "value": "min(1020px,100%)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-popout",
+      "property": "min-height",
+      "value": "350px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-popout",
+      "property": "border-top",
+      "value": "8px solid var(--color-salmon)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-popout>.search-head",
+      "property": "padding",
+      "value": "27px clamp(var(--space-5),4vw,45px) var(--space-5)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-popout>.search-head h2",
+      "property": "font",
+      "value": "700 clamp(34px,4vw,49px) var(--font-serif)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".global-search-input",
+      "property": "margin",
+      "value": "0 clamp(var(--space-5),4vw,45px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".global-search-input",
+      "property": "border",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".global-search-input kbd",
+      "property": "border",
+      "value": "1px solid var(--color-subtle)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-summary",
+      "property": "padding",
+      "value": "17px clamp(var(--space-5),4vw,45px) var(--space-1)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-groups",
+      "property": "padding",
+      "value": "var(--space-3-5) clamp(var(--space-5),4vw,45px) var(--space-9)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-groups",
+      "property": "gap",
+      "value": "var(--space-6) 34px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-group>header",
+      "property": "border-bottom",
+      "value": "3px solid var(--color-ink)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-result",
+      "property": "grid-template-columns",
+      "value": "33px minmax(0,1fr) auto"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-result",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-result>span",
+      "property": "width",
+      "value": "30px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-result>span",
+      "property": "height",
+      "value": "30px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-empty",
+      "property": "padding",
+      "value": "60px var(--space-7) 75px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-start",
+      "property": "padding",
+      "value": "30px clamp(var(--space-5),4vw,45px) 45px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-start>div",
+      "property": "border-top",
+      "value": "3px solid var(--color-ink)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-start>div",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-start a",
+      "property": "border-right",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-start a",
+      "property": "transition",
+      "value": "background-color .15s"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-start a:focus-visible",
+      "property": "outline-offset",
+      "value": "-3px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".section",
+      "property": "padding-top",
+      "value": "85px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".section",
+      "property": "padding-bottom",
+      "value": "85px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".resources",
+      "property": "gap",
+      "value": "55px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".split-detail",
+      "property": "gap",
+      "value": "50px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-profile",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".mark",
+      "property": "width",
+      "value": "31px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".mark",
+      "property": "height",
+      "value": "31px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".hero img",
+      "property": "min-height",
+      "value": "280px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".hero-content",
+      "property": "padding",
+      "value": "65px var(--space-6) 55px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".hero h1",
+      "property": "font-size",
+      "value": "58px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".section",
+      "property": "padding-top",
+      "value": "72px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".section",
+      "property": "padding-bottom",
+      "value": "72px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".section-heading",
+      "property": "margin-bottom",
+      "value": "44px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".timeline article",
+      "property": "grid-template-columns",
+      "value": "75px 13px 1fr"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".data-grid article,.data-grid article+article",
+      "property": "min-height",
+      "value": "300px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".data-grid article,.data-grid article+article",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-muted)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".data-grid article>div",
+      "property": "bottom",
+      "value": "25px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".entity-main",
+      "property": "min-height",
+      "value": "calc(100vh - 81px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".detail-avatar,.party-mark",
+      "property": "width",
+      "value": "90px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".detail-avatar,.party-mark",
+      "property": "height",
+      "value": "90px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".party-logo",
+      "property": "width",
+      "value": "155px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".party-logo",
+      "property": "height",
+      "value": "115px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".detail-hero h1,.entity-index>header h1,.entity-not-found h1",
+      "property": "font-size",
+      "value": "49px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".detail-stats>div,.detail-stats>div:first-child,.detail-stats>div:last-child",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-muted)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".filing-card dl>div",
+      "property": "grid-template-columns",
+      "value": "100px 1fr"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".candidate-row",
+      "property": "grid-template-columns",
+      "value": "38px minmax(0,1fr)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-hero-detail",
+      "property": "padding",
+      "value": "65px var(--space-6)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-facts article+article",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-start a",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".filing-year",
+      "property": "font-size",
+      "value": "22.4px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".filing-year",
+      "property": "padding",
+      "value": "7.2px 10.4px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".global-search-input:focus-within,.glossary-search:focus-within",
+      "property": "outline",
+      "value": "3px solid var(--color-blue)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".global-search-input:focus-within,.glossary-search:focus-within",
+      "property": "outline-offset",
+      "value": "2px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".entity-table-wrap",
+      "property": "border",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".entity-table thead th",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".entity-table thead th",
+      "property": "box-shadow",
+      "value": "inset 0 -1px 0 var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".entity-table td,.entity-table tbody th",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".entity-table td a",
+      "property": "text-underline-offset",
+      "value": "3px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".entity-table .no-records",
+      "property": "padding",
+      "value": "45px var(--space-4)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".table-logo",
+      "property": "width",
+      "value": "35px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".table-logo",
+      "property": "height",
+      "value": "35px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".entity-table tbody tr",
+      "property": "height",
+      "value": "66px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".entity-table tbody th a",
+      "property": "min-height",
+      "value": "66px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".entity-table tbody th .mini-avatar,.entity-table tbody th .table-logo",
+      "property": "width",
+      "value": "66px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".entity-table tbody th .mini-avatar,.entity-table tbody th .table-logo",
+      "property": "height",
+      "value": "66px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".entity-table thead th",
+      "property": "border",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".entity-table tr",
+      "property": "border",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".sr-only",
+      "property": "width",
+      "value": "1px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".sr-only",
+      "property": "height",
+      "value": "1px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".sr-only",
+      "property": "margin",
+      "value": "-1px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".skip-link",
+      "property": "top",
+      "value": "8px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".skip-link",
+      "property": "left",
+      "value": "8px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".milestone-status",
+      "property": "border",
+      "value": "1px solid currentColor"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".detail-hero .archive-context",
+      "property": "max-width",
+      "value": "720px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".index-note",
+      "property": "max-width",
+      "value": "800px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".detail-stats strong.unavailable",
+      "property": "font-size",
+      "value": "22px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".person-profile",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".person-biography",
+      "property": "max-width",
+      "value": "800px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".person-profile ul",
+      "property": "max-width",
+      "value": "800px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".detail-summary a",
+      "property": "text-underline-offset",
+      "value": "3px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-article pre:focus-visible",
+      "property": "outline",
+      "value": "3px solid var(--color-blue)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".docs-article pre:focus-visible",
+      "property": "outline-offset",
+      "value": "3px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".global-search-input,.glossary-search",
+      "property": "padding-inline-end",
+      "value": "52px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".global-search-input kbd",
+      "property": "inset-inline-end",
+      "value": "16px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-shortcut-tip",
+      "property": "margin",
+      "value": "0 clamp(var(--space-5),4vw,45px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-shortcut-tip",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-shortcut-tip kbd",
+      "property": "min-width",
+      "value": "22px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-shortcut-tip kbd",
+      "property": "padding",
+      "value": "1px var(--space-1-5)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-shortcut-tip kbd",
+      "property": "border",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".search-shortcut-tip kbd",
+      "property": "border-bottom-width",
+      "value": "2px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".footer-logo",
+      "property": "height",
+      "value": "64px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".boundary-drawing",
+      "property": "outline",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".boundary-drawing",
+      "property": "outline-offset",
+      "value": "-1px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".boundary-locator",
+      "property": "border",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".boundary-locator i",
+      "property": "border",
+      "value": "1px solid var(--color-ink)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".maptiler-logo",
+      "property": "left",
+      "value": "8px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".maptiler-logo",
+      "property": "bottom",
+      "value": "6px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".maptiler-logo",
+      "property": "width",
+      "value": "62px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".boundary-map figcaption a",
+      "property": "text-underline-offset",
+      "value": "2px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".detail-hero.has-boundary",
+      "property": "grid-template-columns",
+      "value": "minmax(0,1.45fr) minmax(280px,1fr)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".office-boundary .boundary-frame",
+      "property": "max-height",
+      "value": "420px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-data-grid",
+      "property": "border",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-headline-facts>article+article",
+      "property": "border-left",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-profile-body",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-boundary",
+      "property": "border-right",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-town-fact",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-town-fact a",
+      "property": "text-underline-offset",
+      "value": "3px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-boundary figcaption,.place-election-details",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-election-toggle",
+      "property": "text-underline-offset",
+      "value": "3px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-source-content a",
+      "property": "text-underline-offset",
+      "value": "3px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-headline-facts>article:last-child:nth-child(odd):not(:first-child)",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-boundary",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".office-boundary",
+      "property": "max-width",
+      "value": "560px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".contact-links-row>.entity-links",
+      "property": "min-height",
+      "value": "40px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-hero-detail.has-photo",
+      "property": "padding-bottom",
+      "value": "clamp(84px,9vw,120px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-photo-credit",
+      "property": "left",
+      "value": "clamp(24px,7vw,108px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-photo-credit",
+      "property": "right",
+      "value": "clamp(24px,7vw,108px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-photo-credit",
+      "property": "bottom",
+      "value": "18px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".place-photo-credit a",
+      "property": "text-underline-offset",
+      "value": "2px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".detail-hero.has-photo",
+      "property": "padding-bottom",
+      "value": "clamp(84px,9vw,120px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".emblem-credit a",
+      "property": "text-underline-offset",
+      "value": "2px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".table-logo.emblem-logo,.search-result>.search-logo",
+      "property": "box-shadow",
+      "value": "inset 0 0 0 1px var(--color-rule-soft)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".voter-parties dl>div",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".participation-card",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".participation-card>strong",
+      "property": "font",
+      "value": "700 clamp(28px,2.3vw,48px)/1 var(--font-serif)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".candidate-row:hover strong",
+      "property": "text-underline-offset",
+      "value": "3px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".candidate-row:focus-visible",
+      "property": "outline",
+      "value": "3px solid var(--color-blue)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".candidate-row:focus-visible",
+      "property": "outline-offset",
+      "value": "-3px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".candidate-row",
+      "property": "grid-template-columns",
+      "value": "66px minmax(0,1fr) auto"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".candidate-row",
+      "property": "min-height",
+      "value": "66px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".candidate-row .mini-avatar",
+      "property": "width",
+      "value": "66px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".candidate-row .mini-avatar",
+      "property": "height",
+      "value": "66px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".party-caucus-history",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".party-caucus-history",
+      "property": "max-width",
+      "value": "720px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".party-caucus-history h2",
+      "property": "font",
+      "value": "700 clamp(24px,3vw,34px)/1.15 var(--font-serif)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".filing-card .filing-party-link",
+      "property": "text-underline-offset",
+      "value": "3px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".filing-party-logo",
+      "property": "width",
+      "value": "28px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".filing-party-logo",
+      "property": "height",
+      "value": "28px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".filing-party-logo.inverse-logo",
+      "property": "padding",
+      "value": "3px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".contact-copy:focus-visible",
+      "property": "outline",
+      "value": "3px solid var(--color-blue)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".contact-copy:focus-visible",
+      "property": "outline-offset",
+      "value": "-3px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".filing-cycle a.filing-year:hover",
+      "property": "text-underline-offset",
+      "value": "4px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".filing-cycle a.filing-year:focus-visible",
+      "property": "outline",
+      "value": "3px solid var(--color-ink)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".filing-cycle a.filing-year:focus-visible",
+      "property": "outline-offset",
+      "value": "4px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".person-hero-panels .detail-stats>div",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-muted)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".person-hero-panels.has-contact",
+      "property": "grid-template-columns",
+      "value": "minmax(0,3fr) minmax(220px,1fr)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".person-hero-heading .detail-avatar",
+      "property": "width",
+      "value": "64px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".person-hero-heading .detail-avatar",
+      "property": "height",
+      "value": "64px"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".person-hero-heading h1",
+      "property": "font-size",
+      "value": "clamp(28px,7vw,49px)"
+    },
+    {
+      "file": "src/app.css",
+      "selector": ".person-hero-panels:not(.has-contact) .detail-stats>div",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-muted)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs",
+      "property": "padding",
+      "value": "0 clamp(var(--space-5),5.8vw,88px) 70px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs a",
+      "property": "text-underline-offset",
+      "value": "4px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs :focus-visible",
+      "property": "outline",
+      "value": "3px solid var(--color-blue)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs :focus-visible",
+      "property": "outline-offset",
+      "value": "4px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs-masthead",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs-masthead>a",
+      "property": "letter-spacing",
+      "value": "-.5px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs-masthead>a span",
+      "property": "letter-spacing",
+      "value": "2px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs-hero",
+      "property": "padding",
+      "value": "60px 0 var(--space-12)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs-kicker",
+      "property": "letter-spacing",
+      "value": "1.7px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs h1",
+      "property": "font",
+      "value": "600 clamp(48px,6.7vw,94px)/1.03 var(--font-serif)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs h1",
+      "property": "letter-spacing",
+      "value": "-4px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs-deck",
+      "property": "max-width",
+      "value": "590px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".election-stamp",
+      "property": "border",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".election-stamp span",
+      "property": "font-size",
+      "value": "8px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".election-stamp span",
+      "property": "letter-spacing",
+      "value": "2px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".election-stamp strong",
+      "property": "font",
+      "value": "600 52px/.82 var(--font-serif)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".election-stamp strong",
+      "property": "letter-spacing",
+      "value": "-3px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs-nav",
+      "property": "border-top",
+      "value": "3px solid var(--color-ink)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs-nav",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs-nav a[aria-current=location]::after",
+      "property": "bottom",
+      "value": "-17px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs-nav a[aria-current=location]::after",
+      "property": "height",
+      "value": "3px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".status-dot",
+      "property": "width",
+      "value": "8px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".status-dot",
+      "property": "height",
+      "value": "8px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".status-dot",
+      "property": "box-shadow",
+      "value": "0 0 0 3px color-mix(in srgb,var(--color-warning) 22%,transparent)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": "50%",
+      "property": "box-shadow",
+      "value": "0 0 0 6px color-mix(in srgb,var(--color-warning) 0%,transparent)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".congress-section,.all-results",
+      "property": "padding",
+      "value": "55px 0"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".congress-section,.all-results",
+      "property": "scroll-margin-top",
+      "value": "100px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs h2",
+      "property": "font",
+      "value": "600 clamp(30px,3.4vw,46px)/1.08 var(--font-serif)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs h2",
+      "property": "letter-spacing",
+      "value": "-1.4px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".map-legend i,.row-leader i",
+      "property": "width",
+      "value": "9px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".map-legend i,.row-leader i",
+      "property": "height",
+      "value": "9px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".house-grid",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".house-grid",
+      "property": "border-left",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".house-grid>div",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".house-grid>div",
+      "property": "border-right",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".explore-race",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".map-note",
+      "property": "max-width",
+      "value": "850px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs-numbers>div",
+      "property": "border-right",
+      "value": "1px solid var(--color-charcoal)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs-numbers strong",
+      "property": "font",
+      "value": "500 42px var(--font-serif)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs-numbers span",
+      "property": "letter-spacing",
+      "value": "1px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs input,.labs select",
+      "property": "min-height",
+      "value": "44px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs input,.labs select",
+      "property": "border",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".category-filters button",
+      "property": "min-height",
+      "value": "34px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".category-filters button",
+      "property": "border",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".contest-list",
+      "property": "border-top",
+      "value": "2px solid var(--color-ink)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".contest-row",
+      "property": "grid-template-columns",
+      "value": "minmax(0,1.5fr) minmax(0,1fr) 20px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".contest-row",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".contest-row>div:first-child>small",
+      "property": "letter-spacing",
+      "value": "1px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".results-pagination button,.labs-message button",
+      "property": "border",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".race-detail",
+      "property": "gap",
+      "value": "50px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".race-detail",
+      "property": "border-top",
+      "value": "3px solid var(--color-ink)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".race-detail",
+      "property": "padding",
+      "value": "50px 0"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".race-detail",
+      "property": "scroll-margin-top",
+      "value": "100px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".explorer-intro>p",
+      "property": "max-width",
+      "value": "300px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".explorer-note",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".county-table",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".county-table",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".county-table th,.county-table td",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".about-results",
+      "property": "padding",
+      "value": "42px 0 0"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".about-results",
+      "property": "scroll-margin-top",
+      "value": "100px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".about-results",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".boundary-credit",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs-message",
+      "property": "padding",
+      "value": "45px 0"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs",
+      "property": "padding-left",
+      "value": "max(88px,calc((100vw - 1350px)/2))"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs",
+      "property": "padding-right",
+      "value": "max(88px,calc((100vw - 1350px)/2))"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs-section-heading>p",
+      "property": "max-width",
+      "value": "340px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs-hero",
+      "property": "padding",
+      "value": "38px 0"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs h1",
+      "property": "letter-spacing",
+      "value": "-2px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs-nav",
+      "property": "margin-inline",
+      "value": "calc(-1 * clamp(var(--space-5),5.8vw,88px))"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs-nav",
+      "property": "padding-inline",
+      "value": "clamp(var(--space-5),5.8vw,88px)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs-numbers strong",
+      "property": "font-size",
+      "value": "34px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs-numbers span",
+      "property": "letter-spacing",
+      "value": ".5px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".contest-row",
+      "property": "grid-template-columns",
+      "value": "minmax(0,1fr) 14px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".congress-section,.all-results",
+      "property": "padding",
+      "value": "38px 0"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs h2",
+      "property": "letter-spacing",
+      "value": "-.8px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".category-filters button",
+      "property": "min-height",
+      "value": "38px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs h1",
+      "property": "font-size",
+      "value": "43px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs .result-person-link",
+      "property": "text-decoration-thickness",
+      "value": "1px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs .result-person-link",
+      "property": "text-underline-offset",
+      "value": "3px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs .result-person-link:hover",
+      "property": "text-decoration-thickness",
+      "value": "2px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs .contest-open:hover",
+      "property": "text-underline-offset",
+      "value": "3px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs .contest-arrow",
+      "property": "min-width",
+      "value": "28px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs .contest-arrow",
+      "property": "min-height",
+      "value": "32px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".house-grid .county-map",
+      "property": "max-width",
+      "value": "200px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".shift-section",
+      "property": "padding",
+      "value": "50px 0"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".shift-section",
+      "property": "border-top",
+      "value": "3px solid var(--color-ink)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".shift-section",
+      "property": "scroll-margin-top",
+      "value": "100px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".shift-intro,.shift-context,.shift-methodology p",
+      "property": "max-width",
+      "value": "1000px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".shift-table th,.shift-table td",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".shift-table thead th",
+      "property": "border-top",
+      "value": "2px solid var(--color-ink)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".shift-table thead th",
+      "property": "border-bottom",
+      "value": "2px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".shift-arrow svg",
+      "property": "width",
+      "value": "150px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".shift-arrow svg",
+      "property": "height",
+      "value": "30px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".shift-race-link",
+      "property": "text-underline-offset",
+      "value": "3px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".shift-evidence-toggle",
+      "property": "text-underline-offset",
+      "value": "3px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".shift-popover th,.shift-popover td",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".shift-warning",
+      "property": "border-left",
+      "value": "3px solid var(--color-warning)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".race-shift",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".race-shift",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".shift-table",
+      "property": "min-width",
+      "value": "540px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".shift-arrow svg",
+      "property": "width",
+      "value": "100px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".shift-section",
+      "property": "padding",
+      "value": "38px 0"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".shift-table",
+      "property": "border-top",
+      "value": "2px solid var(--color-ink)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".shift-table thead",
+      "property": "width",
+      "value": "1px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".shift-table thead",
+      "property": "height",
+      "value": "1px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".shift-table thead",
+      "property": "margin",
+      "value": "-1px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".shift-table tbody tr",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".shift-table .shift-arrow svg",
+      "property": "width",
+      "value": "160px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".legislative-section",
+      "property": "padding",
+      "value": "50px 0"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".legislative-section",
+      "property": "border-top",
+      "value": "3px solid var(--color-ink)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".legislative-section",
+      "property": "scroll-margin-top",
+      "value": "100px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".legislative-toolbar",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".chamber-toggle",
+      "property": "border",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".chamber-toggle button",
+      "property": "min-height",
+      "value": "46px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".chamber-toggle button+button",
+      "property": "border-left",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs .county-overlay",
+      "property": "min-height",
+      "value": "44px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs .county-overlay input",
+      "property": "width",
+      "value": "18px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs .county-overlay input",
+      "property": "min-height",
+      "value": "18px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs .county-overlay input",
+      "property": "height",
+      "value": "18px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".legislative-summary",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".legislative-summary",
+      "property": "border-bottom",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".legislative-layout",
+      "property": "grid-template-columns",
+      "value": "minmax(0,1.65fr) minmax(280px,1fr)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".map-tooltip",
+      "property": "max-width",
+      "value": "min(320px,calc(100% - 24px))"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".legislative-map-stage",
+      "property": "height",
+      "value": "clamp(440px,50vw,680px)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".legislative-map-stage",
+      "property": "border",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".legislative-map-canvas .maplibregl-canvas:focus-visible",
+      "property": "outline",
+      "value": "3px solid var(--color-blue)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".legislative-map-canvas .maplibregl-canvas:focus-visible",
+      "property": "outline-offset",
+      "value": "-3px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".legislative-map-stage .maptiler-logo",
+      "property": "left",
+      "value": "12px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".legislative-map-stage .maptiler-logo",
+      "property": "top",
+      "value": "12px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".legislative-map-stage .maptiler-logo",
+      "property": "width",
+      "value": "72px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".legislative-map-stage>svg:focus-visible",
+      "property": "outline",
+      "value": "3px solid var(--color-blue)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".legislative-map-stage>svg:focus-visible",
+      "property": "outline-offset",
+      "value": "-3px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".legislative-county-label",
+      "property": "stroke-width",
+      "value": "3px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".map-zoom-controls",
+      "property": "right",
+      "value": "14px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".map-zoom-controls",
+      "property": "top",
+      "value": "14px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".map-zoom-controls",
+      "property": "border",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".map-zoom-controls button",
+      "property": "width",
+      "value": "48px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".map-zoom-controls button",
+      "property": "min-height",
+      "value": "48px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".map-zoom-controls button+button",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".map-pan-controls",
+      "property": "bottom",
+      "value": "14px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".map-pan-controls",
+      "property": "left",
+      "value": "14px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".map-pan-controls",
+      "property": "max-width",
+      "value": "calc(100% - 85px)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".map-pan-controls",
+      "property": "border",
+      "value": "1px solid var(--color-rule-strong)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".map-pan-controls button",
+      "property": "width",
+      "value": "40px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".map-pan-controls button",
+      "property": "min-height",
+      "value": "42px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".map-pan-controls button+button",
+      "property": "border-left",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".map-zoom-level",
+      "property": "bottom",
+      "value": "18px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".map-zoom-level",
+      "property": "right",
+      "value": "16px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".map-hover-status",
+      "property": "min-height",
+      "value": "44px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".map-pattern",
+      "property": "background",
+      "value": "repeating-linear-gradient(135deg,var(--color-rule-soft) 0,var(--color-rule-soft) 3px,var(--color-page) 3px,var(--color-page) 5px)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".legislative-details",
+      "property": "border-top",
+      "value": "3px solid var(--color-ink)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".district-detail-heading h3,.district-intro h3",
+      "property": "font",
+      "value": "600 32px/1.1 var(--font-serif)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".district-detail-heading h3,.district-intro h3",
+      "property": "letter-spacing",
+      "value": "-.8px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".district-detail-actions button",
+      "property": "border",
+      "value": "1px solid var(--color-blue)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".legislative-source",
+      "property": "border-top",
+      "value": "1px solid var(--color-rule-soft)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".legislative-layout",
+      "property": "grid-template-columns",
+      "value": "minmax(0,1fr) minmax(260px,.85fr)"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".legislative-section",
+      "property": "padding",
+      "value": "38px 0"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".legislative-map-stage",
+      "property": "height",
+      "value": "500px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs .result-office-link,.labs .result-party-link",
+      "property": "text-underline-offset",
+      "value": "3px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs .result-office-link,.labs .result-party-link",
+      "property": "text-decoration-thickness",
+      "value": "1px"
+    },
+    {
+      "file": "src/labs.css",
+      "selector": ".labs .result-office-link:hover,.labs .result-party-link:hover",
+      "property": "text-decoration-thickness",
+      "value": "2px"
+    }
+  ],
+  "colorViolations": [],
+  "codeColorViolations": [],
+  "duplicatePopovers": [],
+  "undefinedVariables": [],
+  "browser": {
+    "reviewedOn": "2026-12-07",
+    "browser": "Synaptic Code shared preview, Chromium",
+    "pages": [
+      {
+        "path": "/",
+        "bodyWidth": 320,
+        "brokenImages": 0,
+        "documentWidth": 320,
+        "h1": "Civic data,made clear.",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 0,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 320
+      },
+      {
+        "path": "/",
+        "bodyWidth": 753,
+        "brokenImages": 0,
+        "documentWidth": 753,
+        "h1": "Civic data,made clear.",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 0,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 768
+      },
+      {
+        "path": "/",
+        "bodyWidth": 1425,
+        "brokenImages": 0,
+        "documentWidth": 1425,
+        "h1": "Civic data,made clear.",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 0,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 1440
+      },
+      {
+        "path": "/people/",
+        "bodyWidth": 320,
+        "brokenImages": 0,
+        "documentWidth": 320,
+        "h1": "People",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 0,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 320
+      },
+      {
+        "path": "/people/",
+        "bodyWidth": 753,
+        "brokenImages": 0,
+        "documentWidth": 753,
+        "h1": "People",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 0,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 768
+      },
+      {
+        "path": "/people/",
+        "bodyWidth": 1425,
+        "brokenImages": 0,
+        "documentWidth": 1425,
+        "h1": "People",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 0,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 1440
+      },
+      {
+        "path": "/people/terry-whitehat/",
+        "bodyWidth": 320,
+        "brokenImages": 0,
+        "documentWidth": 320,
+        "h1": "Terry Whitehat",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 0,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 320
+      },
+      {
+        "path": "/people/terry-whitehat/",
+        "bodyWidth": 753,
+        "brokenImages": 0,
+        "documentWidth": 753,
+        "h1": "Terry Whitehat",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 0,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 768
+      },
+      {
+        "path": "/people/terry-whitehat/",
+        "bodyWidth": 1425,
+        "brokenImages": 0,
+        "documentWidth": 1425,
+        "h1": "Terry Whitehat",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 0,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 1440
+      },
+      {
+        "path": "/people/ben-mcadams/",
+        "bodyWidth": 320,
+        "brokenImages": 0,
+        "documentWidth": 320,
+        "h1": "Ben McAdams",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 3,
+        "profileVisible": true,
+        "unnamedPopovers": 0,
+        "width": 320
+      },
+      {
+        "path": "/people/ben-mcadams/",
+        "bodyWidth": 753,
+        "brokenImages": 0,
+        "documentWidth": 753,
+        "h1": "Ben McAdams",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 3,
+        "profileVisible": true,
+        "unnamedPopovers": 0,
+        "width": 768
+      },
+      {
+        "path": "/people/ben-mcadams/",
+        "bodyWidth": 1425,
+        "brokenImages": 0,
+        "documentWidth": 1425,
+        "h1": "Ben McAdams",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 3,
+        "profileVisible": true,
+        "unnamedPopovers": 0,
+        "width": 1440
+      },
+      {
+        "path": "/places/salt-lake/salt-lake-city/",
+        "bodyWidth": 320,
+        "brokenImages": 0,
+        "documentWidth": 320,
+        "h1": "Salt Lake City",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 10,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 320
+      },
+      {
+        "path": "/places/salt-lake/salt-lake-city/",
+        "bodyWidth": 753,
+        "brokenImages": 0,
+        "documentWidth": 753,
+        "h1": "Salt Lake City",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 10,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 768
+      },
+      {
+        "path": "/places/salt-lake/salt-lake-city/",
+        "bodyWidth": 1425,
+        "brokenImages": 0,
+        "documentWidth": 1425,
+        "h1": "Salt Lake City",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 10,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 1440
+      },
+      {
+        "path": "/offices/state-house-district-29/",
+        "bodyWidth": 320,
+        "brokenImages": 0,
+        "documentWidth": 320,
+        "h1": "State House District 29",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 1,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 320
+      },
+      {
+        "path": "/offices/state-house-district-29/",
+        "bodyWidth": 753,
+        "brokenImages": 0,
+        "documentWidth": 753,
+        "h1": "State House District 29",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 1,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 768
+      },
+      {
+        "path": "/offices/state-house-district-29/",
+        "bodyWidth": 1425,
+        "brokenImages": 0,
+        "documentWidth": 1425,
+        "h1": "State House District 29",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 1,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 1440
+      },
+      {
+        "path": "/parties/utah-republican-party/",
+        "bodyWidth": 320,
+        "brokenImages": 0,
+        "documentWidth": 320,
+        "h1": "Utah Republican Party",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 1,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 320
+      },
+      {
+        "path": "/parties/utah-republican-party/",
+        "bodyWidth": 753,
+        "brokenImages": 0,
+        "documentWidth": 753,
+        "h1": "Utah Republican Party",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 1,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 768
+      },
+      {
+        "path": "/parties/utah-republican-party/",
+        "bodyWidth": 1425,
+        "brokenImages": 0,
+        "documentWidth": 1425,
+        "h1": "Utah Republican Party",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 1,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 1440
+      },
+      {
+        "path": "/labs/",
+        "bodyWidth": 320,
+        "brokenImages": 0,
+        "documentWidth": 320,
+        "h1": "Utah, by the vote.",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 21,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 320
+      },
+      {
+        "path": "/labs/",
+        "bodyWidth": 753,
+        "brokenImages": 0,
+        "documentWidth": 753,
+        "h1": "Utah, by the vote.",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 21,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 768
+      },
+      {
+        "path": "/labs/",
+        "bodyWidth": 1425,
+        "brokenImages": 0,
+        "documentWidth": 1425,
+        "h1": "Utah, by the vote.",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 21,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 1440
+      },
+      {
+        "path": "/docs/",
+        "bodyWidth": 320,
+        "brokenImages": 0,
+        "documentWidth": 320,
+        "h1": "Understand theproject.",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 0,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 320
+      },
+      {
+        "path": "/docs/",
+        "bodyWidth": 753,
+        "brokenImages": 0,
+        "documentWidth": 753,
+        "h1": "Understand theproject.",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 0,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 768
+      },
+      {
+        "path": "/docs/",
+        "bodyWidth": 1425,
+        "brokenImages": 0,
+        "documentWidth": 1425,
+        "h1": "Understand theproject.",
+        "mainCount": 1,
+        "missingImages": 0,
+        "popovers": 0,
+        "profileVisible": false,
+        "unnamedPopovers": 0,
+        "width": 1440
+      }
+    ],
+    "keyboardChecks": {
+      "candidacyEvidence": {
+        "enterOpens": true,
+        "escapeCloses": true,
+        "focusReturns": true,
+        "focusOutline": "3px",
+        "closeTarget": "44px × 44px",
+        "boundsAt320": {
+          "left": 12,
+          "right": 308
+        }
+      },
+      "methodology": {
+        "enterOpens": true,
+        "escapeCloses": true,
+        "internallyScrollable": true,
+        "boundsAt320": {
+          "left": 12,
+          "right": 308,
+          "top": 12,
+          "bottom": 788,
+          "viewportHeight": 800
+        }
+      },
+      "search": {
+        "enterOpens": true,
+        "inputFocused": true,
+        "escapeCloses": true,
+        "focusReturns": true
+      }
+    },
+    "fixedOverflow": [
+      {
+        "path": "/people/",
+        "width": 768,
+        "before": 802,
+        "after": 753
+      },
+      {
+        "path": "/places/salt-lake/salt-lake-city/",
+        "width": 768,
+        "before": 809,
+        "after": 753
+      }
+    ]
+  }
+}
