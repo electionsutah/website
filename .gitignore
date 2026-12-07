@@ -12,3 +12,6 @@ __pycache__
 
 # Regenerated Decap source snapshots; manual edits live in src/data/editor-overrides.json
 editor/.workspace/
+
+# Local output from the rendered place-page validation
+/tmp/place-audit/
