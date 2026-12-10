@@ -730,3 +730,30 @@ The website consumes `@electionsutah/design-system` 0.2.0 from the versioned arc
 SiteHeader, IndexCard, result layout/candidate rows, directory controls, headers, breadcrumbs, icons, and evidence popovers now come from the package. PersonAvatar, Combobox ranking, and ResultCard remain thin adapters for website-specific data and behavior. Election records, identity resolution, URLs, result calculations, and certification remain here.
 
 To update, validate and pack the design-system repository, copy the new archive into `vendor/`, run `npm install ./vendor/electionsutah-design-system-<version>.tgz`, and commit the archive with the package and lockfile changes. Run `npm run check` and `npm run build`, then review the affected UI in a browser. `node scripts/sync-design-tokens.mjs --check` now verifies use of the shared palette rather than generating a local copy.
+
+## Permanent person IDs
+
+The [people identity registry](src/data/identity/people.json) tracks the UUID
+assigned to each profile slug. Update the source records and review identity
+matches before running these commands. Commit registry changes with the
+corresponding data changes.
+
+- Run `npm run identity:people -- add [slug]` to assign a UUID after reviewing
+  new people for duplicates. Omit the slug to assign IDs to all pending people.
+- Run `npm run identity:people -- rename OLD NEW` for a confirmed slug change.
+  The UUID stays fixed, and the build generates a redirect for the old slug.
+- Run `npm run identity:people -- merge RETIRED SURVIVOR` after a confirmed data
+  merge. The survivor keeps its UUID, and the retired UUID and slugs resolve to
+  the survivor. Source mappings move with the record.
+- Run `npm run identity:people -- link-source SLUG SOURCE ID EVIDENCE_URL` to
+  record a reviewed external identifier. Each source and ID pair must be unique.
+- Run `npm run check:people-identity` to test the maintenance operations and
+  validate coverage against the current people directory.
+
+For a split, review the original filings and source mappings, then assign
+each to the correct person. Retain the original UUID for its confirmed owner
+and issue a new UUID for the newly distinguished person. Never reuse retired IDs.
+
+The site publishes person URIs at `/id/people/<uuid>`, which redirect to the
+current profile. The same URIs appear in page JSON-LD, `/data/people.jsonld`,
+`/data/filings.json`, and MCP person records.

@@ -1,3 +1,4 @@
+import { personIdentityUrl } from '../lib/people-identity';
 import { officeProfile, partyProfile } from '../lib/entity-profiles';
 // Read-only MCP server for Elections Utah. It reuses the site's own data
 // libraries, so tools return the same records the website shows.
@@ -103,7 +104,7 @@ function record(id: string): { title: string; url: string; text: string; metadat
     if (!person) return null;
     const contact = person.filings.find(filing => filing.contact)?.contact;
     const contactLines = contact ? Object.entries(contact).filter(([, value]) => value).map(([field, value]) => `- ${field}: ${value}`) : [];
-    return { title: person.name, url: `${SITE_URL}/people/${person.id}/`, metadata: { type: 'person', years: person.years.join(', ') }, text: [`# ${person.name}`, `Filing years: ${person.years.join(', ')}`, ...(person.links ?? []).map(link => `${link.label || 'Verified social link'}: ${link.url} (source: ${link.source}; checked ${link.verifiedOn})`), '', 'Candidate filings:', ...person.filings.map(filingLine), ...(contactLines.length ? ['', 'Contact details from the most recent filing:', ...contactLines] : [])].join('\n') };
+    return { title: person.name, url: `${SITE_URL}/people/${person.id}/`, metadata: { type: 'person', entityUri: personIdentityUrl(SITE_URL, person.id) ?? '', years: person.years.join(', ') }, text: [`# ${person.name}`, `Filing years: ${person.years.join(', ')}`, ...(person.links ?? []).map(link => `${link.label || 'Verified social link'}: ${link.url} (source: ${link.source}; checked ${link.verifiedOn})`), '', 'Candidate filings:', ...person.filings.map(filingLine), ...(contactLines.length ? ['', 'Contact details from the most recent filing:', ...contactLines] : [])].join('\n') };
   }
   if (kind === 'office') {
     const office = officesById.get(key);

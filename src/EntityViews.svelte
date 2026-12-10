@@ -25,6 +25,16 @@
   import { profileFor, editorProfileFor, type PersonProfile } from './lib/editorial';
   import { contactAddresses, addressMapUrl, isMailingAddress, type ContactAddress } from './lib/contact-addresses';
   import { notify } from './lib/notifications';
+  import { personIdentityUrl } from './lib/people-identity';
+
+  async function copyPermanentLink(url: string) {
+    try {
+      await navigator.clipboard.writeText(url);
+      notify('Permanent link copied.');
+    } catch {
+      notify('Could not copy the link. You can copy it from the About section.');
+    }
+  }
 
   async function copyMailingAddress(address: ContactAddress) {
     try {
@@ -116,6 +126,7 @@
   };
 
   $: person = section === 'people' && id ? peopleById.get(id) : undefined;
+  $: permanentPersonLink = person ? personIdentityUrl('https://www.electionsutah.org', person.id) : undefined;
   $: personCandidacies = person ? candidacyHistory(person.filings) : [];
   $: personProfile = person ? profileFor(person, personProfilesById) : undefined;
   $: office = section === 'offices' && id ? officesById.get(id) : undefined;
@@ -400,7 +411,15 @@
           <PersonAvatar personId={person.id} className="detail-avatar" tag="div" />
           <div>
             <p class="eyebrow">Person record</p>
-            <h1>{person.name}</h1>
+            <div class="person-title-row">
+              <h1>{person.name}</h1>
+              {#if permanentPersonLink}
+                {@const url = permanentPersonLink}
+                <button type="button" class="btn btn-secondary" onclick={() => copyPermanentLink(url)}>
+                  <Icon name="copy_content" /> Copy permanent link
+                </button>
+              {/if}
+            </div>
             <p class="detail-summary"><DescriptionText text={personCandidacies.length === 1 ? `One recorded candidacy in ${person.years[0]}.` : `${personCandidacies.length} recorded candidacies across ${person.years.join(', ')}.`} self={hrefFor(section, id)} {navigate} /></p>
             {#if personPhoto}<PhotoCredit image={personPhoto} className="emblem-credit" />{/if}
           </div>
@@ -437,14 +456,20 @@
           </section>
         </div>
       </header>
-      {#if personProfile && (personProfile.biography.trim() || personProfile.priorities.some(priority => priority.trim()) || personProfile.resources.length)}
+      {#if permanentPersonLink || (personProfile && (personProfile.biography.trim() || personProfile.priorities.some(priority => priority.trim()) || personProfile.resources.length))}
         <section class="record-section person-profile" aria-labelledby="person-profile-title">
           <div class="record-heading"><p class="eyebrow compact">Profile information</p><h2 id="person-profile-title">About {person.name}</h2></div>
-          {#if personProfile.biography.trim()}<p class="person-biography"><DescriptionText text={personProfile.biography} self={hrefFor(section, id)} {navigate} /></p>{/if}
-          {#if personProfile.priorities.length}<h3>Published campaign priorities</h3>
+          {#if personProfile?.biography.trim()}<p class="person-biography"><DescriptionText text={personProfile.biography} self={hrefFor(section, id)} {navigate} /></p>{/if}
+          {#if personProfile?.priorities.length}<h3>Published campaign priorities</h3>
           <ul>{#each personProfile.priorities as priority}<li>{priority}</li>{/each}</ul>{/if}
-          {#if personProfile.resources.length}<div class="office-resources" role="group" aria-label={`${person.name} campaign resources`}>{#each personProfile.resources as resource}<a href={resource.url} target="_blank" rel="noreferrer"><strong>{resource.label}</strong><span>{resource.description}</span><b><Icon name="arrow_outward" /><span class="sr-only"> (opens in new tab)</span></b></a>{/each}</div>{/if}
-          {#if personProfile.sourceUrl}<p class="profile-source">Source: <a href={personProfile.sourceUrl} target="_blank" rel="noreferrer">profile information<span class="sr-only"> (opens in new tab)</span></a>{#if personProfile.lastVerified}, verified <time datetime={personProfile.lastVerified}>{formatDate(personProfile.lastVerified)}</time>{/if}.</p>{/if}
+          {#if personProfile?.resources.length}<div class="office-resources" role="group" aria-label={`${person.name} campaign resources`}>{#each personProfile.resources as resource}<a href={resource.url} target="_blank" rel="noreferrer"><strong>{resource.label}</strong><span>{resource.description}</span><b><Icon name="arrow_outward" /><span class="sr-only"> (opens in new tab)</span></b></a>{/each}</div>{/if}
+          {#if personProfile?.sourceUrl}<p class="profile-source">Source: <a href={personProfile.sourceUrl} target="_blank" rel="noreferrer">profile information<span class="sr-only"> (opens in new tab)</span></a>{#if personProfile.lastVerified}, verified <time datetime={personProfile.lastVerified}>{formatDate(personProfile.lastVerified)}</time>{/if}.</p>{/if}
+          {#if permanentPersonLink}
+            <dl class="person-permalink">
+              <dt>Permanent link</dt>
+              <dd><a href={permanentPersonLink}>{permanentPersonLink}</a></dd>
+            </dl>
+          {/if}
         </section>
       {/if}
       <section class="record-section">

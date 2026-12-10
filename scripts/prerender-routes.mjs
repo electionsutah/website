@@ -4,21 +4,27 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createServer } from 'vite';
+import { validatePeopleIdentity } from './people-identity.mjs';
 
 const siteUrl = 'https://www.electionsutah.org';
+const siteName = 'Elections Utah';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
 
 const server = await createServer({ root, configFile: false, logLevel: 'silent', server: { middlewareMode: true } });
-let entities, resultsLib, namesLib, slugsLib, peopleLib, profilesLib;
+let entities, resultsLib, namesLib, slugsLib, peopleLib, profilesLib, identityLib;
 try {
   entities = await server.ssrLoadModule('/src/lib/entities.ts');
+  identityLib = await server.ssrLoadModule('/src/lib/people-identity.ts');
   profilesLib = await server.ssrLoadModule('/src/lib/entity-profiles.ts');
   [resultsLib, namesLib, slugsLib, peopleLib] = await Promise.all(['/src/lib/results.ts', '/src/lib/result-names.ts', '/src/lib/contest-slugs.ts', '/src/lib/result-people.ts'].map((id) => server.ssrLoadModule(id)));
 } finally {
   await server.close();
 }
 const { archiveYearRange, people, offices, parties, places, elections, filings, currentDatasetUpdated } = entities;
+
+const { peopleIdentity, personIdentityUrl } = identityLib;
+validatePeopleIdentity(peopleIdentity, people);
 
 // Data-driven descriptions for link previews and search results. LinkedIn wants
 // at least 100 characters; search engines truncate around 160.
@@ -37,14 +43,14 @@ function personDescription(person) {
 }
 const filed = (filings, years) => (filings.length ? `${plural(filings.length, 'candidate filing')} ${span(years)}` : 'no candidate filings on record yet');
 
-/** @type {{ path: string; title: string; description: string; image: string; type?: string }[]} */
+/** @type {{ path: string; title: string; description: string; image: string; type?: string; person?: import('../src/lib/entities.ts').Person }[]} */
 const routes = [
   { path: '/', title: 'Elections Utah — Open civic data', description: `Open civic data for Utah elections: candidate records for selected cycles in ${archiveYearRange}, offices, parties, places, and 2026 results by county.`, image: 'default' },
   { path: '/labs/', title: '2026 Utah election results — Elections Utah Labs', description: 'Unofficial 2026 Utah general election results for every contest, with county-by-county maps and shifts from past elections.', image: 'labs' },
   { path: '/elections/', title: 'Election years', description: `Candidate records for selected Utah election cycles in ${archiveYearRange}, with offices, parties, filing status, and links to official sources.`, image: 'elections' },
   ...elections.map((election) => ({ path: `/elections/${election.year}/`, title: election.title, description: `Candidates in Utah’s ${election.title}: ${plural(election.filings.length, 'candidate filing')}, ${sources}.`, image: 'elections' })),
   { path: '/people/', title: 'People', description: `${plural(people.length, 'candidate')} who have filed to run for office in Utah, with the offices they sought, their parties, and official sources.`, image: 'people' },
-  ...people.map((person) => ({ path: `/people/${person.id}/`, title: person.name, description: personDescription(person), image: 'people', type: 'profile' })),
+  ...people.map((person) => ({ path: `/people/${person.id}/`, title: person.name, description: personDescription(person), image: 'people', type: 'profile', person })),
   { path: '/offices/', title: 'Offices', description: `${plural(offices.length, 'Utah office')}, from U.S. House to local school boards, and every candidate who has filed to run for each one.`, image: 'offices' },
   ...offices.map((office) => ({ path: `/offices/${office.id}/`, title: office.name, description: `${office.name}: ${profilesLib.officeProfile(office, entities.placesById).description} Candidate filings and communities served.`, image: 'offices' })),
   { path: '/parties/', title: 'Parties', description: 'Utah’s recognized and historical political parties, with their candidates, the offices they sought, and links to official sources.', image: 'parties' },
@@ -73,7 +79,7 @@ if (!descriptionTag.test(shell)) throw new Error('dist/index.html has no meta de
 function metaTags({ title, description, url, image, type = 'website' }) {
   const tags = [
     ['name', 'description', description],
-    ['property', 'og:site_name', 'Elections Utah'],
+    ['property', 'og:site_name', siteName],
     ['property', 'og:type', type],
     ['property', 'og:title', fullTitle(title)],
     ['property', 'og:description', description],
@@ -91,13 +97,68 @@ function page(title, head = '') {
   return shell.replace(descriptionTag, '').replace(/<title>[^<]*<\/title>/, `<title>${escapeHtml(fullTitle(title))}</title>${head}`);
 }
 
+function jsonLd(data) {
+  return `\n    <script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`;
+}
+
+function personData(person, url) {
+  const sameAs = [...new Set((person.links ?? [])
+    .filter((link) => link.verifiedOn && /^https?:\/\//i.test(link.url))
+    .map((link) => link.url))];
+
+  const formerSlugs = peopleIdentity[person.id].previousSlugs ?? [];
+  return {
+    '@type': 'Person',
+    '@id': personIdentityUrl(siteUrl, person.id),
+    url,
+    name: person.name,
+    ...(person.aliases?.length ? { alternateName: person.aliases } : {}),
+    sameAs: [...new Set([
+      `${url}#person`,
+      ...formerSlugs.map(slug => `${siteUrl}/people/${slug}/#person`),
+      ...sameAs
+    ])]
+  };
+}
+
+const personGraph = new Map(people.map(person => [
+  person.id, personData(person, `${siteUrl}/people/${encodeURIComponent(person.id)}/`)
+]));
+
 const seen = new Set();
 for (const route of routes) {
   if (seen.has(route.path)) throw new Error(`Duplicate route ${route.path}`);
   seen.add(route.path);
   const file = join(dist, route.path, 'index.html');
   await mkdir(dirname(file), { recursive: true });
-  await writeFile(file, page(route.title, metaTags({ ...route, url: siteUrl + encodeURI(route.path) })));
+  const url = siteUrl + encodeURI(route.path);
+  let head = metaTags({ ...route, url });
+  if (route.path === '/') {
+    const website = { '@context': 'https://schema.org', '@type': 'WebSite', name: siteName, url };
+    head += jsonLd(website);
+  } else if (route.person) {
+    head += jsonLd({
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      '@id': `${url}#webpage`,
+      url,
+      name: fullTitle(route.title),
+      description: route.description,
+      mainEntity: personGraph.get(route.person.id)
+    });
+  }
+  await writeFile(file, page(route.title, head));
+}
+
+const personRedirects = Object.entries(peopleIdentity).flatMap(([slug, entry]) =>
+  (entry.previousSlugs ?? []).flatMap(previous => [
+    `/people/${previous} /people/${slug}/ 301`,
+    `/people/${previous}/ /people/${slug}/ 301`
+  ])
+);
+if (personRedirects.length) {
+  const redirects = await readFile(join(root, 'public', '_redirects'), 'utf8');
+  await writeFile(join(dist, '_redirects'), `${personRedirects.join('\n')}\n${redirects}`);
 }
 
 // Netlify serves dist/404.html with HTTP 404 for any path without a file; the app renders its not-found view.
@@ -117,10 +178,14 @@ const filingsExport = {
   source: siteUrl,
   updated: currentDatasetUpdated,
   license: 'Public candidate-filing records compiled from official Utah sources; see each record\'s source URL.',
-  filings: filings.map(({ contact, ...filing }) => ({ ...filing, url: `${siteUrl}/people/${filing.personId}/`, contact: contact ?? null }))
+  filings: filings.map(({ contact, ...filing }) => ({ ...filing, url: `${siteUrl}/people/${filing.personId}/`, personUri: personIdentityUrl(siteUrl, filing.personId), ...(filing.runningMateId ? { runningMateUri: personIdentityUrl(siteUrl, filing.runningMateId) } : {}), contact: contact ?? null }))
 };
 await mkdir(join(dist, 'data'), { recursive: true });
 await writeFile(join(dist, 'data', 'filings.json'), JSON.stringify(filingsExport));
+await writeFile(join(dist, 'data', 'people.jsonld'), JSON.stringify({
+  '@context': 'https://schema.org',
+  '@graph': [...personGraph.values()]
+}));
 
 // Per-race link previews for /labs/?race=<slug>, read by netlify/edge-functions/labs-og.ts.
 const snapshot = namesLib.tidySnapshot(JSON.parse(await readFile(join(root, 'public/data/2026-results.json'), 'utf8')));
@@ -159,6 +224,7 @@ Every page links its official source. 2026 results are unofficial until the stat
 
 ## Data files
 
+- [People graph](${siteUrl}/data/people.jsonld): permanent person identifiers and profile URLs.
 - [Candidate filings](${siteUrl}/data/filings.json): every filing with office, party, place, status, source, and public contact details.
 - [2026 general-election results](${siteUrl}/data/2026-results.json): contests, candidates, votes, and county breakdowns from the Utah election results API.
 - [2024 certified results](${siteUrl}/data/2024-results.json) and [2022 legislative baselines](${siteUrl}/data/2022-shift-baseline.json): used for political-shift comparisons.
@@ -173,4 +239,4 @@ Every page links its official source. 2026 results are unofficial until the stat
 `;
 await writeFile(join(dist, 'llms.txt'), llms);
 
-console.log(`Prerendered ${routes.length} routes, 404.html, sitemap.xml, llms.txt, data/filings.json, and data/race-previews.json`);
+console.log(`Prerendered ${routes.length} routes, 404.html, sitemap.xml, llms.txt, data/filings.json, data/people.jsonld, and data/race-previews.json`);

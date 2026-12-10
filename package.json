@@ -35,7 +35,10 @@
     "refresh:all-results": "uv run --with xlrd python scripts/import-all-results.py",
     "check:results": "python3 -m unittest discover -s scripts -p test_result_contract.py && python3 -m unittest discover -s scripts -p test_certified_2026_results.py && node scripts/check-filing-results.mjs && node scripts/check-result-authority.mjs",
     "check:candidacy-history": "node scripts/check-candidacy-history.mjs && node scripts/check-reviewed-candidacies.mjs && node scripts/check-candidacy-batches.mjs",
-    "audit:design-system": "node scripts/audit-design-system.mjs"
+    "audit:design-system": "node scripts/audit-design-system.mjs",
+    "identity:people:add": "node scripts/people-identity.mjs",
+    "identity:people": "node scripts/people-identity.mjs",
+    "check:people-identity": "node --test scripts/test-people-identity.mjs && node scripts/people-identity.mjs check"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "5.1.1",

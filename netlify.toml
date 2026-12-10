@@ -11,3 +11,8 @@
 [functions]
   # Bundle the MCP function (and the site data it imports) with esbuild.
   node_bundler = "esbuild"
+
+[[headers]]
+  for = "/data/people.jsonld"
+  [headers.values]
+    Content-Type = "application/ld+json"
